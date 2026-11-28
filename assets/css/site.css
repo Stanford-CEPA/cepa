@@ -27,7 +27,7 @@ img { max-width: 100%; height: auto; }
 a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover, a:focus { color: var(--link-hover); }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-h1, h2, h3 { font-family: var(--sans); line-height: 1.2; font-weight: 700; margin: 1.6em 0 .5em; }
+h1, h2, h3 { font-family: var(--serif); line-height: 1.2; font-weight: 700; margin: 1.6em 0 .5em; }
 h1 { font-size: clamp(2rem, 4vw, 3rem); margin-top: 0; }
 h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
 h3 { font-size: 1.25rem; }
