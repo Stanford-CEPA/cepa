@@ -1,0 +1,11 @@
+{{ define "main" }}
+<div class="page-head"><div class="wrap"><h1>{{ .Title }}</h1>{{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}</div></div>
+<div class="wrap">
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  {{ $up := where .Pages "Date" "ge" now }}
+  {{ $past := where .Pages "Date" "lt" now }}
+  <h2>Upcoming</h2>
+  {{ with $up }}<ul class="event-list">{{ range .ByDate }}{{ partial "event-item.html" . }}{{ end }}</ul>{{ else }}<p>No upcoming events right now.</p>{{ end }}
+  {{ with $past }}<h2>Past events</h2><ul class="event-list past">{{ range .ByDate.Reverse }}{{ partial "event-item.html" . }}{{ end }}</ul>{{ end }}
+</div>
+{{ end }}

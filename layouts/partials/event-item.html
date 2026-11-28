@@ -1,0 +1,8 @@
+<li class="event">
+  <div class="event-date" aria-hidden="true"><span class="m">{{ .Date.Format "Jan" }}</span><span class="d">{{ .Date.Format "2" }}</span></div>
+  <div>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p class="meta">{{ partial "date.html" .Date }}{{ with .Params.time }} · {{ . }}{{ end }}{{ with .Params.location }} · {{ . }}{{ end }}</p>
+    {{- with .Params.speaker }}<p class="meta">{{ . }}</p>{{ end }}
+  </div>
+</li>

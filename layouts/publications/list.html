@@ -1,0 +1,33 @@
+{{ define "main" }}
+{{ $pubs := hugo.Data.publications }}
+<div class="page-head"><div class="wrap"><h1>{{ .Title }}</h1>{{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}</div></div>
+<div class="wrap">
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  <form class="pub-filters" role="search" aria-label="Filter publications" data-pagefind-ignore>
+    <label>Search titles and authors<input type="search" name="keywords" autocomplete="off"></label>
+    <label>Faculty
+      <select name="faculty"><option value="">All faculty</option>
+        {{ range $k, $v := $pubs.people }}<option value="{{ $k }}">{{ $v }}</option>{{ end }}
+      </select>
+    </label>
+    <label>Type
+      <select name="type"><option value="">All types</option>
+        {{ $types := slice }}{{ range $pubs.items }}{{ $types = $types | append .type }}{{ end }}
+        {{ range ($types | uniq | sort) }}<option>{{ . }}</option>{{ end }}
+      </select>
+    </label>
+    <label>From year
+      <select name="from"><option value="">Any</option>
+        {{ $years := slice }}{{ range $pubs.items }}{{ with .year }}{{ $years = $years | append . }}{{ end }}{{ end }}
+        {{ range ($years | uniq | sort | collections.Reverse) }}<option>{{ . }}</option>{{ end }}
+      </select>
+    </label>
+  </form>
+  <p class="pub-count" aria-live="polite"><span id="pub-shown">{{ len $pubs.items }}</span> of {{ len $pubs.items }} publications</p>
+  <ul class="pub-list" id="pub-list">
+    {{ range $pubs.items }}{{ partial "pub-item.html" (dict "p" . "people" $pubs.people) }}{{ end }}
+  </ul>
+  <p class="pub-none" hidden>No publications match. Try fewer filters.</p>
+  <p class="source-note">Updated {{ $pubs.updated }} from <a href="https://openalex.org">OpenAlex</a> and <a href="https://edworkingpapers.com">EdWorkingPapers</a>. Missing or wrong entries? Email <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>.</p>
+</div>
+{{ end }}

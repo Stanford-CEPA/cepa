@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="page-head"><div class="wrap">
+  <p class="kicker"><a href="{{ "/news/" | relURL }}">News</a></p>
+  <h1>{{ .Title }}</h1>
+  <p class="meta">{{ partial "date.html" .Date }}{{ with .Params.author }} · {{ . }}{{ end }}</p>
+</div></div>
+<div class="wrap prose">
+  {{ with .Params.image }}<img class="lead-image" src="{{ . | relURL }}" alt="{{ $.Params.image_alt }}">{{ end }}
+  {{ .Content }}
+  {{ with .Params.embed }}<div class="embed">{{ . | safeHTML }}</div>{{ end }}
+  {{ with .Params.link }}<p><a class="btn" href="{{ . }}">Read the full story</a></p>{{ end }}
+</div>
+{{ end }}

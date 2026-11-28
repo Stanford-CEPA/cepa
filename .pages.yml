@@ -1,0 +1,133 @@
+# Pages CMS (https://pagescms.org): the editing forms for students and staff.
+# Each "content" entry is a menu item; each field is a form field.
+media:
+  - name: images
+    label: Images
+    input: static/images
+    output: /images
+    extensions: [jpg, jpeg, png, webp, gif, svg]
+  - name: files
+    label: Files (PDF, slides, data)
+    input: static/files
+    output: /files
+    extensions: [pdf, docx, pptx, xlsx, csv, zip]
+
+content:
+  - name: home
+    label: Home page
+    type: file
+    path: content/_index.md
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: lede, label: Intro line under the title, type: text }
+      - { name: body, label: Extra text (optional), type: rich-text }
+
+  - name: about
+    label: About
+    type: file
+    path: content/about/_index.md
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: description, label: Summary line, type: text }
+      - { name: body, label: Page text, type: rich-text }
+
+  - name: people
+    label: People
+    type: collection
+    path: content/people
+    filename: "{primary}.md"
+    exclude: [_index.md]
+    view:
+      fields: [title, role, position]
+      primary: title
+    fields:
+      - { name: title, label: Name, type: string, required: true }
+      - name: role
+        label: Group
+        type: select
+        required: true
+        options: { values: [Faculty, Affiliated faculty, Researchers, Staff] }
+      - { name: position, label: Title / position, type: string }
+      - { name: photo, label: Photo (square), type: image, options: { media: images } }
+      - { name: email, label: Email, type: string }
+      - { name: profile_url, label: Stanford Profile link, type: string }
+      - { name: website, label: Personal website, type: string }
+      - { name: cv, label: CV (PDF), type: file, options: { media: files } }
+      - { name: weight, label: Order (lower comes first), type: number }
+      - name: openalex
+        label: OpenAlex author IDs
+        description: "Publications are pulled from these IDs nightly, e.g. A5073914508. Find them at openalex.org."
+        type: string
+        list: true
+      - name: ewp_names
+        label: Name on EdWorkingPapers
+        description: "Exact author name(s) used on edworkingpapers.com."
+        type: string
+        list: true
+      - { name: body, label: Bio, type: rich-text }
+
+  - name: students
+    label: Students
+    type: collection
+    path: content/students
+    filename: "{primary}.md"
+    exclude: [_index.md]
+    view:
+      fields: [title, program, alumni]
+      primary: title
+    fields:
+      - { name: title, label: Name, type: string, required: true }
+      - { name: program, label: Program, type: string, description: "e.g. PhD student, Economics of Education" }
+      - { name: photo, label: Photo (square), type: image, options: { media: images } }
+      - { name: advisors, label: Advisors, type: string, list: true }
+      - { name: interests, label: Research interests, type: string, list: true }
+      - { name: email, label: Email, type: string }
+      - { name: website, label: Website, type: string }
+      - { name: cv, label: CV (PDF), type: file, options: { media: files } }
+      - { name: alumni, label: Alumni (graduated), type: boolean }
+      - { name: now, label: Current position (alumni), type: string }
+      - { name: body, label: Bio, type: rich-text }
+
+  - name: events
+    label: Events
+    type: collection
+    path: content/events
+    filename: "{year}-{month}-{day}-{primary}.md"
+    exclude: [_index.md]
+    view:
+      fields: [title, date, location]
+      primary: title
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date and start time, type: date, required: true, options: { time: true } }
+      - { name: time, label: Time as shown, type: string, description: "e.g. 12:00–1:15 pm PT" }
+      - { name: location, label: Location, type: string }
+      - { name: speaker, label: Speaker(s), type: string }
+      - { name: registration, label: Registration link, type: string }
+      - name: attachments
+        label: Materials (slides, papers)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Label, type: string }
+          - { name: file, label: File, type: file, options: { media: files } }
+      - { name: body, label: Description, type: rich-text }
+
+  - name: news
+    label: News
+    type: collection
+    path: content/news
+    filename: "{year}-{month}-{day}-{primary}.md"
+    exclude: [_index.md]
+    view:
+      fields: [title, date]
+      primary: title
+    fields:
+      - { name: title, label: Headline, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: author, label: Author, type: string }
+      - { name: image, label: Image, type: image, options: { media: images } }
+      - { name: image_alt, label: Image description (for screen readers), type: string }
+      - { name: link, label: Link to full story elsewhere (optional), type: string }
+      - { name: body, label: Story, type: rich-text }
+      - { name: embed, label: Embed code (Full HTML, optional), type: code, options: { language: html } }

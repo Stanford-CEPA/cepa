@@ -1,0 +1,7 @@
+{{ define "main" }}
+<div class="page-head"><div class="wrap"><h1>{{ .Title }}</h1>{{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}</div></div>
+<div class="wrap">
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  <ul class="card-grid news-grid">{{ range .Pages.ByDate.Reverse }}{{ partial "news-item.html" . }}{{ end }}</ul>
+</div>
+{{ end }}

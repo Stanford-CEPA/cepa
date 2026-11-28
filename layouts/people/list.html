@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="page-head"><div class="wrap"><h1>{{ .Title }}</h1>{{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}</div></div>
+<div class="wrap">
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  {{ range $group := slice "Faculty" "Affiliated faculty" "Researchers" "Staff" }}
+    {{ with where $.Pages "Params.role" $group }}
+    <h2>{{ $group }}</h2>
+    <ul class="card-grid people-grid">{{ range .ByWeight }}{{ partial "person-card.html" . }}{{ end }}</ul>
+    {{ end }}
+  {{ end }}
+</div>
+{{ end }}

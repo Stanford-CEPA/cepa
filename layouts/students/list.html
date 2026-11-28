@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="page-head"><div class="wrap"><h1>{{ .Title }}</h1>{{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}</div></div>
+<div class="wrap">
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  {{ $cur := where .Pages "Params.alumni" "!=" true }}
+  {{ $alum := where .Pages "Params.alumni" true }}
+  {{ with $cur }}<h2>Current students</h2>
+  <ul class="card-grid people-grid">{{ range .ByTitle }}{{ partial "person-card.html" . }}{{ end }}</ul>{{ end }}
+  {{ with $alum }}<h2>Alumni</h2>
+  <ul class="alumni">{{ range .ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.now }}: {{ . }}{{ end }}</li>{{ end }}</ul>{{ end }}
+</div>
+{{ end }}

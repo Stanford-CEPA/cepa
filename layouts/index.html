@@ -1,0 +1,42 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="wrap">
+    <h1>{{ site.Title }}</h1>
+    <p class="lede">{{ .Params.lede | default site.Params.description }}</p>
+    <p class="hero-links"><a class="btn" href="{{ "/publications/" | relURL }}">Browse publications</a> <a class="btn btn-ghost" href="{{ "/about/" | relURL }}">About CEPA</a></p>
+  </div>
+</section>
+{{ with .Content }}<section class="wrap prose home-intro">{{ . }}</section>{{ end }}
+
+{{ $faculty := where (where site.RegularPages "Section" "people") "Params.role" "Faculty" }}
+{{ with $faculty }}
+<section class="band"><div class="wrap">
+  <h2>Faculty</h2>
+  <ul class="card-grid people-grid">{{ range .ByWeight }}{{ partial "person-card.html" . }}{{ end }}</ul>
+</div></section>
+{{ end }}
+
+<section class="wrap two-col">
+  <div>
+    <h2>Recent publications</h2>
+    {{ $pubs := hugo.Data.publications }}
+    <ul class="pub-list">{{ range first 5 $pubs.items }}{{ partial "pub-item.html" (dict "p" . "people" $pubs.people) }}{{ end }}</ul>
+    <p><a class="more" href="{{ "/publications/" | relURL }}">All {{ len $pubs.items }} publications</a></p>
+  </div>
+  <div>
+    <h2>Upcoming events</h2>
+    {{ $up := where (where site.RegularPages "Section" "events") "Date" "ge" now }}
+    {{ with $up }}<ul class="event-list">{{ range first 3 .ByDate }}{{ partial "event-item.html" . }}{{ end }}</ul>
+    {{ else }}<p>No upcoming events. <a href="{{ "/events/" | relURL }}">See past events</a>.</p>{{ end }}
+    <p><a class="more" href="{{ "/events/" | relURL }}">All events</a></p>
+  </div>
+</section>
+
+{{ with first 3 (where site.RegularPages "Section" "news").ByDate.Reverse }}
+<section class="band"><div class="wrap">
+  <h2>News</h2>
+  <ul class="card-grid news-grid">{{ range . }}{{ partial "news-item.html" . }}{{ end }}</ul>
+  <p><a class="more" href="{{ "/news/" | relURL }}">All news</a></p>
+</div></section>
+{{ end }}
+{{ end }}

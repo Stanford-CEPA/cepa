@@ -1,0 +1,9 @@
+<li class="card person-card">
+  <a href="{{ .RelPermalink }}">
+    {{- if .Params.photo }}<img src="{{ .Params.photo | relURL }}" alt="" loading="lazy" width="320" height="320">
+    {{- else }}<span class="avatar" aria-hidden="true">{{ $w := split (replaceRE `[^A-Za-z ]` "" .Title) " " }}{{ substr (index $w 0) 0 1 }}{{ substr (index $w (sub (len $w) 1)) 0 1 }}</span>{{ end }}
+    <span class="card-title">{{ .Title }}</span>
+  </a>
+  {{- with .Params.position }}<span class="card-sub">{{ . }}</span>{{ end }}
+  {{- with .Params.program }}<span class="card-sub">{{ . }}</span>{{ end }}
+</li>

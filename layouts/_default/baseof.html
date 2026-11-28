@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{- $title := cond .IsHome (printf "%s | Stanford University" site.Title) (printf "%s | %s" .Title site.Params.short) }}
+  <title>{{ $title }}</title>
+  {{- $desc := .Description | default .Summary | default site.Params.description | plainify | truncate 160 }}
+  <meta name="description" content="{{ $desc }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta property="og:title" content="{{ $title }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+  <meta property="og:site_name" content="{{ site.Title }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  {{- $css := resources.Get "css/site.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+  {{- with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
+  <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+</head>
+<body class="{{ if .IsHome }}is-home{{ end }} section-{{ .Section }}">
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="identity"><div class="wrap"><a href="https://www.stanford.edu">Stanford University</a></div></div>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="site-name" href="{{ "/" | relURL }}">
+        <span class="site-short">{{ site.Params.short }}</span>
+        <span class="site-long">{{ site.Title }}</span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="nav" aria-label="Main">
+        <ul>
+          {{- $cur := . }}
+          {{- range site.Menus.main }}
+          <li><a href="{{ .URL }}"{{ if or ($cur.IsMenuCurrent "main" .) ($cur.HasMenuCurrent "main" .) (eq $cur.Section (strings.TrimPrefix "/" (strings.TrimSuffix "/" .URL))) }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+          {{- end }}
+          <li class="nav-search"><a href="{{ "/search/" | relURL }}" aria-label="Search">Search</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" data-pagefind-body>
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-cols">
+      <div>
+        <p class="footer-name">{{ site.Title }}</p>
+        <p>{{ site.Params.address }}</p>
+        <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+      </div>
+      <ul class="footer-links">
+        {{- range site.Menus.main }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
+      </ul>
+    </div>
+  </footer>
+  <div class="global-footer">
+    <div class="wrap">
+      <a class="global-logo" href="https://www.stanford.edu">Stanford University</a>
+      <ul>
+        <li><a href="https://www.stanford.edu">Stanford Home</a></li>
+        <li><a href="https://visit.stanford.edu/plan/">Maps &amp; Directions</a></li>
+        <li><a href="https://www.stanford.edu/search/">Search Stanford</a></li>
+        <li><a href="https://emergency.stanford.edu">Emergency Info</a></li>
+      </ul>
+      <ul class="small">
+        <li><a href="https://www.stanford.edu/site/terms/">Terms of Use</a></li>
+        <li><a href="https://www.stanford.edu/site/privacy/">Privacy</a></li>
+        <li><a href="https://uit.stanford.edu/security/copyright-infringement">Copyright</a></li>
+        <li><a href="https://adminguide.stanford.edu/chapter-1/subchapter-5/policy-1-5-4">Trademarks</a></li>
+        <li><a href="https://non-discrimination.stanford.edu">Non-Discrimination</a></li>
+        <li><a href="https://www.stanford.edu/site/accessibility">Accessibility</a></li>
+      </ul>
+      <p class="small">&copy; Stanford University, Stanford, California 94305.</p>
+    </div>
+  </div>
+  {{- $js := resources.Get "js/site.js" | minify | fingerprint }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+</body>
+</html>
