@@ -3,10 +3,9 @@
 name: Build and deploy
 
 on:
-  push:
-    branches: [main]
-  schedule:
-    - cron: "0 11 * * *"   # 3 am Pacific
+  # Manual only until launch. At launch, restore:
+  #   push: { branches: [main] }
+  #   schedule: [{ cron: "0 11 * * *" }]   # 3 am Pacific
   workflow_dispatch:
 
 permissions:
