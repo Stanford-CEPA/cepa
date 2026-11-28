@@ -1,0 +1,42 @@
+{{ define "main" }}
+{{ $p := .Params.pub }}
+{{ $people := hugo.Data.publications.people }}
+{{ $doi := cond (ne $p.doi "") (printf "https://doi.org/%s" $p.doi) "" }}
+<div class="page-head"><div class="wrap">
+  <p class="kicker"><a href="{{ "/publications/" | relURL }}">Publications</a> · {{ $p.type }}</p>
+  <h1 class="pub-h1">{{ .Title }}</h1>
+  <p class="lede pub-byline">
+    {{- range $i, $a := $p.authors }}{{ if $i }}, {{ end }}{{ $hit := "" }}{{ range $k, $v := $people }}{{ if and (in $p.faculty $k) (eq (lower (replaceRE `[^A-Za-z]` "" (index (split $v " ") 0))) (lower (replaceRE `[^A-Za-z]` "" (index (split $a " ") 0)))) (eq (lower (index (split $v " ") (sub (len (split $v " ")) 1))) (lower (index (split $a " ") (sub (len (split $a " ")) 1)))) }}{{ $hit = $k }}{{ end }}{{ end }}{{ if $hit }}<a href="{{ printf "/people/%s/" $hit | relURL }}">{{ $a }}</a>{{ else }}{{ $a }}{{ end }}{{ end }}
+    {{- if gt $p.more_authors 0 }}, and {{ $p.more_authors }} more{{ end }}
+  </p>
+  <p class="meta">{{ with $p.venue }}<em>{{ . }}</em> · {{ end }}{{ if $p.date }}{{ partial "date.html" .Date }}{{ else }}{{ $p.year }}{{ end }}</p>
+  <p class="pub-actions">
+    {{ with $doi }}<a class="btn" href="{{ . }}">Read at the publisher</a>{{ end }}
+    {{ with $p.ewp }}<a class="btn{{ if $doi }} btn-outline{{ end }}" href="{{ . }}">Read the EdWorkingPaper</a>{{ end }}
+    {{ if and $p.oa_url (ne $p.oa_url $p.ewp) }}<a class="btn btn-outline" href="{{ $p.oa_url }}">Free full text</a>{{ end }}
+    {{ if not (or $doi $p.ewp $p.oa_url) }}<a class="btn btn-outline" href="https://scholar.google.com/scholar?q={{ .Title | urlquery }}">Find on Google Scholar</a>{{ end }}
+  </p>
+</div></div>
+<div class="wrap pub-body">
+  <div class="prose">
+    {{ with $p.abstract }}<h2>Abstract</h2><p>{{ . }}</p>{{ end }}
+    {{ if or $p.question $p.setting }}
+    <h2>Study at a glance</h2>
+    <dl class="facts">
+      {{ with $p.question }}<dt>Question</dt><dd>{{ . }}</dd>{{ end }}
+      {{ with $p.setting }}<dt>Setting and data</dt><dd>{{ . }}</dd>{{ end }}
+    </dl>
+    {{ end }}
+    {{ if not (or $p.abstract $p.question) }}<p class="meta">No abstract available. Use the links above to read the paper.</p>{{ end }}
+  </div>
+  <aside class="pub-side" data-pagefind-ignore>
+    <h2>Cite</h2>
+    {{ $auth := slice }}{{ range $p.authors }}{{ $auth = $auth | append . }}{{ end }}
+    <p class="cite" id="cite">{{ delimit $auth ", " ", & " }}{{ if gt $p.more_authors 0 }}, et al.{{ end }} ({{ $p.year }}). {{ .Title }}.{{ with $p.venue }} <em>{{ . }}</em>.{{ end }}{{ with $doi }} {{ . }}{{ end }}</p>
+    <button class="btn btn-outline copy" data-copy="#cite" type="button">Copy citation</button>
+    <h2>CEPA faculty</h2>
+    <ul class="plain-list">{{ range $p.faculty }}<li><a href="{{ printf "/people/%s/" . | relURL }}">{{ index $people . }}</a></li>{{ end }}</ul>
+    {{ with $p.cited_by }}<p class="meta">Cited by {{ . }} (OpenAlex)</p>{{ end }}
+  </aside>
+</div>
+{{ end }}

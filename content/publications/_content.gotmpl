@@ -1,0 +1,12 @@
+{{/* One page per paper, generated from data/publications.json (Hugo content adapter). */}}
+{{ range hugo.Data.publications.items }}
+  {{ $date := .date | default (printf "%v-01-01" (.year | default 1900)) }}
+  {{ $.AddPage (dict
+      "path" .slug
+      "title" .title
+      "kind" "page"
+      "dates" (dict "date" (time.AsTime $date))
+      "summary" (.abstract | default "")
+      "params" (dict "pub" .)
+  ) }}
+{{ end }}

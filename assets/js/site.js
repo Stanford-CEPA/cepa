@@ -47,3 +47,14 @@
   form.addEventListener('submit', function (e) { e.preventDefault(); });
   apply();
 })();
+
+// Copy citation.
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('.copy');
+  if (!b) return;
+  var el = document.querySelector(b.dataset.copy);
+  if (!el || !navigator.clipboard) return;
+  navigator.clipboard.writeText(el.textContent.trim()).then(function () {
+    var t = b.textContent; b.textContent = 'Copied'; setTimeout(function () { b.textContent = t; }, 1500);
+  });
+});

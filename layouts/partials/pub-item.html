@@ -1,6 +1,6 @@
 {{- $p := .p }}{{ $people := .people -}}
 <li class="pub" data-faculty="{{ delimit $p.faculty " " }}" data-type="{{ $p.type }}" data-year="{{ $p.year }}">
-  <p class="pub-title">{{ $url := cond (ne $p.doi "") (printf "https://doi.org/%s" $p.doi) (or $p.ewp $p.oa_url "") }}{{ if $url }}<a href="{{ $url }}">{{ $p.title }}</a>{{ else }}{{ $p.title }}{{ end }}</p>
+  <p class="pub-title"><a href="{{ printf "/publications/%s/" $p.slug | relURL }}">{{ $p.title }}</a></p>
   <p class="pub-authors">{{ range $i, $a := $p.authors }}{{ if $i }}, {{ end }}{{ $a }}{{ end }}{{ if gt $p.more_authors 0 }}, and {{ $p.more_authors }} more{{ end }}</p>
   <p class="pub-meta">
     <span class="pub-type">{{ $p.type }}</span>

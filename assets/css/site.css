@@ -170,3 +170,17 @@ h3 { font-size: 1.25rem; }
 
 /* Pagefind */
 #search { --pagefind-ui-primary: var(--cardinal); --pagefind-ui-text: var(--text); --pagefind-ui-background: var(--bg); --pagefind-ui-border: var(--line); --pagefind-ui-font: var(--sans); }
+
+/* Publication pages */
+.pub-h1 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); max-width: 30em; }
+.pub-byline a { color: inherit; }
+.pub-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 0; }
+.btn-outline { background: transparent; color: var(--link); border-color: currentColor; }
+.btn-outline:hover, .btn-outline:focus { background: var(--cardinal); border-color: var(--cardinal); color: #fff; }
+.pub-body { display: grid; gap: 8px 56px; }
+@media (min-width: 900px) { .pub-body { grid-template-columns: minmax(0, 1fr) 320px; } }
+.pub-body .prose h2:first-child { margin-top: 0; }
+.pub-side h2 { font-size: 1.25rem; margin: 0 0 8px; }
+.pub-side h2 + * { margin-top: 0; }
+.pub-side > * + h2 { margin-top: 28px; }
+.cite { background: var(--fog); border-left: 4px solid var(--cardinal); padding: 12px 14px; font-size: 1rem; overflow-wrap: anywhere; }

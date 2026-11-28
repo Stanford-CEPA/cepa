@@ -97,6 +97,9 @@ def people():
 WP_SUFFIX = re.compile(r"[.:,]\s*\(?(?:[\w-]+\s+){0,3}(?:Working|Discussion)\s+Paper(?:\s+(?:Series|No\.?|#))*\s*[\w-]*\.?\)?\s*$", re.I)
 
 
+NOT_PERSON = re.compile(r"\b(University|School|Department|Institute|College|Center|Centre|Council|Association|Foundation|Board|Committee|Bureau|Laboratory)\b", re.I)
+
+
 def norm_title(t):
     t = WP_SUFFIX.sub("", re.sub(r"<[^>]+>", "", t or "")).lower()
     return re.sub(r"[^a-z0-9]+", " ", t).strip()
@@ -107,8 +110,21 @@ def clean(t):
     return re.sub(r"\s+", " ", t).strip()
 
 
+def abstract(inv):
+    """OpenAlex stores abstracts as {word: [positions]}; rebuild the text."""
+    if not inv:
+        return ""
+    pos = {}
+    for word, idx in inv.items():
+        for i in idx:
+            pos[i] = word
+    text = " ".join(pos[i] for i in sorted(pos))
+    text = re.sub(r"^(abstract|summary)[:.\s]+", "", clean(text), flags=re.I)
+    return text if len(text) > 80 else ""
+
+
 def openalex_works(author_ids):
-    fields = "id,doi,title,publication_year,publication_date,type,primary_location,authorships,cited_by_count,open_access,is_retracted"
+    fields = "id,doi,title,publication_year,publication_date,type,primary_location,authorships,cited_by_count,open_access,is_retracted,abstract_inverted_index"
     flt = "author.id:" + "|".join(author_ids)
     page, works = 1, []
     while True:
@@ -140,7 +156,7 @@ def main():
             return
         if who not in cur["faculty"]:
             cur["faculty"].append(who)
-        for f in ("doi", "venue", "oa_url", "ewp", "date"):
+        for f in ("doi", "venue", "oa_url", "ewp", "date", "abstract", "question", "setting", "openalex"):
             if not cur.get(f) and rec.get(f):
                 cur[f] = rec[f]
         # Prefer a published version's type over a preprint's.
@@ -165,18 +181,22 @@ def main():
             typ = KEEP_TYPES[w["type"]]
             if title != raw or re.search(r"edworkingpaper|nber|working paper|ssrn|annenberg", venue, re.I):
                 typ = "Working paper"
+            # OpenAlex sometimes lists an institution as an author; drop those.
+            names = [n for n in (clean((a.get("author") or {}).get("display_name")) for a in (w.get("authorships") or []))
+                     if n and not NOT_PERSON.search(n)]
             rec = {
                 "title": title,
                 "year": w.get("publication_year"),
                 "date": w.get("publication_date") or "",
-                "authors": [clean((a.get("author") or {}).get("display_name")) for a in (w.get("authorships") or [])][:12],
-                "more_authors": max(0, len(w.get("authorships") or []) - 12),
+                "authors": names[:12],
+                "more_authors": max(0, len(names) - 12),
                 "venue": venue,
                 "type": typ,
                 "doi": (w.get("doi") or "").replace("https://doi.org/", ""),
                 "oa_url": (w.get("open_access") or {}).get("oa_url") or "",
                 "cited_by": w.get("cited_by_count") or 0,
                 "openalex": w["id"].split("/")[-1],
+                "abstract": abstract(w.get("abstract_inverted_index")),
             }
             add(norm_title(title), rec, person["key"])
 
@@ -207,10 +227,22 @@ def main():
                     "oa_url": "",
                     "cited_by": 0,
                     "ewp": EWP_BASE + p["u"],
+                    "question": p.get("q", ""),
+                    "setting": p.get("s", ""),
                 }
                 add(norm_title(p["t"]), rec, person["key"])
 
     rows = sorted(pubs.values(), key=lambda r: (r.get("date") or str(r.get("year") or ""), r["title"]), reverse=True)
+    # A stable page address for each paper: /publications/<year>-<first words of title>/
+    used = set()
+    for r in rows:
+        words = re.sub(r"[^a-z0-9]+", " ", r["title"].lower()).split()[:8]
+        base = f"{r.get('year') or 'n-d'}-" + "-".join(words)
+        slug, n = base, 2
+        while slug in used:
+            slug, n = f"{base}-{n}", n + 1
+        used.add(slug)
+        r["slug"] = slug
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"updated": time.strftime("%Y-%m-%d"), "people": {p["key"]: p["name"] for p in ppl}, "items": rows},
                               ensure_ascii=False, indent=0), encoding="utf-8")
