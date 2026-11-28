@@ -10,7 +10,9 @@
   --fog: #f4f4f4;
   --sandstone: #d2c295;
   --bg: #ffffff;
-  --link: #8c1515;
+  --link: #b1040e;
+  --digital-red: #b1040e;
+  --digital-blue: #006cb8;
   --link-hover: #2e2d29;
   --focus: #006cb8;
   --sans: "Source Sans 3", "Source Sans Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -20,22 +22,22 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --text: #e8e6e1; --muted: #b6b1a9; --line: #4a4844; --fog: #24231f; --bg: #1a1917;
-    --link: #f0909d; --link-hover: #ffffff; --black: #111;
+    --link: #f0909d; --link-hover: #ffffff; --black: #111; --digital-red: #f0909d; --digital-blue: #8ec5f0;
   }
 }
 :root[data-theme="dark"] {
   --text: #e8e6e1; --muted: #b6b1a9; --line: #4a4844; --fog: #24231f; --bg: #1a1917;
-  --link: #f0909d; --link-hover: #ffffff; --black: #111;
+  --link: #f0909d; --link-hover: #ffffff; --black: #111; --digital-red: #f0909d; --digital-blue: #8ec5f0;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 400 1.125rem/1.6 var(--sans); }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 clamp(1.125rem, 1rem + .25vw, 1.3125rem)/1.7 var(--sans); }
 img { max-width: 100%; height: auto; }
 a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover, a:focus { color: var(--link-hover); }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-h1, h2, h3 { font-family: var(--serif); line-height: 1.2; font-weight: 700; margin: 1.6em 0 .5em; }
+h1, h2, h3 { font-family: var(--sans); line-height: 1.2; font-weight: 700; margin: 1.6em 0 .5em; }
 h1 { font-size: clamp(2rem, 4vw, 3rem); margin-top: 0; }
 h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
 h3 { font-size: 1.25rem; }
@@ -45,31 +47,48 @@ h3 { font-size: 1.25rem; }
 .skip { position: absolute; left: -9999px; top: 0; background: #fff; color: #000; padding: 8px 12px; z-index: 10; }
 .skip:focus { left: 8px; top: 8px; }
 
-/* Identity bar */
-.identity { background: var(--cardinal); }
-.identity a { display: inline-block; color: #fff; text-decoration: none; font: 400 1.25rem/1 var(--serif); padding: 8px 0 6px; letter-spacing: .01em; }
+/* Brand bar (Stanford Sites pattern) */
+@font-face { font-family: "Stanford"; src: url("https://www-media.stanford.edu/assets/fonts/stanford.woff") format("woff"); font-display: swap; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.brand-bar { background: var(--cardinal); }
+.brand-bar a { display: inline-block; color: #fff; text-decoration: none; font: 400 1.25rem/1 "Stanford", var(--serif); padding: 8px 0 7px; }
+.brand-bar a:hover, .brand-bar a:focus { color: #fff; }
+
+/* Lockup: "Stanford | Site name" */
+.lockup { display: inline-flex; align-items: center; text-decoration: none; color: var(--text); }
+.lockup:hover, .lockup:focus { color: var(--text); }
+.lockup-wordmark { font: 400 2.875rem/1 "Stanford", var(--serif); color: var(--cardinal); padding: 0 8px 4px 0; letter-spacing: -.01em; }
+.lockup-name { font: 400 1.75rem/1.15 var(--sans); border-left: 1px solid var(--text); padding: 2px 0 2px 8px; }
+@media (max-width: 600px) {
+  .lockup { flex-wrap: wrap; }
+  .lockup-wordmark { font-size: 2.2rem; }
+  .lockup-name { font-size: 1.25rem; border-left: 0; padding-left: 0; flex-basis: 100%; margin-top: 4px; }
+}
 
 /* Masthead */
-.masthead { border-bottom: 1px solid var(--line); background: var(--bg); }
-.masthead-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-top: 18px; padding-bottom: 18px; }
-.site-name { color: var(--text); text-decoration: none; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-.site-short { font: 700 2rem/1 var(--serif); color: var(--cardinal); }
-:root[data-theme="dark"] .site-short { color: var(--link); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .site-short { color: var(--link); } }
-.site-long { font: 600 1.125rem/1.2 var(--sans); color: var(--muted); }
-.menu-toggle { display: none; font: 600 1rem var(--sans); background: none; border: 1px solid var(--line); color: var(--text); padding: 6px 14px; border-radius: 2px; cursor: pointer; }
-.nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 22px; }
-.nav a { color: var(--text); text-decoration: none; font-weight: 600; padding: 6px 0; border-bottom: 3px solid transparent; display: inline-block; }
-.nav a:hover, .nav a[aria-current="page"] { border-bottom-color: var(--cardinal); color: var(--text); }
-@media (max-width: 860px) {
+.masthead { background: var(--bg); box-shadow: 0 3px 6px rgba(0,0,0,.12); position: relative; z-index: 2; }
+.masthead-inner { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 12px 24px; padding-top: 28px; }
+.masthead-right { display: flex; align-items: center; gap: 12px; justify-self: end; }
+.site-search { display: flex; align-items: center; border: 1px solid #b6b1a9; border-radius: 30px; background: var(--bg); padding: 0 6px 0 16px; }
+.site-search input { border: 0; background: transparent; color: var(--text); font: 400 1rem var(--sans); padding: 8px 0; width: 210px; outline: none; }
+.site-search:focus-within { outline: 3px solid var(--focus); outline-offset: 1px; }
+.site-search button { border: 0; background: none; color: var(--digital-red); padding: 6px; cursor: pointer; display: grid; }
+.menu-toggle { display: none; font: 600 1rem var(--sans); background: none; border: 0; color: var(--digital-red); padding: 8px 4px; cursor: pointer; }
+.nav { grid-column: 1 / -1; justify-self: end; }
+.nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 28px; }
+.nav a { display: inline-block; color: var(--digital-red); text-decoration: none; font: 600 1.1875rem/1.4 var(--sans); padding: 14px 0 10px; border-bottom: 6px solid transparent; }
+.nav a:hover, .nav a:focus { color: var(--text); border-bottom-color: var(--text); }
+.nav a[aria-current="page"] { color: var(--text); border-bottom-color: var(--digital-red); }
+@media (max-width: 991px) {
+  .masthead-inner { padding-top: 20px; padding-bottom: 16px; }
+  .site-search { display: none; }
   .menu-toggle { display: inline-block; }
-  .nav { width: 100%; display: none; }
+  .nav { justify-self: stretch; display: none; }
   .nav.open { display: block; }
-  .nav ul { flex-direction: column; gap: 0; border-top: 1px solid var(--line); margin-top: 8px; }
+  .nav ul { flex-direction: column; border-top: 1px solid var(--line); }
   .nav li { border-bottom: 1px solid var(--line); }
-  .nav a { display: block; padding: 12px 0; border-bottom: 0; }
-  .nav a[aria-current="page"] { color: var(--link); }
-  .site-long { font-size: 1rem; }
+  .nav a { display: block; padding: 12px 0; border-bottom: 0; border-left: 6px solid transparent; padding-left: 12px; }
+  .nav a[aria-current="page"] { border-left-color: var(--digital-red); }
 }
 
 /* Heads and hero */
@@ -154,19 +173,28 @@ h3 { font-size: 1.25rem; }
 .pub-type { text-transform: uppercase; letter-spacing: .05em; font-size: .82rem; font-weight: 700; color: var(--muted); }
 .source-note { color: var(--muted); font-size: 1rem; margin-top: 32px; }
 
-/* Footers */
-.site-footer { background: var(--fog); border-top: 1px solid var(--line); margin-top: 64px; padding: 32px 0; font-size: 1rem; }
-.footer-cols { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 40px; }
-.footer-name { font: 700 1.2rem var(--serif); margin: 0 0 6px; }
-.footer-cols p { margin: 0 0 4px; }
-.footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 20px; }
-.global-footer { background: var(--cardinal); color: #fff; padding: 20px 0; font-size: 1rem; }
+/* Local footer */
+.local-footer { background: var(--fog); margin-top: 72px; padding: 40px 0 48px; font-size: 1rem; }
+.local-footer .lockup-wordmark { font-size: 2.4rem; }
+.local-footer .lockup-name { font-size: 1.5rem; }
+.local-footer-cols { display: grid; gap: 24px 48px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 32px; }
+.local-footer p { margin: 0 0 2px; }
+.local-footer ul { list-style: none; margin: 8px 0 0; padding: 0; }
+.local-footer li { margin: 0 0 8px; }
+.local-footer a { color: var(--digital-blue); text-decoration: none; }
+.local-footer a:hover, .local-footer a:focus { color: var(--text); text-decoration: underline; }
+.lf-email { margin-top: 8px !important; }
+
+/* Global footer */
+.global-footer { background: var(--cardinal); color: #fff; padding: 20px 0 22px; }
+.global-footer-inner { display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: flex-start; }
 .global-footer a { color: #fff; text-decoration: none; }
-.global-footer a:hover, .global-footer a:focus { text-decoration: underline; color: #fff; }
-.global-footer ul { list-style: none; padding: 0; margin: 6px 0; display: flex; flex-wrap: wrap; gap: 4px 18px; }
-.global-logo { font: 400 1.5rem var(--serif); }
-.global-footer .small { font-size: .9rem; }
-.global-footer p { margin: 6px 0 0; }
+.global-footer a:hover, .global-footer a:focus { color: #fff; text-decoration: underline; }
+.global-logo { font: 400 2.125rem/.8 "Stanford", var(--serif); text-align: center; padding-top: 6px; }
+.global-footer ul { list-style: none; padding: 0; margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.gf-main a { font: 600 1.125rem var(--sans); }
+.gf-policy a { font: 400 1rem var(--sans); }
+.gf-copy { margin: 4px 0 0; font-size: .875rem; }
 
 /* Pagefind */
 #search { --pagefind-ui-primary: var(--cardinal); --pagefind-ui-text: var(--text); --pagefind-ui-background: var(--bg); --pagefind-ui-border: var(--line); --pagefind-ui-font: var(--sans); }
@@ -184,3 +212,6 @@ h3 { font-size: 1.25rem; }
 .pub-side h2 + * { margin-top: 0; }
 .pub-side > * + h2 { margin-top: 28px; }
 .cite { background: var(--fog); border-left: 4px solid var(--cardinal); padding: 12px 14px; font-size: 1rem; overflow-wrap: anywhere; }
+.local-footer a.lockup, .local-footer a.lockup:hover { color: var(--text); text-decoration: none; }
+.nav-search-mobile { display: none; }
+@media (max-width: 991px) { .nav-search-mobile { display: block; } }

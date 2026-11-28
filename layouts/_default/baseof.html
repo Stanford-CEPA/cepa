@@ -23,21 +23,29 @@
 </head>
 <body class="{{ if .IsHome }}is-home{{ end }} section-{{ .Section }}">
   <a class="skip" href="#main">Skip to main content</a>
-  <div class="identity"><div class="wrap"><a href="https://www.stanford.edu">Stanford University</a></div></div>
+  <div class="brand-bar"><div class="wrap"><a href="https://www.stanford.edu">Stanford University</a></div></div>
   <header class="masthead">
     <div class="wrap masthead-inner">
-      <a class="site-name" href="{{ "/" | relURL }}">
-        <span class="site-short">{{ site.Params.short }}</span>
-        <span class="site-long">{{ site.Title }}</span>
+      <a class="lockup" href="{{ "/" | relURL }}">
+        <span class="lockup-wordmark">Stanford</span>
+        <span class="lockup-name">{{ site.Title }}</span>
       </a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <div class="masthead-right">
+        <form class="site-search" action="{{ "/search/" | relURL }}" role="search">
+          <label class="sr-only" for="site-search">Search this site</label>
+          <input id="site-search" type="search" name="keywords" placeholder="Search this site">
+          <button type="submit" aria-label="Submit search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 22 22" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+        </form>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      </div>
       <nav id="nav" class="nav" aria-label="Main">
         <ul>
+          <li><a href="{{ "/" | relURL }}"{{ if .IsHome }} aria-current="page"{{ end }}>Home</a></li>
           {{- $cur := . }}
           {{- range site.Menus.main }}
           <li><a href="{{ .URL }}"{{ if or ($cur.IsMenuCurrent "main" .) ($cur.HasMenuCurrent "main" .) (eq $cur.Section (strings.TrimPrefix "/" (strings.TrimSuffix "/" .URL))) }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
           {{- end }}
-          <li class="nav-search"><a href="{{ "/search/" | relURL }}" aria-label="Search">Search</a></li>
+          <li class="nav-search-mobile"><a href="{{ "/search/" | relURL }}">Search</a></li>
         </ul>
       </nav>
     </div>
@@ -45,36 +53,52 @@
   <main id="main" data-pagefind-body>
     {{ block "main" . }}{{ end }}
   </main>
-  <footer class="site-footer">
-    <div class="wrap footer-cols">
-      <div>
-        <p class="footer-name">{{ site.Title }}</p>
-        <p>{{ site.Params.address }}</p>
-        <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+  <footer class="local-footer">
+    <div class="wrap">
+      <a class="lockup" href="{{ "/" | relURL }}">
+        <span class="lockup-wordmark">Stanford</span>
+        <span class="lockup-name">{{ site.Title }}</span>
+      </a>
+      <div class="local-footer-cols">
+        <div>
+          <p><strong>{{ site.Params.addressName }}</strong></p>
+          {{ range site.Params.addressLines }}<p>{{ . }}</p>{{ end }}
+          <p class="lf-email"><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+        </div>
+        <div>
+          <p><strong>Explore</strong></p>
+          <ul>{{ range site.Menus.main }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}</ul>
+        </div>
+        <div>
+          <p><strong>Affiliations</strong></p>
+          <ul>
+            <li><a href="https://ed.stanford.edu">Stanford Graduate School of Education</a></li>
+            <li><a href="https://edworkingpapers.com">EdWorkingPapers</a></li>
+          </ul>
+        </div>
       </div>
-      <ul class="footer-links">
-        {{- range site.Menus.main }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
-      </ul>
     </div>
   </footer>
   <div class="global-footer">
-    <div class="wrap">
-      <a class="global-logo" href="https://www.stanford.edu">Stanford University</a>
-      <ul>
-        <li><a href="https://www.stanford.edu">Stanford Home</a></li>
-        <li><a href="https://visit.stanford.edu/plan/">Maps &amp; Directions</a></li>
-        <li><a href="https://www.stanford.edu/search/">Search Stanford</a></li>
-        <li><a href="https://emergency.stanford.edu">Emergency Info</a></li>
-      </ul>
-      <ul class="small">
-        <li><a href="https://www.stanford.edu/site/terms/">Terms of Use</a></li>
-        <li><a href="https://www.stanford.edu/site/privacy/">Privacy</a></li>
-        <li><a href="https://uit.stanford.edu/security/copyright-infringement">Copyright</a></li>
-        <li><a href="https://adminguide.stanford.edu/chapter-1/subchapter-5/policy-1-5-4">Trademarks</a></li>
-        <li><a href="https://non-discrimination.stanford.edu">Non-Discrimination</a></li>
-        <li><a href="https://www.stanford.edu/site/accessibility">Accessibility</a></li>
-      </ul>
-      <p class="small">&copy; Stanford University, Stanford, California 94305.</p>
+    <div class="wrap global-footer-inner">
+      <a class="global-logo" href="https://www.stanford.edu">Stanford<br>University</a>
+      <div>
+        <ul class="gf-main">
+          <li><a href="https://www.stanford.edu">Stanford Home</a></li>
+          <li><a href="https://visit.stanford.edu/plan/">Maps &amp; Directions</a></li>
+          <li><a href="https://www.stanford.edu/search/">Search Stanford</a></li>
+          <li><a href="https://emergency.stanford.edu">Emergency Info</a></li>
+        </ul>
+        <ul class="gf-policy">
+          <li><a href="https://www.stanford.edu/site/terms/">Terms of Use</a></li>
+          <li><a href="https://www.stanford.edu/site/privacy/">Privacy</a></li>
+          <li><a href="https://uit.stanford.edu/security/copyright-infringement">Copyright</a></li>
+          <li><a href="https://adminguide.stanford.edu/chapter-1/subchapter-5/policy-1-5-4">Trademarks</a></li>
+          <li><a href="https://non-discrimination.stanford.edu">Non-Discrimination</a></li>
+          <li><a href="https://www.stanford.edu/site/accessibility">Accessibility</a></li>
+        </ul>
+        <p class="gf-copy">&copy; Stanford University. &nbsp;Stanford, California 94305.</p>
+      </div>
     </div>
   </div>
   {{- $js := resources.Get "js/site.js" | minify | fingerprint }}
