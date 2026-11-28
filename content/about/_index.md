@@ -14,6 +14,6 @@ The Center for Education Policy Analysis (CEPA) at Stanford University brings to
 
 ## Contact
 
-Center for Education Policy Analysis
-Stanford Graduate School of Education
+Center for Education Policy Analysis<br>
+Stanford Graduate School of Education<br>
 507 Lasuen Mall, Stanford, CA 94305

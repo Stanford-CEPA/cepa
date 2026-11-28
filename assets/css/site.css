@@ -19,16 +19,6 @@
   --serif: "Source Serif 4", "Source Serif Pro", Georgia, serif;
   --wrap: 1200px;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --text: #e8e6e1; --muted: #b6b1a9; --line: #4a4844; --fog: #24231f; --bg: #1a1917;
-    --link: #f0909d; --link-hover: #ffffff; --black: #111; --digital-red: #f0909d; --digital-blue: #8ec5f0;
-  }
-}
-:root[data-theme="dark"] {
-  --text: #e8e6e1; --muted: #b6b1a9; --line: #4a4844; --fog: #24231f; --bg: #1a1917;
-  --link: #f0909d; --link-hover: #ffffff; --black: #111; --digital-red: #f0909d; --digital-blue: #8ec5f0;
-}
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -57,13 +47,6 @@ h3 { font-size: 1.25rem; }
 /* Lockup: "Stanford | Site name" */
 .lockup { display: inline-flex; align-items: center; text-decoration: none; color: var(--text); }
 .lockup:hover, .lockup:focus { color: var(--text); }
-.lockup-wordmark { font: 400 2.875rem/1 "Stanford", var(--serif); color: var(--cardinal); padding: 0 8px 4px 0; letter-spacing: -.01em; }
-.lockup-name { font: 400 1.75rem/1.15 var(--sans); border-left: 1px solid var(--text); padding: 2px 0 2px 8px; }
-@media (max-width: 600px) {
-  .lockup { flex-wrap: wrap; }
-  .lockup-wordmark { font-size: 2.2rem; }
-  .lockup-name { font-size: 1.25rem; border-left: 0; padding-left: 0; flex-basis: 100%; margin-top: 4px; }
-}
 
 /* Masthead */
 .masthead { background: var(--bg); box-shadow: 0 3px 6px rgba(0,0,0,.12); position: relative; z-index: 2; }
@@ -175,10 +158,9 @@ h3 { font-size: 1.25rem; }
 
 /* Local footer */
 .local-footer { background: var(--fog); margin-top: 72px; padding: 40px 0 48px; font-size: 1rem; }
-.local-footer .lockup-wordmark { font-size: 2.4rem; }
-.local-footer .lockup-name { font-size: 1.5rem; }
-.local-footer-cols { display: grid; gap: 24px 48px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 32px; }
+.local-footer .local-footer .local-footer-cols { display: grid; gap: 24px 48px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 32px; }
 .local-footer p { margin: 0 0 2px; }
+.local-footer-cols { display: grid; gap: 24px 48px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 32px; }
 .local-footer ul { list-style: none; margin: 8px 0 0; padding: 0; }
 .local-footer li { margin: 0 0 8px; }
 .local-footer a { color: var(--digital-blue); text-decoration: none; }
@@ -215,3 +197,8 @@ h3 { font-size: 1.25rem; }
 .local-footer a.lockup, .local-footer a.lockup:hover { color: var(--text); text-decoration: none; }
 .nav-search-mobile { display: none; }
 @media (max-width: 991px) { .nav-search-mobile { display: block; } }
+
+/* Official lockup image */
+.lockup img { display: block; height: 58px; width: auto; max-width: 100%; }
+.local-footer .lockup img { height: 48px; }
+@media (max-width: 600px) { .lockup img { height: auto; width: 100%; max-width: 340px; } }

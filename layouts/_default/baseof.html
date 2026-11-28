@@ -26,10 +26,7 @@
   <div class="brand-bar"><div class="wrap"><a href="https://www.stanford.edu">Stanford University</a></div></div>
   <header class="masthead">
     <div class="wrap masthead-inner">
-      <a class="lockup" href="{{ "/" | relURL }}">
-        <span class="lockup-wordmark">Stanford</span>
-        <span class="lockup-name">{{ site.Title }}</span>
-      </a>
+      <a class="lockup" href="{{ "/" | relURL }}"><img src="{{ site.Params.logo | relURL }}" alt="Stanford {{ site.Title }}" width="1920" height="232"></a>
       <div class="masthead-right">
         <form class="site-search" action="{{ "/search/" | relURL }}" role="search">
           <label class="sr-only" for="site-search">Search this site</label>
@@ -55,10 +52,7 @@
   </main>
   <footer class="local-footer">
     <div class="wrap">
-      <a class="lockup" href="{{ "/" | relURL }}">
-        <span class="lockup-wordmark">Stanford</span>
-        <span class="lockup-name">{{ site.Title }}</span>
-      </a>
+      <a class="lockup" href="{{ "/" | relURL }}"><img src="{{ site.Params.logo | relURL }}" alt="Stanford {{ site.Title }}" width="1920" height="232"></a>
       <div class="local-footer-cols">
         <div>
           <p><strong>{{ site.Params.addressName }}</strong></p>
