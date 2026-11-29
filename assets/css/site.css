@@ -39,7 +39,7 @@ h3 { font-size: 1.25rem; }
 /* Brand bar (Stanford Sites pattern) */
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .brand-bar { background: var(--cardinal); }
-.brand-bar a { display: inline-block; padding: 9px 0 8px; line-height: 0; }
+.brand-bar a { display: block; width: fit-content; padding: 8px 0; }
 .brand-bar img { display: block; height: 20px; width: auto; }
 .brand-bar a:hover, .brand-bar a:focus { color: #fff; }
 
@@ -171,7 +171,7 @@ h3 { font-size: 1.25rem; }
 .global-footer-inner { display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: flex-start; }
 .global-footer a { color: #fff; text-decoration: none; }
 .global-footer a:hover, .global-footer a:focus { color: #fff; text-decoration: underline; }
-.global-logo { display: block; line-height: 0; }
+.global-logo { display: block; margin-top: 11px; }
 .global-logo img { display: block; width: 125px; height: auto; }
 .global-footer ul { list-style: none; padding: 0; margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 4px 24px; }
 .gf-main a { font: 600 1.125rem var(--sans); }
