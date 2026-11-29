@@ -9,7 +9,7 @@ disableKinds = ["taxonomy", "term"]
   short = "CEPA"
   logo = "/files/stanford_cepa_logo.png"
   description = "The Center for Education Policy Analysis (CEPA) at Stanford University brings together faculty and students to study education policy and inform practice."
-  email = "cepa@stanford.edu"
+  email = "contactcepa@stanford.edu"
   addressName = "Stanford Graduate School of Education"
   addressLines = ["507 Lasuen Mall", "Stanford, CA 94305"]
 
