@@ -1,6 +1,7 @@
 buildFuture = true
 baseURL = "https://cepa.stanford.edu/"
 locale = "en-us"
+timeZone = "America/Los_Angeles"
 title = "Center for Education Policy Analysis"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
