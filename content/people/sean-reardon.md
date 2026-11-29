@@ -16,6 +16,3 @@ ewp_names:
   - Sean Reardon
   - Sean F. Reardon
 ---
-Sean Reardon studies why social and educational inequality arises, how it changes over time and what it means for students. His work examines residential and school segregation and racial, ethnic and socioeconomic gaps in academic achievement.
-
-He also develops ways to measure segregation and achievement gaps, and methods for causal inference in education and social science research.
