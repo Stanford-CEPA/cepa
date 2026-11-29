@@ -1,6 +1,6 @@
 {{ define "main" }}
 <div class="page-head"><div class="wrap">
-  <p class="kicker"><a href="{{ "/events/" | relURL }}">Events</a></p>
+  <p class="kicker"><a href="{{ "events/" | relURL }}">Events</a></p>
   <h1>{{ .Title }}</h1>
   <dl class="facts">
     <dt>When</dt><dd>{{ partial "date.html" .Date }}{{ with .Params.time }}, {{ . }}{{ end }}</dd>
@@ -11,6 +11,6 @@
 </div></div>
 <div class="wrap prose">
   {{ .Content }}
-  {{ with .Params.attachments }}<h2>Materials</h2><ul>{{ range . }}<li><a href="{{ .file | relURL }}">{{ .title | default (path.Base .file) }}</a></li>{{ end }}</ul>{{ end }}
+  {{ with .Params.attachments }}<h2>Materials</h2><ul>{{ range . }}<li><a href="{{ .file | strings.TrimPrefix "/" | relURL }}">{{ .title | default (path.Base .file) }}</a></li>{{ end }}</ul>{{ end }}
 </div>
 {{ end }}

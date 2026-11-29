@@ -3,12 +3,12 @@
 <div class="wrap" data-pagefind-ignore>
   <link href="{{ "pagefind/pagefind-ui.css" | relURL }}" rel="stylesheet">
   <div id="search"></div>
-  <noscript><p>Search needs JavaScript. You can also browse <a href="{{ "/publications/" | relURL }}">Publications</a>.</p></noscript>
+  <noscript><p>Search needs JavaScript. You can also browse <a href="{{ "publications/" | relURL }}">Publications</a>.</p></noscript>
   <script src="{{ "pagefind/pagefind-ui.js" | relURL }}"></script>
   <script>
     window.addEventListener('DOMContentLoaded', function () {
       if (!window.PagefindUI) { document.getElementById('search').innerHTML = '<p>Search is built when the site is published.</p>'; return; }
-      new PagefindUI({ element: '#search', showSubResults: true, showImages: false });
+      new PagefindUI({ element: "#search", baseUrl: "{{ site.Home.RelPermalink }}", showSubResults: true, showImages: false });
       var q = new URLSearchParams(location.search).get('keywords');
       if (q) { var i = document.querySelector('#search input'); if (i) { i.value = q; i.dispatchEvent(new Event('input')); } }
     });

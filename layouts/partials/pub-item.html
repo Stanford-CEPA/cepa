@@ -1,9 +1,9 @@
 {{- $p := .p }}{{ $people := .people -}}
 <li class="pub" data-faculty="{{ delimit $p.faculty " " }}" data-type="{{ $p.type }}" data-year="{{ $p.year }}">
-  <p class="pub-title"><a href="{{ printf "/publications/%s/" $p.slug | relURL }}">{{ $p.title }}</a></p>
+  <p class="pub-title"><a href="{{ printf "publications/%s/" $p.slug | relURL }}">{{ $p.title }}</a></p>
   <p class="pub-authors">{{ range $i, $a := $p.authors }}{{ if $i }}, {{ end }}{{ $a }}{{ end }}{{ if gt $p.more_authors 0 }}, and {{ $p.more_authors }} more{{ end }}</p>
   {{- if .excerpt }}{{ with $p.abstract | default $p.question }}
-  <p class="pub-excerpt">{{ . | plainify | truncate 300 "…" }} <a class="pub-more" href="{{ printf "/publications/%s/" $p.slug | relURL }}" aria-label="More about {{ $p.title }}">more →</a></p>
+  <p class="pub-excerpt">{{ . | plainify | truncate 300 "…" }} <a class="pub-more" href="{{ printf "publications/%s/" $p.slug | relURL }}" aria-label="More about {{ $p.title }}">more →</a></p>
   {{- end }}{{ end }}
   <p class="pub-meta">
     <span class="pub-type">{{ $p.type }}</span>

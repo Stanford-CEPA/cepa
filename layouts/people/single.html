@@ -1,6 +1,6 @@
 {{ define "main" }}
 <div class="page-head"><div class="wrap person-head">
-  {{ if .Params.photo }}<img class="person-photo" src="{{ .Params.photo | relURL }}" alt="Photo of {{ .Title }}" width="200" height="200">
+  {{ if .Params.photo }}<img class="person-photo" src="{{ .Params.photo | strings.TrimPrefix "/" | relURL }}" alt="Photo of {{ .Title }}" width="200" height="200">
   {{ else }}<span class="avatar avatar-lg" aria-hidden="true">{{ $w := split (replaceRE `[^A-Za-z ]` "" .Title) " " }}{{ substr (index $w 0) 0 1 }}{{ substr (index $w (sub (len $w) 1)) 0 1 }}</span>{{ end }}
   <div>
     <h1>{{ .Title }}</h1>
@@ -10,7 +10,7 @@
       {{ with .Params.email }}<li><a href="mailto:{{ . }}">{{ . }}</a></li>{{ end }}
       {{ with .Params.profile_url }}<li><a href="{{ . }}">Stanford GSE profile</a></li>{{ end }}
       {{ with .Params.website }}<li><a href="{{ . }}">Personal website</a></li>{{ end }}
-      {{ with .Params.cv }}<li><a href="{{ . | relURL }}">CV (PDF)</a></li>{{ end }}
+      {{ with .Params.cv }}<li><a href="{{ . | strings.TrimPrefix "/" | relURL }}">CV (PDF)</a></li>{{ end }}
     </ul>
   </div>
 </div></div>
@@ -22,7 +22,7 @@
   {{ with $mine }}
   <h2>Publications</h2>
   <ul class="pub-list">{{ range first 10 . }}{{ partial "pub-item.html" (dict "p" . "people" $pubs.people) }}{{ end }}</ul>
-  <p><a class="more" href="{{ "/publications/" | relURL }}?faculty={{ $key }}">All {{ len . }} publications by {{ $.Title }}</a></p>
+  <p><a class="more" href="{{ "publications/" | relURL }}?faculty={{ $key }}">All {{ len . }} publications by {{ $.Title }}</a></p>
   {{ end }}
 </div>
 {{ end }}
