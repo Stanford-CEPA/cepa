@@ -137,7 +137,7 @@ h3 { font-size: 1.25rem; }
 .event h3 { margin: 0 0 4px; font-size: 1.15rem; }
 .event h3 a { text-decoration: none; }
 .event h3 a:hover { text-decoration: underline; }
-.event-date { flex: none; width: 64px; text-align: center; background: var(--digital-blue); color: #fff; padding: 8px 0; line-height: 1; }
+.event-date { flex: none; width: 64px; text-align: center; background: var(--digital-blue); color: #fff; padding: 8px 0; line-height: 1; border-radius: .5rem; }
 .event-date .m { display: block; text-transform: uppercase; font-weight: 700; font-size: .85rem; color: #fff; }
 .event-date .d { display: block; font: 700 1.7rem/1.1 var(--sans); }
 .past .event-date { background: var(--muted); }
