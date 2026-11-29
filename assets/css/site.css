@@ -137,10 +137,10 @@ h3 { font-size: 1.25rem; }
 .event h3 { margin: 0 0 4px; font-size: 1.15rem; }
 .event h3 a { text-decoration: none; }
 .event h3 a:hover { text-decoration: underline; }
-.event-date { flex: none; width: 64px; text-align: center; border: 2px solid var(--cardinal); padding: 6px 0; line-height: 1; }
-.event-date .m { display: block; text-transform: uppercase; font-weight: 700; font-size: .85rem; color: var(--digital-red); }
+.event-date { flex: none; width: 64px; text-align: center; background: var(--digital-blue); color: #fff; padding: 8px 0; line-height: 1; }
+.event-date .m { display: block; text-transform: uppercase; font-weight: 700; font-size: .85rem; color: #fff; }
 .event-date .d { display: block; font: 700 1.7rem/1.1 var(--sans); }
-.past .event-date { border-color: var(--line); }
+.past .event-date { background: var(--muted); }
 
 /* Publications */
 .pub-filters { display: grid; gap: 12px 20px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); background: var(--fog); padding: 20px; border: 1px solid var(--line); }
