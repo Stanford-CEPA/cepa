@@ -28,6 +28,7 @@ content:
     path: content/about/_index.md
     fields:
       - { name: title, label: Title, type: string, required: true }
+      - { name: draft, label: "Hide from site (draft)", type: boolean, description: "Tick and save to take this page off the site. Untick to bring it back. Nothing is deleted." }
       - { name: description, label: Summary line, type: text }
       - { name: body, label: Page text, type: rich-text }
 
@@ -37,6 +38,7 @@ content:
     path: content/training/_index.md
     fields:
       - { name: title, label: Title, type: string, required: true }
+      - { name: draft, label: "Hide from site (draft)", type: boolean, description: "Tick and save to take this page off the site. Untick to bring it back. Nothing is deleted." }
       - { name: description, label: Summary line, type: text }
       - { name: body, label: Page text, type: rich-text }
 
@@ -51,6 +53,7 @@ content:
       primary: title
     fields:
       - { name: title, label: Name, type: string, required: true }
+      - { name: draft, label: "Hide from site (draft)", type: boolean, description: "Tick and save to take this page off the site. Untick to bring it back. Nothing is deleted." }
       - name: role
         label: Group
         type: select
@@ -87,6 +90,7 @@ content:
       primary: title
     fields:
       - { name: title, label: Name, type: string, required: true }
+      - { name: draft, label: "Hide from site (draft)", type: boolean, description: "Tick and save to take this page off the site. Untick to bring it back. Nothing is deleted." }
       - { name: program, label: Program, type: string, description: "e.g. PhD student, Economics of Education" }
       - { name: photo, label: Photo (square), type: image, options: { media: images } }
       - { name: advisors, label: Advisors, type: string, list: true }
@@ -126,6 +130,7 @@ content:
       primary: title
     fields:
       - { name: title, label: Title, type: string, required: true }
+      - { name: draft, label: "Hide from site (draft)", type: boolean, description: "Tick and save to take this page off the site. Untick to bring it back. Nothing is deleted." }
       - { name: date, label: Date and start time, type: date, required: true, options: { time: true } }
       - { name: time, label: Time as shown, type: string, description: "e.g. 12:00–1:15 pm PT" }
       - { name: location, label: Location, type: string }
@@ -151,6 +156,7 @@ content:
       primary: title
     fields:
       - { name: title, label: Headline, type: string, required: true }
+      - { name: draft, label: "Hide from site (draft)", type: boolean, description: "Tick and save to take this page off the site. Untick to bring it back. Nothing is deleted." }
       - { name: date, label: Date, type: date, required: true }
       - { name: author, label: Author, type: string }
       - { name: image, label: Image, type: image, options: { media: images } }

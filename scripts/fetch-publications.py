@@ -83,6 +83,8 @@ def people():
         if p.name.startswith("_"):
             continue
         fm = front_matter(p)
+        if str(fm.get("draft", "")).lower() == "true":
+            continue  # hidden in Pages CMS: leave their papers out too
         oa = fm.get("openalex") or []
         names = fm.get("ewp_names") or []
         if isinstance(oa, str):
