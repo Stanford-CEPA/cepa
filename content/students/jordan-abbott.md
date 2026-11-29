@@ -6,6 +6,6 @@ interests: []
 email: ""
 website: ""
 linkedin: https://www.linkedin.com/in/jordan-abbott-idb/
-photo: ""
+photo: "/images/people/jordan-abbott.jpg"
 alumni: false
 ---
