@@ -3,7 +3,7 @@ title: Katharine Sadowski
 role: Faculty
 position: "Assistant Professor"
 email: ""
-photo: ""
+photo: "/images/people/katharine-sadowski.jpg"
 profile_url: https://ed.stanford.edu/faculty/ksadow
 titles:
   - "Assistant Professor, Graduate School of Education"
