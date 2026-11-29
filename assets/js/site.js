@@ -9,12 +9,12 @@
 })();
 
 // Publications: filters + pages. Every paper is in the HTML (for search
-// engines and site search); the script shows the matches 25 at a time.
+// engines and site search); the script shows the matches 24 at a time (12 rows of 2).
 // State lives in the URL (?faculty=&type=&from=&keywords=&page=).
 (function () {
   var form = document.querySelector('.pub-filters');
   if (!form) return;
-  var PER = 25, KEYS = ['faculty', 'type', 'from', 'keywords'];
+  var PER = 24, KEYS = ['faculty', 'type', 'from', 'keywords'];
   var items = Array.prototype.slice.call(document.querySelectorAll('#pub-list .pub'));
   var count = document.getElementById('pub-count');
   var pager = document.querySelector('.pager');

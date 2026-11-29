@@ -232,3 +232,14 @@ h3 { font-size: 1.25rem; }
 .pager-cur { font-weight: 700; border-bottom-color: var(--digital-red); }
 .pager-gap { min-width: 1em; color: var(--muted); }
 .pub-count { scroll-margin-top: 16px; }
+
+/* Publications page: two cards per row (one on phones) */
+.pub-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 8px; }
+.pub-cards .pub { background: var(--fog); border: 0; padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; }
+.pub-cards .pub[hidden] { display: none; }
+.pub-cards .pub-meta { order: 3; }
+.pub-cards .pub-excerpt { order: 4; margin-top: 4px; }
+.pub-excerpt { font-size: 1rem; line-height: 1.6; }
+.pub-more { color: var(--digital-blue); font-weight: 400; white-space: nowrap; }
+.pub-more:hover, .pub-more:focus { color: var(--text); }
+@media (max-width: 767px) { .pub-cards { grid-template-columns: 1fr; } }
