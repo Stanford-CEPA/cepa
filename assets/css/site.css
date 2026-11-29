@@ -150,11 +150,13 @@ h3 { font-size: 1.25rem; }
 .pub-list { list-style: none; margin: 0; padding: 0; }
 .pub { padding: 16px 0; border-bottom: 1px solid var(--line); }
 .pub p { margin: 0; }
-.pub-title { font-weight: 700; font-size: 1.1rem; line-height: 1.35; }
+.pub-title { font: 700 1.2rem/1.25 var(--sans); margin-bottom: 4px; }
 .pub-title a { text-decoration: none; }
 .pub-title a:hover { text-decoration: underline; }
-.pub-authors { color: var(--text); }
+.pub-authors { color: var(--text); font-size: 1rem; }
 .pub-meta { color: var(--muted); font-size: 1rem; }
+.pub-meta a { color: var(--digital-blue); font-weight: 400; }
+.pub-meta a:hover, .pub-meta a:focus { color: var(--text); }
 .pub-type { text-transform: uppercase; letter-spacing: .05em; font-size: .82rem; font-weight: 700; color: var(--muted); }
 .source-note { color: var(--muted); font-size: 1rem; margin-top: 32px; }
 
