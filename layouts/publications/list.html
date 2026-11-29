@@ -25,7 +25,7 @@
   </form>
   <p class="pub-count" id="pub-count" aria-live="polite">{{ len $pubs.items }} publications</p>
   <ul class="pub-list pub-cards" id="pub-list">
-    {{ range $pubs.items }}{{ partial "pub-item.html" (dict "p" . "people" $pubs.people "excerpt" true) }}{{ end }}
+    {{ range $pubs.items }}{{ partial "pub-item.html" (dict "p" . "people" $pubs.people) }}{{ end }}
   </ul>
   <nav class="pager" aria-label="Publication pages" hidden></nav>
   <p class="pub-none" hidden>No publications match. Try fewer filters.</p>
