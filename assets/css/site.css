@@ -10,10 +10,10 @@
   --fog: #f4f4f4;
   --sandstone: #d2c295;
   --bg: #ffffff;
-  --link: #b1040e;
+  --link: #2e2d29;
   --digital-red: #b1040e;
   --digital-blue: #006cb8;
-  --link-hover: #2e2d29;
+  --link-hover: #b1040e;
   --focus: #006cb8;
   --sans: "Source Sans 3", "Source Sans Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --wrap: 1200px;
@@ -23,8 +23,8 @@
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 400 clamp(1.125rem, 1rem + .25vw, 1.3125rem)/1.7 var(--sans); }
 img { max-width: 100%; height: auto; }
-a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-a:hover, a:focus { color: var(--link-hover); }
+a { color: var(--link); font-weight: 700; text-decoration: none; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover, a:focus { color: var(--link-hover); text-decoration: underline; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 h1, h2, h3 { font-family: var(--sans); line-height: 1.2; font-weight: 700; margin: 1.6em 0 .5em; }
 h1 { font-size: clamp(2rem, 4vw, 3rem); margin-top: 0; }
@@ -83,7 +83,7 @@ h3 { font-size: 1.25rem; }
 .hero .lede { color: #dad7cb; }
 .hero-links { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
 .btn { display: inline-block; background: var(--cardinal); color: #fff; text-decoration: none; font-weight: 600; padding: 10px 20px; border: 2px solid var(--cardinal); border-radius: 2px; }
-.btn:hover, .btn:focus { background: var(--cardinal-dark); color: #fff; }
+.btn:hover, .btn:focus { background: var(--cardinal-dark); color: #fff; text-decoration: none; }
 .btn-ghost { background: transparent; border-color: #fff; }
 .btn-ghost:hover, .btn-ghost:focus { background: #fff; color: var(--black); }
 .band { background: var(--fog); padding: 8px 0 40px; margin: 40px 0; }
@@ -110,7 +110,7 @@ h3 { font-size: 1.25rem; }
 .card h3 a { text-decoration: none; }
 .card h3 a:hover { text-decoration: underline; }
 .card p { margin: 0 0 8px; }
-.person-card a { text-decoration: none; display: block; }
+.person-card a, .person-card a:hover { text-decoration: none; display: block; }
 .person-card img, .person-card .avatar { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; margin-bottom: 14px; }
 .card-title { display: block; font: 700 1.2rem/1.25 var(--sans); }
 .person-card a:hover .card-title { text-decoration: underline; }
@@ -135,7 +135,7 @@ h3 { font-size: 1.25rem; }
 .event h3 a { text-decoration: none; }
 .event h3 a:hover { text-decoration: underline; }
 .event-date { flex: none; width: 64px; text-align: center; border: 2px solid var(--cardinal); padding: 6px 0; line-height: 1; }
-.event-date .m { display: block; text-transform: uppercase; font-weight: 700; font-size: .85rem; color: var(--link); }
+.event-date .m { display: block; text-transform: uppercase; font-weight: 700; font-size: .85rem; color: var(--digital-red); }
 .event-date .d { display: block; font: 700 1.7rem/1.1 var(--sans); }
 .past .event-date { border-color: var(--line); }
 
@@ -161,7 +161,7 @@ h3 { font-size: 1.25rem; }
 .local-footer-cols { display: grid; gap: 24px 48px; grid-template-columns: repeat(auto-fit, minmax(240px, 360px)); margin-top: 32px; }
 .local-footer ul { list-style: none; margin: 8px 0 0; padding: 0; }
 .local-footer li { margin: 0 0 8px; }
-.local-footer a { color: var(--digital-blue); text-decoration: none; }
+.local-footer a { color: var(--digital-blue); font-weight: 400; text-decoration: none; }
 .local-footer a:hover, .local-footer a:focus { color: var(--text); text-decoration: underline; }
 .lf-email { margin-top: 8px !important; }
 
@@ -184,7 +184,7 @@ h3 { font-size: 1.25rem; }
 .pub-h1 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); max-width: 30em; }
 .pub-byline a { color: inherit; }
 .pub-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 0; }
-.btn-outline { background: transparent; color: var(--link); border-color: currentColor; }
+.btn-outline { background: transparent; color: var(--digital-red); border-color: currentColor; }
 .btn-outline:hover, .btn-outline:focus { background: var(--cardinal); border-color: var(--cardinal); color: #fff; }
 .pub-body { display: grid; gap: 8px 56px; }
 @media (min-width: 900px) { .pub-body { grid-template-columns: minmax(0, 1fr) 320px; } }
