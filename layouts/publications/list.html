@@ -23,10 +23,11 @@
       </select>
     </label>
   </form>
-  <p class="pub-count" aria-live="polite"><span id="pub-shown">{{ len $pubs.items }}</span> of {{ len $pubs.items }} publications</p>
+  <p class="pub-count" id="pub-count" aria-live="polite">{{ len $pubs.items }} publications</p>
   <ul class="pub-list" id="pub-list">
     {{ range $pubs.items }}{{ partial "pub-item.html" (dict "p" . "people" $pubs.people) }}{{ end }}
   </ul>
+  <nav class="pager" aria-label="Publication pages" hidden></nav>
   <p class="pub-none" hidden>No publications match. Try fewer filters.</p>
   <p class="source-note">Updated {{ $pubs.updated }} from <a href="https://openalex.org">OpenAlex</a> and <a href="https://edworkingpapers.com">EdWorkingPapers</a>. Missing or wrong entries? Email <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>.</p>
 </div>

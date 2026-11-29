@@ -223,3 +223,12 @@ h3 { font-size: 1.25rem; }
 .tab-list button { background: none; border: 0; border-bottom: 6px solid transparent; padding: 10px 0 8px; margin-bottom: -1px; font: 600 1.1875rem/1.4 var(--sans); color: var(--text); cursor: pointer; }
 .tab-list button:hover, .tab-list button:focus-visible { color: var(--digital-red); border-bottom-color: var(--digital-red); }
 .tab-list button[aria-selected="true"] { border-bottom-color: var(--digital-red); }
+
+/* Publication pages */
+.pager { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin: 28px 0 0; font-size: 1.0625rem; }
+.pager a, .pager-cur, .pager-gap { display: inline-block; min-width: 2.25em; padding: 6px 8px 4px; text-align: center; border-bottom: 4px solid transparent; }
+.pager a { color: var(--text); font-weight: 600; text-decoration: none; }
+.pager a:hover, .pager a:focus { color: var(--digital-red); border-bottom-color: var(--digital-red); text-decoration: none; }
+.pager-cur { font-weight: 700; border-bottom-color: var(--digital-red); }
+.pager-gap { min-width: 1em; color: var(--muted); }
+.pub-count { scroll-margin-top: 16px; }
