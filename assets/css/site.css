@@ -183,7 +183,17 @@ h3 { font-size: 1.25rem; }
 .gf-copy { margin: 4px 0 0; font-size: .875rem; }
 
 /* Pagefind */
-#search { --pagefind-ui-primary: var(--cardinal); --pagefind-ui-text: var(--text); --pagefind-ui-background: var(--bg); --pagefind-ui-border: var(--line); --pagefind-ui-font: var(--sans); }
+#search, #search .pagefind-ui { --pagefind-ui-scale: 1; --pagefind-ui-primary: var(--digital-red); --pagefind-ui-text: var(--text); --pagefind-ui-background: var(--bg); --pagefind-ui-border: #8f8f8f; --pagefind-ui-border-width: 1px; --pagefind-ui-border-radius: 0; --pagefind-ui-tag: var(--fog); --pagefind-ui-font: var(--sans); }
+#search .pagefind-ui__search-input { font: 400 1.125rem var(--sans); }
+#search .pagefind-ui__message { font-size: 1rem; color: var(--muted); }
+#search .pagefind-ui__result-title { font: 700 1.2rem/1.25 var(--sans); }
+#search .pagefind-ui__result-link { color: var(--text); text-decoration: none; }
+#search .pagefind-ui__result-link:hover { color: var(--digital-red); text-decoration: underline; }
+#search .pagefind-ui__result-excerpt { font-size: 1rem; line-height: 1.6; margin-top: 6px; }
+#search .pagefind-ui__result-excerpt mark { background: #fff3a8; color: inherit; }
+#search .pagefind-ui__button { font: 600 1rem var(--sans); color: var(--text); border-radius: 0; }
+#search .pagefind-ui__button:hover { color: var(--digital-red); border-color: var(--digital-red); }
+#search .pagefind-ui__search-clear { font-size: 1rem; }
 
 /* Publication pages */
 .pub-h1 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); max-width: 30em; }

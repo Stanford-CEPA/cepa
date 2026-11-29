@@ -23,7 +23,7 @@ python3 scripts/fetch-publications.py   # refresh data/publications.json (option
 hugo server                             # preview at http://localhost:1313
 ```
 
-The site search (Pagefind) is built only when the site is published. To test it locally, run `hugo && npx pagefind --site public` and serve `public/`.
+The site search (Pagefind) is built only when the site is published. To test it locally, run `hugo --cleanDestinationDir && npx pagefind --site public` and serve `public/`.
 
 | Path | What |
 |---|---|
