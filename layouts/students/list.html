@@ -6,7 +6,16 @@
   {{ $alum := where .Pages "Params.alumni" true }}
   {{ with $cur }}<h2>Current students</h2>
   <ul class="card-grid people-grid">{{ range .ByTitle }}{{ partial "person-card.html" . }}{{ end }}</ul>{{ end }}
-  {{ with $alum }}<h2>Alumni</h2>
-  <ul class="alumni">{{ range .ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.now }}: {{ . }}{{ end }}</li>{{ end }}</ul>{{ end }}
+  {{ $data := hugo.Data.alumni.items | default slice }}
+  {{ $grad := where $data "group" "!=" "Undergraduate" }}
+  {{ $ug := where $data "group" "Undergraduate" }}
+  {{ if or $alum $grad }}<h2>Alumni</h2>
+  <p class="count-note">{{ add (len $alum) (len $grad) }} former CEPA graduate students and fellows.</p>
+  <ul class="alumni-list">
+    {{ range $alum.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.now }}<span>{{ . }}</span>{{ end }}</li>{{ end }}
+    {{ range $grad }}<li>{{ if .link }}<a href="{{ .link }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}{{ with .year }} <em class="yr">{{ . }}</em>{{ end }}{{ with .now }}<span>{{ . }}</span>{{ end }}</li>{{ end }}
+  </ul>{{ end }}
+  {{ with $ug }}<h2>Undergraduate research assistants</h2>
+  <ul class="alumni-list">{{ range . }}<li>{{ if .link }}<a href="{{ .link }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}{{ with .year }} <em class="yr">{{ . }}</em>{{ end }}{{ with .now }}<span>{{ . }}</span>{{ end }}</li>{{ end }}</ul>{{ end }}
 </div>
 {{ end }}

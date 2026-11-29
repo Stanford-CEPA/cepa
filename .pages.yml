@@ -90,6 +90,26 @@ content:
       - { name: now, label: Current position (alumni), type: string }
       - { name: body, label: Bio, type: rich-text }
 
+  - name: alumni
+    label: Alumni list
+    type: file
+    path: data/alumni.yaml
+    format: yaml
+    fields:
+      - name: items
+        label: Alumni
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - name: group
+            label: Group
+            type: select
+            options: { values: [Graduate, Undergraduate] }
+          - { name: year, label: Year graduated, type: string }
+          - { name: now, label: Current position, type: string }
+          - { name: link, label: Link (profile or website), type: string }
+
   - name: events
     label: Events
     type: collection

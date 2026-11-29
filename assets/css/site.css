@@ -204,3 +204,11 @@ h3 { font-size: 1.25rem; }
 .lockup img { display: block; height: 58px; width: auto; max-width: 100%; }
 .local-footer .lockup img { height: 48px; }
 @media (max-width: 600px) { .lockup img { height: auto; width: 100%; max-width: 340px; } }
+
+/* Alumni lists */
+.alumni-list { list-style: none; padding: 0; margin: 16px 0 40px; columns: 4 200px; column-gap: 32px; }
+.alumni-list li { break-inside: avoid; padding: 4px 0; }
+.alumni-list a { font-weight: 600; }
+.alumni-list span { display: block; color: var(--muted); font-size: .9375rem; }
+.count-note { color: var(--muted); margin: 0; }
+.alumni-list .yr { font-style: normal; color: var(--muted); }
