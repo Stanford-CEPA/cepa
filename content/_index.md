@@ -1,4 +1,4 @@
 ---
 title: Center for Education Policy Analysis
-lede: CEPA brings together Stanford faculty and students to study education policy and inform practice.
+lede: Rigorous research that leads to real solutions for students, schools and policymakers.
 ---
