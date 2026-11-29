@@ -6,6 +6,6 @@ interests: []
 email: ""
 website: ""
 linkedin: https://www.linkedin.com/in/laurel-bliss-21485b145/
-photo: ""
+photo: "/images/people/laurel-bliss.jpg"
 alumni: false
 ---
