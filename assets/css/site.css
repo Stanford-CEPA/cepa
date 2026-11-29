@@ -16,7 +16,6 @@
   --link-hover: #2e2d29;
   --focus: #006cb8;
   --sans: "Source Sans 3", "Source Sans Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --serif: Georgia, serif; /* fallback for the Stanford wordmark only */
   --wrap: 1200px;
 }
 
@@ -38,10 +37,10 @@ h3 { font-size: 1.25rem; }
 .skip:focus { left: 8px; top: 8px; }
 
 /* Brand bar (Stanford Sites pattern) */
-@font-face { font-family: "Stanford"; src: url("https://www-media.stanford.edu/assets/fonts/stanford.woff") format("woff"); font-display: swap; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .brand-bar { background: var(--cardinal); }
-.brand-bar a { display: inline-block; color: #fff; text-decoration: none; font: 400 1.25rem/1 "Stanford", var(--serif); padding: 8px 0 7px; }
+.brand-bar a { display: inline-block; padding: 9px 0 8px; line-height: 0; }
+.brand-bar img { display: block; height: 20px; width: auto; }
 .brand-bar a:hover, .brand-bar a:focus { color: #fff; }
 
 /* Lockup: "Stanford | Site name" */
@@ -172,7 +171,8 @@ h3 { font-size: 1.25rem; }
 .global-footer-inner { display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: flex-start; }
 .global-footer a { color: #fff; text-decoration: none; }
 .global-footer a:hover, .global-footer a:focus { color: #fff; text-decoration: underline; }
-.global-logo { font: 400 2.125rem/.8 "Stanford", var(--serif); text-align: center; padding-top: 6px; }
+.global-logo { display: block; line-height: 0; }
+.global-logo img { display: block; width: 125px; height: auto; }
 .global-footer ul { list-style: none; padding: 0; margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 4px 24px; }
 .gf-main a { font: 600 1.125rem var(--sans); }
 .gf-policy a { font: 400 1rem var(--sans); }

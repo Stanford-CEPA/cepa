@@ -23,7 +23,7 @@
 </head>
 <body class="{{ if .IsHome }}is-home{{ end }} section-{{ .Section }}">
   <a class="skip" href="#main">Skip to main content</a>
-  <div class="brand-bar"><div class="wrap"><a href="https://www.stanford.edu">Stanford University</a></div></div>
+  <div class="brand-bar"><div class="wrap"><a href="https://www.stanford.edu"><img src="{{ "files/stanford_logo_white.svg" | relURL }}" alt="Stanford University" width="357" height="44"></a></div></div>
   <header class="masthead">
     <div class="wrap masthead-inner">
       <a class="lockup" href="{{ "/" | relURL }}"><img src="{{ site.Params.logo | relURL }}" alt="Stanford {{ site.Title }}" width="1920" height="232"></a>
@@ -75,7 +75,7 @@
   </footer>
   <div class="global-footer">
     <div class="wrap global-footer-inner">
-      <a class="global-logo" href="https://www.stanford.edu">Stanford<br>University</a>
+      <a class="global-logo" href="https://www.stanford.edu"><img src="{{ "files/logo-su-white.webp" | relURL }}" alt="Stanford University" width="739" height="329"></a>
       <div>
         <ul class="gf-main">
           <li><a href="https://www.stanford.edu">Stanford Home</a></li>
