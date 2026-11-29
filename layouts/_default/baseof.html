@@ -28,7 +28,7 @@
     <div class="wrap masthead-inner">
       <a class="lockup" href="{{ site.Home.RelPermalink }}"><img src="{{ site.Params.logo | strings.TrimPrefix "/" | relURL }}" alt="Stanford {{ site.Title }}" width="1920" height="232"></a>
       <div class="masthead-right">
-        <form class="site-search" action="{{ "search/" | relURL }}" role="search">
+        <form class="site-search" action="{{ partial "url" "/search" }}" role="search">
           <label class="sr-only" for="site-search">Search this site</label>
           <input id="site-search" type="search" name="keywords" placeholder="Search this site">
           <button type="submit" aria-label="Submit search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 22 22" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
@@ -42,7 +42,7 @@
           {{- range site.Menus.main }}
           <li><a href="{{ .URL }}"{{ if or ($cur.IsMenuCurrent "main" .) ($cur.HasMenuCurrent "main" .) (eq $cur.Section (strings.TrimPrefix "/" (strings.TrimSuffix "/" .URL))) }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
           {{- end }}
-          <li class="nav-search-mobile"><a href="{{ "search/" | relURL }}">Search</a></li>
+          <li class="nav-search-mobile"><a href="{{ partial "url" "/search" }}">Search</a></li>
         </ul>
       </nav>
     </div>

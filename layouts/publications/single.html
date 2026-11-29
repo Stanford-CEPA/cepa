@@ -3,10 +3,10 @@
 {{ $people := hugo.Data.publications.people }}
 {{ $doi := cond (ne $p.doi "") (printf "https://doi.org/%s" $p.doi) "" }}
 <div class="page-head"><div class="wrap">
-  <p class="kicker"><a href="{{ "publications/" | relURL }}">Publications</a> · {{ $p.type }}</p>
+  <p class="kicker"><a href="{{ partial "url" "/publications" }}">Publications</a> · {{ $p.type }}</p>
   <h1 class="pub-h1">{{ .Title }}</h1>
   <p class="lede pub-byline">
-    {{- range $i, $a := $p.authors }}{{ if $i }}, {{ end }}{{ $hit := "" }}{{ range $k, $v := $people }}{{ if and (in $p.faculty $k) (eq (lower (replaceRE `[^A-Za-z]` "" (index (split $v " ") 0))) (lower (replaceRE `[^A-Za-z]` "" (index (split $a " ") 0)))) (eq (lower (index (split $v " ") (sub (len (split $v " ")) 1))) (lower (index (split $a " ") (sub (len (split $a " ")) 1)))) }}{{ $hit = $k }}{{ end }}{{ end }}{{ if $hit }}<a href="{{ printf "people/%s/" $hit | relURL }}">{{ $a }}</a>{{ else }}{{ $a }}{{ end }}{{ end }}
+    {{- range $i, $a := $p.authors }}{{ if $i }}, {{ end }}{{ $hit := "" }}{{ range $k, $v := $people }}{{ if and (in $p.faculty $k) (eq (lower (replaceRE `[^A-Za-z]` "" (index (split $v " ") 0))) (lower (replaceRE `[^A-Za-z]` "" (index (split $a " ") 0)))) (eq (lower (index (split $v " ") (sub (len (split $v " ")) 1))) (lower (index (split $a " ") (sub (len (split $a " ")) 1)))) }}{{ $hit = $k }}{{ end }}{{ end }}{{ if $hit }}<a href="{{ partial "url" (printf "/people/%s" $hit) }}">{{ $a }}</a>{{ else }}{{ $a }}{{ end }}{{ end }}
     {{- if gt $p.more_authors 0 }}, and {{ $p.more_authors }} more{{ end }}
   </p>
   <p class="meta">{{ with $p.venue }}<em>{{ . }}</em> · {{ end }}{{ if $p.date }}{{ partial "date.html" .Date }}{{ else }}{{ $p.year }}{{ end }}</p>
@@ -35,7 +35,7 @@
     <p class="cite" id="cite">{{ delimit $auth ", " ", & " }}{{ if gt $p.more_authors 0 }}, et al.{{ end }} ({{ $p.year }}). {{ .Title }}.{{ with $p.venue }} <em>{{ . }}</em>.{{ end }}{{ with $doi }} {{ . }}{{ end }}</p>
     <button class="btn btn-outline copy" data-copy="#cite" type="button">Copy citation</button>
     <h2>CEPA faculty</h2>
-    <ul class="plain-list">{{ range $p.faculty }}<li><a href="{{ printf "people/%s/" . | relURL }}">{{ index $people . }}</a></li>{{ end }}</ul>
+    <ul class="plain-list">{{ range $p.faculty }}<li><a href="{{ partial "url" (printf "/people/%s" .) }}">{{ index $people . }}</a></li>{{ end }}</ul>
     {{ with $p.cited_by }}<p class="meta">Cited by {{ . }} (OpenAlex)</p>{{ end }}
   </aside>
 </div>

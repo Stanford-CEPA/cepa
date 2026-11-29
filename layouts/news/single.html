@@ -1,6 +1,6 @@
 {{ define "main" }}
 <div class="page-head"><div class="wrap">
-  <p class="kicker"><a href="{{ "news/" | relURL }}">News</a></p>
+  <p class="kicker"><a href="{{ partial "url" "/news" }}">News</a></p>
   <h1>{{ .Title }}</h1>
   <p class="meta">{{ partial "date.html" .Date }}{{ with .Params.author }} · {{ . }}{{ end }}</p>
 </div></div>

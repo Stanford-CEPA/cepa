@@ -22,7 +22,7 @@
   {{ with $mine }}
   <h2>Publications</h2>
   <ul class="pub-list">{{ range first 10 . }}{{ partial "pub-item.html" (dict "p" . "people" $pubs.people) }}{{ end }}</ul>
-  <p><a class="more" href="{{ "publications/" | relURL }}?faculty={{ $key }}">All {{ len . }} publications by {{ $.Title }}</a></p>
+  <p><a class="more" href="{{ partial "url" "/publications" }}?faculty={{ $key }}">All {{ len . }} publications by {{ $.Title }}</a></p>
   {{ end }}
 </div>
 {{ end }}

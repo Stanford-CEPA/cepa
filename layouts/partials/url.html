@@ -1,0 +1,5 @@
+{{- /* Current address of a page by its content path ("/about", "/people/beth-schueler"),
+       so links follow a custom "Web address" set in Pages CMS. */ -}}
+{{- $p := site.GetPage . -}}
+{{- if $p }}{{ return $p.RelPermalink }}{{ end -}}
+{{- return (printf "%s/" (strings.TrimPrefix "/" .) | relURL) -}}

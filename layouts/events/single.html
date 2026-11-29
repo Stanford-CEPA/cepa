@@ -1,6 +1,6 @@
 {{ define "main" }}
 <div class="page-head"><div class="wrap">
-  <p class="kicker"><a href="{{ "events/" | relURL }}">Events</a></p>
+  <p class="kicker"><a href="{{ partial "url" "/events" }}">Events</a></p>
   <h1>{{ .Title }}</h1>
   {{ with .Params.topic }}<p class="lede event-topic">{{ . }}</p>{{ end }}
   <dl class="facts">

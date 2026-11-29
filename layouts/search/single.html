@@ -3,7 +3,7 @@
 <div class="wrap" data-pagefind-ignore>
   <link href="{{ "pagefind/pagefind-ui.css" | relURL }}" rel="stylesheet">
   <div id="search"></div>
-  <noscript><p>Search needs JavaScript. You can also browse <a href="{{ "publications/" | relURL }}">Publications</a>.</p></noscript>
+  <noscript><p>Search needs JavaScript. You can also browse <a href="{{ partial "url" "/publications" }}">Publications</a>.</p></noscript>
   <script src="{{ "pagefind/pagefind-ui.js" | relURL }}"></script>
   <script>
     window.addEventListener('DOMContentLoaded', function () {

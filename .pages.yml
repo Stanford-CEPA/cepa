@@ -29,6 +29,8 @@ content:
     fields:
       - { name: title, label: Title, type: string, required: true }
       - { name: draft, label: "Hide from site (draft)", type: boolean, description: "Tick and save to take this page off the site. Untick to bring it back. Nothing is deleted." }
+      - { name: url, label: Web address (optional), type: string, description: "Leave blank for the default. To change it, type a path that starts and ends with /, e.g. /people/schueler/" }
+      - { name: aliases, label: Old addresses, type: string, list: true, description: "Addresses this page used to have, e.g. /people/beth-schueler/. Visitors to them are sent here." }
       - { name: description, label: Summary line, type: text }
       - { name: body, label: Page text, type: rich-text }
 
@@ -39,6 +41,8 @@ content:
     fields:
       - { name: title, label: Title, type: string, required: true }
       - { name: draft, label: "Hide from site (draft)", type: boolean, description: "Tick and save to take this page off the site. Untick to bring it back. Nothing is deleted." }
+      - { name: url, label: Web address (optional), type: string, description: "Leave blank for the default. To change it, type a path that starts and ends with /, e.g. /people/schueler/" }
+      - { name: aliases, label: Old addresses, type: string, list: true, description: "Addresses this page used to have, e.g. /people/beth-schueler/. Visitors to them are sent here." }
       - { name: description, label: Summary line, type: text }
       - { name: body, label: Page text, type: rich-text }
 
@@ -54,6 +58,8 @@ content:
     fields:
       - { name: title, label: Name, type: string, required: true }
       - { name: draft, label: "Hide from site (draft)", type: boolean, description: "Tick and save to take this page off the site. Untick to bring it back. Nothing is deleted." }
+      - { name: url, label: Web address (optional), type: string, description: "Leave blank for the default. To change it, type a path that starts and ends with /, e.g. /people/schueler/" }
+      - { name: aliases, label: Old addresses, type: string, list: true, description: "Addresses this page used to have, e.g. /people/beth-schueler/. Visitors to them are sent here." }
       - name: role
         label: Group
         type: select
@@ -91,6 +97,8 @@ content:
     fields:
       - { name: title, label: Name, type: string, required: true }
       - { name: draft, label: "Hide from site (draft)", type: boolean, description: "Tick and save to take this page off the site. Untick to bring it back. Nothing is deleted." }
+      - { name: url, label: Web address (optional), type: string, description: "Leave blank for the default. To change it, type a path that starts and ends with /, e.g. /people/schueler/" }
+      - { name: aliases, label: Old addresses, type: string, list: true, description: "Addresses this page used to have, e.g. /people/beth-schueler/. Visitors to them are sent here." }
       - { name: program, label: Program, type: string, description: "e.g. PhD student, Economics of Education" }
       - { name: photo, label: Photo (square), type: image, options: { media: images } }
       - { name: advisors, label: Advisors, type: string, list: true }
@@ -131,6 +139,8 @@ content:
     fields:
       - { name: title, label: Title, type: string, required: true }
       - { name: draft, label: "Hide from site (draft)", type: boolean, description: "Tick and save to take this page off the site. Untick to bring it back. Nothing is deleted." }
+      - { name: url, label: Web address (optional), type: string, description: "Leave blank for the default. To change it, type a path that starts and ends with /, e.g. /people/schueler/" }
+      - { name: aliases, label: Old addresses, type: string, list: true, description: "Addresses this page used to have, e.g. /people/beth-schueler/. Visitors to them are sent here." }
       - { name: topic, label: Topic (talk title), type: string }
       - { name: date, label: Date and start time (Pacific), type: date, required: true, options: { time: true, format: "yyyy-MM-dd'T'HH:mm:ss" } }
       - { name: time, label: Time as shown, type: string, description: "e.g. 12:00–1:15 pm PT" }
@@ -158,6 +168,8 @@ content:
     fields:
       - { name: title, label: Headline, type: string, required: true }
       - { name: draft, label: "Hide from site (draft)", type: boolean, description: "Tick and save to take this page off the site. Untick to bring it back. Nothing is deleted." }
+      - { name: url, label: Web address (optional), type: string, description: "Leave blank for the default. To change it, type a path that starts and ends with /, e.g. /people/schueler/" }
+      - { name: aliases, label: Old addresses, type: string, list: true, description: "Addresses this page used to have, e.g. /people/beth-schueler/. Visitors to them are sent here." }
       - { name: date, label: Date, type: date, required: true }
       - { name: author, label: Author, type: string }
       - { name: image, label: Image, type: image, options: { media: images } }
