@@ -16,7 +16,6 @@
     </section>
     <section class="tab-panel" id="alumni" role="tabpanel" aria-labelledby="tab-alumni">
       <h2 class="tab-heading">Alumni</h2>
-      <p class="count-note">{{ add (len $alum) (len $grad) }} former CEPA graduate students and fellows.</p>
       <ul class="alumni-list">
         {{ range $alum.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.now }}<span>{{ . }}</span>{{ end }}</li>{{ end }}
         {{ range $grad }}<li>{{ if .link }}<a href="{{ .link }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}{{ with .year }} <em class="yr">{{ . }}</em>{{ end }}{{ with .now }}<span>{{ . }}</span>{{ end }}</li>{{ end }}
