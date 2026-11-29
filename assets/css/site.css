@@ -78,9 +78,10 @@ h3 { font-size: 1.25rem; }
 .lede { font-size: 1.3rem; color: var(--muted); max-width: 52em; margin: .25em 0 0; }
 .kicker { margin: 0 0 8px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; font-size: .9rem; }
 .kicker a { text-decoration: none; }
-.hero { background: var(--black); color: #fff; padding: 64px 0 56px; border-bottom: 6px solid var(--cardinal); }
+.hero { background: linear-gradient(90deg, rgba(0,0,0,.78) 0%, rgba(0,0,0,.6) 55%, rgba(0,0,0,.4) 100%), url("/images/focus-schools1.jpg") center / cover no-repeat var(--black); color: #fff; padding: 88px 0 80px; border-bottom: 6px solid var(--cardinal); }
+.hero h1, .hero .lede { text-shadow: 0 1px 3px rgba(0,0,0,.5); }
 .hero h1 { color: #fff; max-width: 18em; }
-.hero .lede { color: #dad7cb; }
+.hero .lede { color: #fff; }
 .hero-links { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
 .btn { display: inline-block; background: var(--cardinal); color: #fff; text-decoration: none; font-weight: 600; padding: 10px 20px; border: 2px solid var(--cardinal); border-radius: 2px; }
 .btn:hover, .btn:focus { background: var(--cardinal-dark); color: #fff; text-decoration: none; }
