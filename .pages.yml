@@ -31,6 +31,15 @@ content:
       - { name: description, label: Summary line, type: text }
       - { name: body, label: Page text, type: rich-text }
 
+  - name: training
+    label: Training
+    type: file
+    path: content/training/_index.md
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: description, label: Summary line, type: text }
+      - { name: body, label: Page text, type: rich-text }
+
   - name: people
     label: People
     type: collection
