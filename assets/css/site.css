@@ -157,9 +157,8 @@ h3 { font-size: 1.25rem; }
 
 /* Local footer */
 .local-footer { background: var(--fog); margin-top: 72px; padding: 40px 0 48px; font-size: 1rem; }
-.local-footer .local-footer .local-footer-cols { display: grid; gap: 24px 48px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 32px; }
 .local-footer p { margin: 0 0 2px; }
-.local-footer-cols { display: grid; gap: 24px 48px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 32px; }
+.local-footer-cols { display: grid; gap: 24px 48px; grid-template-columns: repeat(auto-fit, minmax(240px, 360px)); margin-top: 32px; }
 .local-footer ul { list-style: none; margin: 8px 0 0; padding: 0; }
 .local-footer li { margin: 0 0 8px; }
 .local-footer a { color: var(--digital-blue); text-decoration: none; }
