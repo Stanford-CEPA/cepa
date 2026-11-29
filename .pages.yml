@@ -84,6 +84,7 @@ content:
       - { name: interests, label: Research interests, type: string, list: true }
       - { name: email, label: Email, type: string }
       - { name: website, label: Website, type: string }
+      - { name: linkedin, label: LinkedIn, type: string }
       - { name: cv, label: CV (PDF), type: file, options: { media: files } }
       - { name: alumni, label: Alumni (graduated), type: boolean }
       - { name: now, label: Current position (alumni), type: string }

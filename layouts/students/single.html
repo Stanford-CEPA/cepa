@@ -13,6 +13,7 @@
     <ul class="person-links">
       {{ with .Params.email }}<li><a href="mailto:{{ . }}">{{ . }}</a></li>{{ end }}
       {{ with .Params.website }}<li><a href="{{ . }}">Website</a></li>{{ end }}
+      {{ with .Params.linkedin }}<li><a href="{{ . }}">LinkedIn</a></li>{{ end }}
       {{ with .Params.cv }}<li><a href="{{ . | relURL }}">CV (PDF)</a></li>{{ end }}
     </ul>
   </div>
