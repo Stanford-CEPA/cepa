@@ -131,6 +131,7 @@ content:
     fields:
       - { name: title, label: Title, type: string, required: true }
       - { name: draft, label: "Hide from site (draft)", type: boolean, description: "Tick and save to take this page off the site. Untick to bring it back. Nothing is deleted." }
+      - { name: topic, label: Topic (talk title), type: string }
       - { name: date, label: Date and start time (Pacific), type: date, required: true, options: { time: true, format: "yyyy-MM-dd'T'HH:mm:ss" } }
       - { name: time, label: Time as shown, type: string, description: "e.g. 12:00–1:15 pm PT" }
       - { name: location, label: Location, type: string }
