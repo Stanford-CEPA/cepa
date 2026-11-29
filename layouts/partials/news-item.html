@@ -1,6 +1,7 @@
 <li class="card news-card">
   {{- with .Params.image }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
-  <p class="meta">{{ partial "date.html" .Date }}</p>
-  <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-  <p>{{ .Summary | plainify | truncate 180 }}</p>
+  <p class="meta">{{ partial "date.html" .Date }}{{ with .Params.author }} · {{ . }}{{ end }}</p>
+  {{ $href := .RelPermalink }}{{ if and .Params.link (not .Content) }}{{ $href = .Params.link }}{{ end }}
+  <h3><a href="{{ $href }}">{{ .Title }}</a></h3>
+  {{ with .Summary | plainify }}<p>{{ . | truncate 180 }}</p>{{ end }}
 </li>
