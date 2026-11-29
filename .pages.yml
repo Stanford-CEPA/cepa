@@ -102,10 +102,6 @@ content:
         list: true
         fields:
           - { name: name, label: Name, type: string, required: true }
-          - name: group
-            label: Group
-            type: select
-            options: { values: [Graduate, Undergraduate] }
           - { name: year, label: Year graduated, type: string }
           - { name: now, label: Current position, type: string }
           - { name: link, label: Link (profile or website), type: string }
