@@ -1,10 +1,12 @@
 ---
 title: Katharine Sadowski
 role: Faculty
-position: Stanford Graduate School of Education
+position: "Assistant Professor"
 email: ""
 photo: ""
-profile_url: https://profiles.stanford.edu/
+profile_url: https://ed.stanford.edu/faculty/ksadow
+titles:
+  - "Assistant Professor, Graduate School of Education"
 weight: 2
 openalex:
   - A5088773613
@@ -12,4 +14,6 @@ openalex:
 ewp_names:
   - Katharine Sadowski
 ---
-Bio to come. Edit this text in Pages CMS.
+Katharine Sadowski is an applied microeconomist working in labor and public economics and the economics of education, with a focus on early childhood. Drawing on restricted-access Census data, econometrics, natural language processing and machine learning, she studies how local, state and federal policies shape the childcare industry and the families and children it serves.
+
+She earned her PhD in public policy from Cornell University in 2025. Her research has been supported by the W.E. Upjohn Institute, the Russell Sage Foundation and the Horowitz Foundation.

@@ -48,9 +48,10 @@ content:
         required: true
         options: { values: [Faculty, Affiliated faculty, Researchers, Staff] }
       - { name: position, label: Title / position, type: string }
+      - { name: titles, label: Other titles, type: string, list: true }
       - { name: photo, label: Photo (square), type: image, options: { media: images } }
       - { name: email, label: Email, type: string }
-      - { name: profile_url, label: Stanford Profile link, type: string }
+      - { name: profile_url, label: Stanford GSE profile link, type: string }
       - { name: website, label: Personal website, type: string }
       - { name: cv, label: CV (PDF), type: file, options: { media: files } }
       - { name: weight, label: Order (lower comes first), type: number }

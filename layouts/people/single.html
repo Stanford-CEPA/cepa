@@ -5,9 +5,10 @@
   <div>
     <h1>{{ .Title }}</h1>
     {{ with .Params.position }}<p class="lede">{{ . }}</p>{{ end }}
+    {{ with .Params.titles }}<ul class="person-titles">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
     <ul class="person-links">
       {{ with .Params.email }}<li><a href="mailto:{{ . }}">{{ . }}</a></li>{{ end }}
-      {{ with .Params.profile_url }}<li><a href="{{ . }}">Stanford Profile</a></li>{{ end }}
+      {{ with .Params.profile_url }}<li><a href="{{ . }}">Stanford GSE profile</a></li>{{ end }}
       {{ with .Params.website }}<li><a href="{{ . }}">Personal website</a></li>{{ end }}
       {{ with .Params.cv }}<li><a href="{{ . | relURL }}">CV (PDF)</a></li>{{ end }}
     </ul>

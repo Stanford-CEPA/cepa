@@ -121,6 +121,8 @@ h3 { font-size: 1.25rem; }
 .person-head { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
 .person-photo { width: 160px; height: 160px; object-fit: cover; }
 .person-head h1 { margin-bottom: 0; }
+.person-titles { list-style: none; padding: 0; margin: 6px 0 0; font-size: 1rem; color: var(--muted); }
+.person-titles li { margin: 0; }
 .person-links { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 6px 20px; }
 .facts { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin: 12px 0 0; }
 .facts dt { font-weight: 700; }
