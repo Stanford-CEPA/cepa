@@ -1,14 +1,15 @@
 ---
-title: Sean F. Reardon
+title: Sean Reardon
+draft: false
 role: Faculty
-position: "Professor"
-email: "sean.reardon@stanford.edu"
-photo: "/images/people/sean-reardon.jpg"
-profile_url: https://ed.stanford.edu/faculty/seanreardon
+position: Professor
 titles:
-  - "Professor, Graduate School of Education"
-  - "Senior Fellow, Stanford Institute for Economic Policy Research (SIEPR)"
-  - "Professor (By courtesy), Sociology"
+  - Professor, Graduate School of Education
+  - Senior Fellow, Stanford Institute for Economic Policy Research (SIEPR)
+  - Professor (By courtesy), Sociology
+photo: /images/people/sean-reardon.jpg
+email: sean.reardon@stanford.edu
+profile_url: https://ed.stanford.edu/faculty/seanreardon
 weight: 4
 openalex:
   - A5012699520
