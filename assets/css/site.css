@@ -172,6 +172,11 @@ h2 + .event-quarter, .past > .event-quarter:first-child { margin-top: .6em; }
 .local-footer-cols { display: grid; gap: 24px 48px; grid-template-columns: repeat(auto-fit, minmax(240px, 360px)); margin-top: 32px; }
 .local-footer ul { list-style: none; margin: 8px 0 0; padding: 0; }
 .local-footer li { margin: 0 0 8px; }
+.local-footer .lf-affiliations li { line-height: 1.4; break-inside: avoid; }
+@media (min-width: 800px) {
+  .local-footer-cols { grid-template-columns: minmax(240px, 300px) 1fr; }
+  .lf-affiliations { columns: 2; column-gap: 48px; }
+}
 .local-footer a { color: var(--digital-blue); font-weight: 400; text-decoration: none; }
 .local-footer a:hover, .local-footer a:focus { color: var(--text); text-decoration: underline; }
 .lf-email { margin-top: 8px !important; }
