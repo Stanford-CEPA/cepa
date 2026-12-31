@@ -47,6 +47,11 @@ KEEP_TYPES = {
     "editorial": "Commentary",
 }
 
+# Right dates for papers OpenAlex has wrong, by OpenAlex work ID.
+DATE_FIXES = {
+    "W3174009823": "2012-12-10",  # REAP working paper 252 (listed as 1900; date from its PDF)
+}
+
 
 def get_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -249,6 +254,9 @@ def main():
                 "openalex": w["id"].split("/")[-1],
                 "abstract": abstract(w.get("abstract_inverted_index")),
             }
+            if rec["openalex"] in DATE_FIXES:
+                rec["date"] = DATE_FIXES[rec["openalex"]]
+                rec["year"] = int(rec["date"][:4])
             add(norm_title(title), rec, person["key"])
 
     # EdWorkingPapers.
