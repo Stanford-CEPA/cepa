@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {{- $title := cond .IsHome (printf "%s | Stanford University" site.Title) (printf "%s | %s" .Title site.Params.short) }}
   <title>{{ $title }}</title>
-  {{- $desc := .Description | default .Params.abstract | default .Summary | default site.Params.description | plainify | truncate 160 }}
+  {{- $desc := .Description | default .Params.abstract | default .Summary | default site.Params.description | plainify | htmlUnescape | truncate 160 }}
   <meta name="description" content="{{ $desc }}">
   <link rel="canonical" href="{{ .Permalink }}">
   <meta property="og:title" content="{{ $title }}">

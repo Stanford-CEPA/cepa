@@ -124,7 +124,7 @@ content:
       - { name: doi, label: DOI, type: string, description: "e.g. 10.1093/haschl/qxag353" }
       - { name: oa_url, label: Free full text link, type: string }
       - { name: ewp, label: EdWorkingPaper link, type: string }
-      - { name: abstract, label: Abstract, type: text }
+      - { name: abstract, label: Abstract, type: rich-text, options: { format: html, media: images } }
       - { name: openalex, label: OpenAlex paper ID, type: string, hidden: true }
 
   - name: students

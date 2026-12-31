@@ -19,7 +19,7 @@
 </div></div>
 <div class="wrap pub-body">
   <div class="prose">
-    {{ with $p.abstract }}<h2>Abstract</h2><p>{{ . }}</p>{{ end }}
+    {{ with $p.abstract }}<h2>Abstract</h2>{{ if findRE `<(p|div|ul|ol|h[1-6]|table|blockquote|figure)[ >]` . 1 }}{{ . | safeHTML }}{{ else }}<p>{{ . | safeHTML }}</p>{{ end }}{{ end }}
     {{ if not $p.abstract }}<p class="meta">No abstract available. Use the links above to read the paper.</p>{{ end }}
   </div>
   <aside class="pub-side" data-pagefind-ignore>

@@ -332,8 +332,13 @@ def flat(v):
     return re.sub(r"\s+", " ", str(v)).strip()
 
 
-def mark(v):
+def mark(v, is_html=False):
     v = flat(v)
+    if is_html:
+        # The editor wraps text in <p>. That alone is not an edit; any other
+        # tag (italics, a link, a second paragraph) is.
+        v = html.unescape(re.sub(r"^<p>(.*?)</p>$", r"\1", v).replace("&nbsp;", " "))
+        v = flat(v.replace("<p></p>", ""))
     return hashlib.sha1(v.encode()).hexdigest()[:10] if v else ""
 
 
@@ -399,19 +404,23 @@ def sync(rows, ppl):
         changed = new
         for key, src in FIELDS.items():
             v = r.get(src) or ""
+            is_html = key == "abstract"
+            if is_html:
+                v = html.escape(v, quote=False)  # the abstract is stored as HTML
+            have = mark(fm.get(key), is_html)
             if new:
                 fm[key] = v
-            elif flat(v) and mark(v) != mark(fm.get(key)) and mark(fm.get(key)) == st["vals"].get(key, ""):
+            elif flat(v) and mark(v, is_html) != have and have == st["vals"].get(key, ""):
                 fm[key] = v
                 changed = True
             if flat(v):
-                st["vals"][key] = mark(v)
+                st["vals"][key] = mark(v, is_html)
             # Keep the faculty list next to the authors.
             if key == "authors":
-                have = as_list(fm.get("faculty"))
-                add = [f for f in r["faculty"] if f not in have and f not in st["faculty"]]
+                listed = as_list(fm.get("faculty"))
+                add = [f for f in r["faculty"] if f not in listed and f not in st["faculty"]]
                 if add or new:
-                    fm["faculty"] = have + add
+                    fm["faculty"] = listed + add
                     changed = True
         if r.get("openalex") and not fm.get("openalex"):
             fm["openalex"] = r["openalex"]

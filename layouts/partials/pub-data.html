@@ -25,6 +25,6 @@
   "doi" $doi
   "oa_url" (.Params.oa_url | default "")
   "ewp" (.Params.ewp | default "")
-  "abstract" (.Params.abstract | default "")
+  "abstract" (cond (or (strings.TrimSpace (plainify (.Params.abstract | default ""))) (in (.Params.abstract | default "") "<img")) .Params.abstract "")
   "cited_by" $cited
 ) -}}
