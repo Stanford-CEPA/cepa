@@ -102,6 +102,7 @@ h3 { font-size: 1.25rem; }
 .wrap.prose { max-width: var(--wrap); }
 .wrap.prose > * { max-width: 46em; }
 .prose p, .prose li { max-width: 46em; }
+.person-bio { margin-top: 40px; }
 .prose img { margin: 16px 0; }
 .prose table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; }
 .prose th, .prose td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; }
