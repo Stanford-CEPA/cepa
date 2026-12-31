@@ -8,7 +8,7 @@ profile_url: https://ed.stanford.edu/faculty/sloeb
 titles:
   - "Professor, Graduate School of Education"
   - "Senior Fellow, Stanford Institute for Economic Policy Research (SIEPR)"
-weight: 3
+weight: 4
 openalex:
   - A5073914508
 ewp_names:

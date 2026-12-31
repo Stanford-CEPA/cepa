@@ -4,7 +4,8 @@
 Sources:
   1. OpenAlex (free, no key): every work by each faculty member's OpenAlex author ID.
   2. EdWorkingPapers: the Study Planner data feed, matched by author name.
-     A paper found in both gets an "EdWorkingPaper" link.
+     A paper found in both gets an "EdWorkingPaper" link. If that feed is
+     down, the same papers come from the site's public JSON:API instead.
 
 Who is included comes from content/people/*.md: any person with
 `openalex:` IDs or `ewp_names:` in their front matter. Add a faculty member
@@ -14,10 +15,12 @@ Run:  python3 scripts/fetch-publications.py
 Uses only the Python standard library.
 """
 
+import html
 import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -27,6 +30,7 @@ OUT = ROOT / "data" / "publications.json"
 EWP_FEED = "https://edworkingpapers.com/study-planner/data.json"
 EWP_FEED_FALLBACK = "https://dev-edworkingpapers3.pantheonsite.io/study-planner/data.json"
 EWP_BASE = "https://edworkingpapers.com"
+EWP_API = EWP_BASE + "/jsonapi/node/edworkingpaper"
 UA = "cepa-site-publications/1.0 (+https://cepa.stanford.edu)"
 
 # OpenAlex work types worth listing. Others (paratext, erratum, peer-review,
@@ -51,7 +55,9 @@ def get_json(url):
             with urllib.request.urlopen(req, timeout=60) as r:
                 return json.load(r)
         except Exception as e:  # noqa: BLE001
-            if attempt == 3:
+            # A 4xx (other than "too many requests") won't change on retry.
+            gone = isinstance(e, urllib.error.HTTPError) and 400 <= e.code < 500 and e.code != 429
+            if attempt == 3 or gone:
                 raise
             print(f"  retry {url[:80]}... ({e})", file=sys.stderr)
             time.sleep(2 * (attempt + 1))
@@ -143,6 +149,43 @@ def openalex_works(author_ids):
     return works
 
 
+def ewp_api_papers(names):
+    """Papers by these authors from the EdWorkingPapers JSON:API, in the
+    same shape as the Study Planner feed. Used when that feed is down."""
+    papers = {}
+    for name in names:
+        for field in ("field_wp_authors", "field_wp_other_authors"):
+            url = EWP_API + "?" + urllib.parse.urlencode({
+                f"filter[{field}.name]": name,
+                "filter[status]": 1,
+                "include": "field_wp_authors,field_wp_other_authors",
+                "page[limit]": 50,
+            })
+            while url:
+                try:
+                    d = get_json(url)
+                except urllib.error.HTTPError as e:
+                    if e.code in (400, 401, 403) and field == "field_wp_other_authors":
+                        break  # not readable without a login
+                    raise
+                terms = {i["id"]: i["attributes"].get("name", "") for i in d.get("included", [])}
+                for n in d.get("data", []):
+                    a, rel = n["attributes"], n["relationships"]
+                    alias = (a.get("path") or {}).get("alias") or f"/node/{a['drupal_internal__nid']}"
+                    num = re.search(r"/ai(\d{2}-\d+)$", alias)
+                    dt = (a.get("field_wp_date") or "")[:10]
+                    authors = [terms[r["id"]].strip()
+                               for f in ("field_wp_authors", "field_wp_other_authors")
+                               for r in ((rel.get(f) or {}).get("data") or []) if terms.get(r["id"])]
+                    papers[n["id"]] = {
+                        "t": a["title"], "u": alias, "n": num.group(1) if num else "",
+                        "y": int(dt[:4]) if dt else None, "dt": dt, "a": authors,
+                        "ab": clean(html.unescape((a.get("body") or {}).get("value") or "")),
+                    }
+                url = ((d.get("links") or {}).get("next") or {}).get("href")
+    return list(papers.values())
+
+
 def main():
     ppl = people()
     if not ppl:
@@ -174,6 +217,12 @@ def main():
         for w in openalex_works(person["openalex"]):
             if w.get("is_retracted") or w.get("type") not in KEEP_TYPES:
                 continue
+            if w["type"] == "dissertation":
+                # OpenAlex lists advisors as co-authors of a student's
+                # dissertation; keep only the faculty member's own.
+                first = (((w.get("authorships") or [{}])[0].get("author") or {}).get("id") or "").split("/")[-1]
+                if first not in person["openalex"]:
+                    continue
             raw = clean(w.get("title"))
             title = WP_SUFFIX.sub("", raw).strip()
             if len(title) < 8:
@@ -211,6 +260,12 @@ def main():
             break
         except Exception as e:  # noqa: BLE001
             print(f"  EWP feed unavailable at {url}: {e}", file=sys.stderr)
+    if not feed:
+        try:
+            feed = {"papers": ewp_api_papers([n for p in ppl for n in p["ewp_names"]])}
+            print(f"EdWorkingPapers JSON:API: {len(feed['papers'])} papers", file=sys.stderr)
+        except Exception as e:  # noqa: BLE001
+            print(f"  EWP JSON:API unavailable: {e}", file=sys.stderr)
     if feed:
         for person in ppl:
             names = {n.lower() for n in person["ewp_names"]}
@@ -231,6 +286,7 @@ def main():
                     "ewp": EWP_BASE + p["u"],
                     "question": p.get("q", ""),
                     "setting": p.get("s", ""),
+                    "abstract": p.get("ab", ""),
                 }
                 add(norm_title(p["t"]), rec, person["key"])
 
