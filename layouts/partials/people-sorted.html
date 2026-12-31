@@ -1,0 +1,10 @@
+{{- /* People by last name (the last word of the name). Anyone with an Order number
+       in Pages CMS comes first, lowest number first. */ -}}
+{{- $rows := slice -}}
+{{- range . -}}
+  {{- $last := index (last 1 (split (strings.TrimSpace .Title) " ")) 0 -}}
+  {{- $rows = $rows | append (dict "key" (printf "%06d %s %s" (cond (gt .Weight 0) .Weight 999999) (lower (anchorize $last)) (lower .Title)) "page" .) -}}
+{{- end -}}
+{{- $out := slice -}}
+{{- range sort $rows "key" }}{{ $out = $out | append .page }}{{ end -}}
+{{- return $out -}}

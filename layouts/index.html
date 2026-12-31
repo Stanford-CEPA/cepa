@@ -12,7 +12,7 @@
 {{ with $faculty }}
 <section class="band"><div class="wrap">
   <h2>Faculty</h2>
-  <ul class="card-grid people-grid">{{ range .ByWeight }}{{ partial "person-card.html" . }}{{ end }}</ul>
+  <ul class="card-grid people-grid">{{ range partial "people-sorted.html" . }}{{ partial "person-card.html" . }}{{ end }}</ul>
 </div></section>
 {{ end }}
 

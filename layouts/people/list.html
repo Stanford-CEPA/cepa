@@ -2,10 +2,16 @@
 <div class="page-head"><div class="wrap"><h1>{{ .Title }}</h1>{{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}</div></div>
 <div class="wrap">
   {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
-  {{ range $group := slice "Faculty" "Affiliated faculty" "Postdoctoral Scholars" "Staff" }}
+  {{ range $group := slice "Faculty" "Affiliated faculty" "Postdoctoral Scholars" "Students" "Staff" }}
+    {{ if eq $group "Students" }}
+    {{ with where (where site.RegularPages "Section" "students") "Params.alumni" "!=" true }}
+    <h2>Students</h2>
+    <ul class="card-grid people-grid">{{ range .ByTitle }}{{ partial "person-card.html" . }}{{ end }}</ul>
+    {{ end }}
+    {{ end }}
     {{ with where $.Pages "Params.role" $group }}
     <h2>{{ $group }}</h2>
-    <ul class="card-grid people-grid">{{ range .ByWeight }}{{ partial "person-card.html" . }}{{ end }}</ul>
+    <ul class="card-grid people-grid">{{ range partial "people-sorted.html" . }}{{ partial "person-card.html" . }}{{ end }}</ul>
     {{ end }}
   {{ end }}
 </div>

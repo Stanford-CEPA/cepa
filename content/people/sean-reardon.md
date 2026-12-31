@@ -10,7 +10,6 @@ titles:
 photo: /images/people/sean-reardon.jpg
 email: sean.reardon@stanford.edu
 profile_url: https://ed.stanford.edu/faculty/seanreardon
-weight: 5
 openalex:
   - A5012699520
 ewp_names:

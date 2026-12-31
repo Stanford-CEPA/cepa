@@ -72,7 +72,7 @@ content:
       - { name: profile_url, label: Stanford GSE profile link, type: string }
       - { name: website, label: Personal website, type: string }
       - { name: cv, label: CV (PDF), type: file, options: { media: files } }
-      - { name: weight, label: Order (lower comes first), type: number }
+      - { name: weight, label: Order (optional), type: number, description: "Leave blank to list people by last name. A number puts someone ahead of the rest, lowest first (the director is 1)." }
       - name: openalex
         label: OpenAlex author IDs
         description: "Publications are pulled from these IDs nightly, e.g. A5073914508. Find them at openalex.org."

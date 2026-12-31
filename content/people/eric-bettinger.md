@@ -10,7 +10,6 @@ titles:
   - "Hoover Senior Fellow, Hoover Institution"
   - "Senior Fellow, Stanford Institute for Economic Policy Research (SIEPR)"
   - "Professor (By courtesy), Economics"
-weight: 2
 openalex:
   - A5068428449
 ewp_names:

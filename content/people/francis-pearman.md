@@ -7,7 +7,6 @@ photo: "/images/people/francis-pearman.jpg"
 profile_url: https://ed.stanford.edu/faculty/apearman
 titles:
   - "Assistant Professor, Graduate School of Education"
-weight: 9
 openalex:
   - A5055197774
   - A5170604530
