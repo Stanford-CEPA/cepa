@@ -90,6 +90,7 @@ h3 { font-size: 1.25rem; }
 .btn-ghost:hover, .btn-ghost:focus { background: #fff; color: var(--black); }
 .band { background: var(--fog); padding: 8px 0 40px; margin: 40px 0; }
 .hero + .band { margin-top: 0; }
+.band-intro { margin: 0 0 12px; }
 .home-intro { margin-top: 40px; }
 .two-col { display: grid; gap: 8px 56px; }
 @media (min-width: 900px) { .two-col { grid-template-columns: 3fr 2fr; } }
@@ -242,6 +243,7 @@ h2 + .event-quarter, .past > .event-quarter:first-child { margin-top: .6em; }
 .tabs.is-ready .tab-heading { position: absolute; left: -9999px; }
 .tabs.is-ready .tab-panel[hidden] { display: none; }
 .tab-list button { background: none; border: 0; border-bottom: 6px solid transparent; padding: 10px 0 8px; margin-bottom: -1px; font: 600 1.1875rem/1.4 var(--sans); color: var(--text); cursor: pointer; }
+@media (max-width: 520px) { .tabs.is-ready .tab-list { gap: 16px; } .tab-list button { font-size: 1rem; padding-left: 0; padding-right: 0; } }
 .tab-list button:hover, .tab-list button:focus-visible { color: var(--digital-red); border-bottom-color: var(--digital-red); }
 .tab-list button[aria-selected="true"] { border-bottom-color: var(--digital-red); }
 

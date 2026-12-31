@@ -8,13 +8,28 @@
 </section>
 {{ with .Content }}<section class="wrap prose home-intro">{{ . }}</section>{{ end }}
 
-{{ $faculty := where (where site.RegularPages "Section" "people") "Params.role" "Faculty" }}
-{{ with $faculty }}
+{{ $people := where site.RegularPages "Section" "people" }}
+{{ $students := where (where site.RegularPages "Section" "students") "Params.alumni" "!=" true }}
+{{ $groups := slice
+  (dict "id" "faculty" "label" "Faculty" "list" (partial "people-sorted.html" (where $people "Params.role" "Faculty")))
+  (dict "id" "postdocs" "label" "Postdoctoral Scholars" "list" (partial "people-sorted.html" (where $people "Params.role" "Postdoctoral Scholars")))
+  (dict "id" "students" "label" "Students" "list" $students.ByTitle)
+}}
 <section class="band"><div class="wrap">
-  <h2>Faculty</h2>
-  <ul class="card-grid people-grid">{{ range partial "people-sorted.html" . }}{{ partial "person-card.html" . }}{{ end }}</ul>
+  <h2>{{ .Params.people_heading | default "Who We Are" }}</h2>
+  {{ with .Params.people_intro }}<p class="band-intro">{{ . }}</p>{{ end }}
+  <div class="tabs" data-tabs>
+    <div class="tab-list" role="tablist" aria-label="{{ .Params.people_heading | default "Who We Are" }}">
+      {{ $first := true }}{{ range $groups }}{{ if .list }}<button role="tab" id="tab-{{ .id }}" aria-controls="{{ .id }}" aria-selected="{{ $first }}"{{ if not $first }} tabindex="-1"{{ end }}>{{ .label }}</button>{{ $first = false }}{{ end }}{{ end }}
+    </div>
+    {{ range $groups }}{{ if .list }}
+    <section class="tab-panel" id="{{ .id }}" role="tabpanel" aria-labelledby="tab-{{ .id }}">
+      <h3 class="tab-heading">{{ .label }}</h3>
+      <ul class="card-grid people-grid">{{ range .list }}{{ partial "person-card.html" . }}{{ end }}</ul>
+    </section>
+    {{ end }}{{ end }}
+  </div>
 </div></section>
-{{ end }}
 
 <section class="wrap two-col">
   <div>
