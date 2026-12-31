@@ -1,8 +1,8 @@
 ---
 title: Danielle Williamson
 role: Staff
-position: ""
+position: "Research Scholar"
 email: ""
-photo: ""
+photo: "/images/people/danielle-williamson.jpg"
 weight: 20
 ---

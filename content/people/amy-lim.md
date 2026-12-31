@@ -3,6 +3,6 @@ title: Amy Lim
 role: Researchers
 position: "Postdoctoral Scholar"
 email: ""
-photo: ""
+photo: "/images/people/amy-lim.jpg"
 weight: 20
 ---
