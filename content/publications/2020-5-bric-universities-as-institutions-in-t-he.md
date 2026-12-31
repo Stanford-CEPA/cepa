@@ -18,7 +18,5 @@ doi: 10.1515/9780804786416-008
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W4232092922
 ---

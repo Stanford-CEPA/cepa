@@ -13,7 +13,5 @@ doi: 10.2139/ssrn.3633803
 oa_url: https://www.econ.uzh.ch/static/wp/econwp348.pdf
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W3152179341
 ---

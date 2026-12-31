@@ -13,7 +13,5 @@ doi: 10.1080/19345747.2016.1254466
 oa_url: https://www.tandfonline.com/doi/pdf/10.1080/19345747.2016.1254466?needAccess=true&role=button
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2568303904
 ---

@@ -16,7 +16,5 @@ doi: 10.1016/j.econedurev.2022.102352
 oa_url: https://doi.org/10.2139/ssrn.3408314
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W4313830233
 ---

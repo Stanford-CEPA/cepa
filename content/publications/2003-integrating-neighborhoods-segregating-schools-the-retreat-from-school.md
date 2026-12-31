@@ -13,7 +13,5 @@ doi: ''
 oa_url: https://scholarship.law.unc.edu/context/nclr/article/4054/viewcontent/43_81NCLRev1563_2002_2003_.pdf
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2765173483
 ---

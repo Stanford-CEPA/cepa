@@ -12,7 +12,5 @@ doi: 10.1002/pam.2115
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2124010924
 ---

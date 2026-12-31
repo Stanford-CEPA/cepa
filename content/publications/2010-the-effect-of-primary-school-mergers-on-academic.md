@@ -16,7 +16,5 @@ doi: 10.1016/j.ijedudev.2010.05.003
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W1987931306
 ---

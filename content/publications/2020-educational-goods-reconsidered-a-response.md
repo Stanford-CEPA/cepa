@@ -15,7 +15,5 @@ doi: 10.1111/1467-9752.12505
 oa_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1467-9752.12505
 ewp: ''
 abstract: 'We gratefully reply to our five commentators, responding to their criticisms and comments under the following headings: parochialism and curriculum; rationality and truth; production and distribution; perfectionism, decision-making and disagreement; adultism and parents'' interests; non-consequential educational goods; and self-education.'
-question: ''
-setting: ''
 openalex: W3091466617
 ---

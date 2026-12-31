@@ -12,7 +12,5 @@ doi: ''
 oa_url: ''
 ewp: ''
 abstract: Outlines the limitations of four approaches to estimating the resources needed to improve educational outcomes, including higher state standards, varied student needs, different capacities and prices for education inputs across districts, and poor data.
-question: ''
-setting: ''
 openalex: W51227655
 ---

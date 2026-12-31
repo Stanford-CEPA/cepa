@@ -14,7 +14,5 @@ doi: 10.4337/9781845428181.00013
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2799290460
 ---

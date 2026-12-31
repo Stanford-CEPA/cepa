@@ -21,7 +21,5 @@ doi: 10.1016/j.socscimed.2021.113846
 oa_url: https://www.sciencedirect.com/science/article/pii/S0277953621001787/pdf
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W3139062971
 ---

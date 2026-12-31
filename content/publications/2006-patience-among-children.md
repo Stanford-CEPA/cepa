@@ -13,7 +13,5 @@ doi: 10.1016/j.jpubeco.2006.05.010
 oa_url: https://s3.amazonaws.com/fieldexperiments-papers2/papers/00043.pdf
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W1995998318
 ---

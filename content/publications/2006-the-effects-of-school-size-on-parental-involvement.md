@@ -14,7 +14,5 @@ doi: 10.1353/pep.2007.0002
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W1994100102
 ---

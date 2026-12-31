@@ -15,7 +15,5 @@ doi: 10.1016/j.jad.2023.05.060
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W4378417950
 ---

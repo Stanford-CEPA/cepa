@@ -20,7 +20,5 @@ doi: 10.1016/j.ijedudev.2015.04.009
 oa_url: http://ir.igsnrr.ac.cn/handle/311030/38996
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2146286549
 ---

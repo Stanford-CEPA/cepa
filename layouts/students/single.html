@@ -18,5 +18,8 @@
     </ul>
   </div>
 </div></div>
-<div class="wrap prose">{{ .Content }}</div>
+<div class="wrap">
+  <div class="prose">{{ .Content }}</div>
+  {{ partial "person-pubs.html" . }}
+</div>
 {{ end }}

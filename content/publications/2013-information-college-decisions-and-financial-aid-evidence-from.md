@@ -16,7 +16,5 @@ doi: 10.1016/j.econedurev.2013.05.001
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2130980682
 ---

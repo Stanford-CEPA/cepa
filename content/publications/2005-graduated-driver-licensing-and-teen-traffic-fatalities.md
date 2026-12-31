@@ -14,7 +14,5 @@ doi: 10.1016/j.jhealeco.2004.09.013
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2081674069
 ---

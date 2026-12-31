@@ -14,7 +14,5 @@ doi: 10.1016/j.econlet.2007.03.018
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2064900141
 ---

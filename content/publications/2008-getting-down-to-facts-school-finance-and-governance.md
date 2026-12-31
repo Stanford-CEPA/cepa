@@ -14,7 +14,5 @@ doi: 10.1162/edfp.2008.3.1.1
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2093936482
 ---

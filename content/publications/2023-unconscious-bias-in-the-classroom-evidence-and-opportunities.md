@@ -13,7 +13,5 @@ doi: 10.57912/23891580
 oa_url: https://doi.org/10.57912/23891580
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2794589862
 ---

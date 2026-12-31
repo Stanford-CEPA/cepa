@@ -15,7 +15,5 @@ doi: 10.7758/rsf.2016.2.5.12
 oa_url: https://doi.org/10.7758/rsf.2016.2.5.12
 ewp: ''
 abstract: This chapter assesses the potential for several prominent technological innovations to promote equality of educational opportunities. We review the history of technological innovations in education and describe several prominent innovations, including intelligent tutoring, blended learning, and virtual schooling.
-question: ''
-setting: ''
 openalex: W2528064551
 ---

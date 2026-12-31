@@ -14,7 +14,5 @@ doi: 10.2139/ssrn.3054765
 oa_url: https://doi.org/10.2139/ssrn.3054765
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2766020877
 ---

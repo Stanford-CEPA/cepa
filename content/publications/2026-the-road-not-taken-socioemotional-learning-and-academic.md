@@ -16,7 +16,5 @@ doi: 10.1016/j.euroecorev.2026.105361
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W7160829420
 ---

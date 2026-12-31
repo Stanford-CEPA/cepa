@@ -15,7 +15,5 @@ doi: 10.1016/j.ecresq.2004.10.006
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2149538775
 ---

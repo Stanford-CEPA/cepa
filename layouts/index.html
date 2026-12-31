@@ -20,7 +20,7 @@
   <div>
     <h2>Recent publications</h2>
     {{ $pubs := partialCached "pubs.html" . }}
-    <ul class="pub-list">{{ range first 5 $pubs.items }}{{ partial "pub-item.html" (dict "p" . "people" $pubs.people) }}{{ end }}</ul>
+    <ul class="pub-list">{{ range first 5 $pubs.items }}{{ partial "pub-item.html" (dict "p" .) }}{{ end }}</ul>
     <p><a class="more" href="{{ partial "url" "/publications" }}">All {{ len $pubs.items }} publications</a></p>
   </div>
   <div>

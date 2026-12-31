@@ -1,0 +1,8 @@
+{{- /* The newest papers by this person (faculty, staff or student). */ -}}
+{{- $key := .File.ContentBaseName }}
+{{- $pubs := partialCached "pubs.html" . }}
+{{- with where $pubs.items "people" "intersect" (slice $key) }}
+  <h2>Publications</h2>
+  <ul class="pub-list">{{ range first 10 . }}{{ partial "pub-item.html" (dict "p" .) }}{{ end }}</ul>
+  {{ $n := len . }}<p><a class="more" href="{{ partial "url" "/publications" }}?faculty={{ $key }}">{{ if eq $n 1 }}See this publication in the full list{{ else }}All {{ $n }} publications by {{ $.Title }}{{ end }}</a></p>
+{{- end }}

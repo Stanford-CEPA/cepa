@@ -15,7 +15,5 @@ doi: 10.26300/pz7p-p388
 oa_url: https://edworkingpapers.com/sites/default/files/ai26-1451.pdf
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W7152998919
 ---

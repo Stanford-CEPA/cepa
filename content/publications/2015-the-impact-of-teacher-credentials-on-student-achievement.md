@@ -17,7 +17,5 @@ doi: 10.1016/j.chieco.2015.08.006
 oa_url: http://ir.igsnrr.ac.cn/handle/311030/43515
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W1829190229
 ---

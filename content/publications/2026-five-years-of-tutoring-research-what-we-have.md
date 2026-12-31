@@ -14,7 +14,5 @@ doi: 10.26300/n5n6-bm53
 oa_url: https://doi.org/10.26300/n5n6-bm53
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W7204543920
 ---

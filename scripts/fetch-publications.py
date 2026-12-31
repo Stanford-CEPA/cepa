@@ -223,7 +223,7 @@ def main():
             return
         if who not in cur["faculty"]:
             cur["faculty"].append(who)
-        for f in ("doi", "venue", "oa_url", "ewp", "date", "abstract", "question", "setting", "openalex"):
+        for f in ("doi", "venue", "oa_url", "ewp", "date", "abstract", "openalex"):
             if not cur.get(f) and rec.get(f):
                 cur[f] = rec[f]
         # Prefer a published version's type over a preprint's.
@@ -307,8 +307,6 @@ def main():
                     "oa_url": "",
                     "cited_by": 0,
                     "ewp": EWP_BASE + p["u"],
-                    "question": p.get("q", ""),
-                    "setting": p.get("s", ""),
                     "abstract": p.get("ab", ""),
                 }
                 add(norm_title(p["t"]), rec, person["key"])
@@ -321,7 +319,7 @@ def main():
 FIELDS = {
     "title": "title", "authors": "authors", "year": "year", "published": "date", "pub_type": "type",
     "venue": "venue", "doi": "doi", "oa_url": "oa_url", "ewp": "ewp",
-    "abstract": "abstract", "question": "question", "setting": "setting",
+    "abstract": "abstract",
 }
 
 

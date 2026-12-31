@@ -18,7 +18,5 @@ doi: 10.1016/j.econedurev.2011.08.004
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2119547109
 ---

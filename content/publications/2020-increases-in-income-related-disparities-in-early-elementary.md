@@ -15,7 +15,5 @@ doi: 10.1016/j.acap.2020.11.021
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W3110395285
 ---

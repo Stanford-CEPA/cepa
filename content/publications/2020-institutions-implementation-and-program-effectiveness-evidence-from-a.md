@@ -18,7 +18,5 @@ doi: 10.1016/j.jdeveco.2020.102487
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W3015817881
 ---

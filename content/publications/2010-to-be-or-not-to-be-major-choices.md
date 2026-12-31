@@ -12,7 +12,5 @@ doi: ''
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W1528331003
 ---

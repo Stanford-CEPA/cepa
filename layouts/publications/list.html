@@ -5,9 +5,9 @@
   {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
   <form class="pub-filters" role="search" aria-label="Filter publications" data-pagefind-ignore>
     <label>Search titles and authors<input type="search" name="keywords" autocomplete="off"></label>
-    <label>Faculty
-      <select name="faculty"><option value="">All faculty</option>
-        {{ range $k, $v := $pubs.people }}<option value="{{ $k }}">{{ $v }}</option>{{ end }}
+    <label>CEPA people
+      <select name="faculty"><option value="">Everyone</option>
+        {{ range $pubs.groups }}<optgroup label="{{ .label }}">{{ range .people }}<option value="{{ .key }}">{{ .name }}</option>{{ end }}</optgroup>{{ end }}
       </select>
     </label>
     <label>Type
@@ -25,7 +25,7 @@
   </form>
   <p class="pub-count" id="pub-count" aria-live="polite">{{ len $pubs.items }} publications</p>
   <ul class="pub-list pub-cards" id="pub-list">
-    {{ range $pubs.items }}{{ partial "pub-item.html" (dict "p" . "people" $pubs.people) }}{{ end }}
+    {{ range $pubs.items }}{{ partial "pub-item.html" (dict "p" .) }}{{ end }}
   </ul>
   <nav class="pager" aria-label="Publication pages" hidden></nav>
   <p class="pub-none" hidden>No publications match. Try fewer filters.</p>

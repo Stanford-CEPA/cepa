@@ -14,7 +14,5 @@ doi: 10.3102/0162373709356529
 oa_url: https://journals.sagepub.com/doi/pdf/10.3102/0162373709356529
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W4237615271
 ---

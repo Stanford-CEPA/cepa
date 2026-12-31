@@ -14,7 +14,5 @@ doi: ''
 oa_url: https://fsi9-prod.s3.us-west-1.amazonaws.com/s3fs-public/Does_Expanding_Higher_Education_Equalize_Income_Distribution.pdf
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W3174009823
 ---

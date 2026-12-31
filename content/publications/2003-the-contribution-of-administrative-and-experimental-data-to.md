@@ -13,7 +13,5 @@ doi: 10.17310/ntj.2003.2.07
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W54216990
 ---

@@ -25,7 +25,5 @@ doi: 10.1007/978-3-319-74338-7_13
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2793515154
 ---

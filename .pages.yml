@@ -103,10 +103,15 @@ content:
       - { name: draft, label: "Hide from site (draft)", type: boolean, description: "Tick and save to take this paper off the site. Untick to bring it back. Nothing is deleted." }
       - { name: authors, label: Authors, type: string, list: true, required: true, description: "One name per line, in order, e.g. Susanna Loeb" }
       - name: faculty
-        label: CEPA faculty
+        label: "CEPA people: faculty and staff"
         type: reference
         description: "The paper is listed on these people's pages."
         options: { collection: people, multiple: true, value: "{basename}", label: "{primary}", search: "fields.title" }
+      - name: students
+        label: "CEPA people: students"
+        type: reference
+        description: "The paper is listed on these students' pages."
+        options: { collection: students, multiple: true, value: "{basename}", label: "{primary}", search: "fields.title" }
       - { name: year, label: Year, type: number, required: true }
       - { name: published, label: Publication date (optional), type: date, default: "", description: "Sets the order within a year. Ignored if it doesn't match the year above." }
       - name: pub_type
@@ -120,8 +125,6 @@ content:
       - { name: oa_url, label: Free full text link, type: string }
       - { name: ewp, label: EdWorkingPaper link, type: string }
       - { name: abstract, label: Abstract, type: text }
-      - { name: question, label: "Study at a glance: question", type: text }
-      - { name: setting, label: "Study at a glance: setting and data", type: text }
       - { name: openalex, label: OpenAlex paper ID, type: string, hidden: true }
 
   - name: students

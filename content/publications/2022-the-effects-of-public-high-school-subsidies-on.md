@@ -15,7 +15,5 @@ doi: 10.1016/j.econedurev.2021.102201
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W4206090847
 ---

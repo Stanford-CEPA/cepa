@@ -15,7 +15,5 @@ doi: 10.1016/j.aap.2005.08.003
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2027708363
 ---

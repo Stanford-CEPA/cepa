@@ -14,7 +14,5 @@ doi: 10.1016/j.chieco.2012.04.010
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2070234181
 ---

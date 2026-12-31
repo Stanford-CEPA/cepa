@@ -32,7 +32,5 @@ doi: ''
 oa_url: ''
 ewp: ''
 abstract: 'This paper is organized in following helearning dynamics and support for economic reforms : why good news can be bad;a helping hand or the long arm of the law? experimental evidence on what governments can do to formalize firms; economic shocks and subjective well-being: evidence from a quasi-experiment;does access to foreign markets shape internal migration? evidence from Brazil;the decision to invest in child quality over quantity: household size and household investment in education in Vietnam;the impact of vocational schooling on human capital development in developing countries: evidence from china;financial inclusion, productivity shocks, and consumption volatility in emerging economies'
-question: ''
-setting: ''
 openalex: W2752098704
 ---

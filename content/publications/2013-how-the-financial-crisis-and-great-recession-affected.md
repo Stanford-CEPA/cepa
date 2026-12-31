@@ -13,7 +13,5 @@ doi: ''
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W7113493218
 ---

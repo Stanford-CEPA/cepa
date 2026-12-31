@@ -14,7 +14,5 @@ doi: 10.26300/zhhb-j781
 oa_url: https://doi.org/10.26300/zhhb-j781
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W3041627678
 ---

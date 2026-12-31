@@ -18,7 +18,5 @@ doi: 10.2139/ssrn.2655534
 oa_url: https://www.hse.ru/data/2015/09/03/1089629170/28EDU2015.pdf
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2281805434
 ---

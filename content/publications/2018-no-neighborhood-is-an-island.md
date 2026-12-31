@@ -13,7 +13,5 @@ doi: 10.7312/elle18362-012
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W3163528868
 ---

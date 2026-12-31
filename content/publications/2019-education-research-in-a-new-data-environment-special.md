@@ -13,7 +13,5 @@ doi: 10.1080/19345747.2019.1685339
 oa_url: https://www.tandfonline.com/doi/pdf/10.1080/19345747.2019.1685339?needAccess=true
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2992827832
 ---

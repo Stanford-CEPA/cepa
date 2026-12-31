@@ -13,7 +13,5 @@ doi: ''
 oa_url: https://www.nber.org/chapters/c10688.pdf
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W7111460918
 ---

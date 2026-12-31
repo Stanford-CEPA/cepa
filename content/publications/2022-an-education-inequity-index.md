@@ -14,7 +14,5 @@ doi: 10.2139/ssrn.4250539
 oa_url: https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4250539
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W4312876556
 ---

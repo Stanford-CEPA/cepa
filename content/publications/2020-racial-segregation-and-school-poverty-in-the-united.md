@@ -16,7 +16,5 @@ doi: 10.1007/s12552-019-09277-w
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W3000206841
 ---

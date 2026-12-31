@@ -14,7 +14,5 @@ doi: 10.1162/edfp.2009.4.1.89
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2135631346
 ---

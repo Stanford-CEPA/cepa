@@ -12,7 +12,5 @@ doi: 10.1016/j.jhealeco.2008.12.002
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2047939618
 ---

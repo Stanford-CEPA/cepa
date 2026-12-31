@@ -13,7 +13,5 @@ doi: 10.1016/j.econedurev.2003.10.001
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W1974030701
 ---

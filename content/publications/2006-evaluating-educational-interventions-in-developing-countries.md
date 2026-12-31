@@ -12,7 +12,5 @@ doi: 10.7551/mitpress/2638.003.0008
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W4254775908
 ---

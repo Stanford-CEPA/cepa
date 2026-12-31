@@ -17,7 +17,5 @@ doi: 10.1007/s10734-014-9755-8
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2050365064
 ---

@@ -15,7 +15,5 @@ doi: 10.7208/chicago/9780226514208.003.0003
 oa_url: ''
 ewp: ''
 abstract: 'This chapter introduces three distributive values relating to education: equality, adequacy, and benefiting the less advantaged; and introduces independent values -- such as childhood goods, and freedom of choice of residence and occupation -- which should be taken into account when making decisions about educational policy and practice.'
-question: ''
-setting: ''
 openalex: W4313071580
 ---

@@ -13,7 +13,5 @@ doi: 10.7208/chicago/9780226012933.003.0002
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2498908552
 ---

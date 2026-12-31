@@ -13,7 +13,5 @@ doi: 10.1016/b978-0-444-53429-3.00008-9
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W3023697222
 ---

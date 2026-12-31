@@ -1,12 +1,22 @@
-{{- /* All papers, newest first, and the people they belong to. Used through partialCached.
-       A paper whose faculty have all left the People list is not listed. */ -}}
+{{- /* All papers, newest first, and the CEPA people they belong to. Used through partialCached.
+       people: key -> name and address, for faculty, staff and students.
+       groups: who has papers, for the filter.
+       A paper whose people have all left the site is not listed. */ -}}
 {{- $people := dict -}}
-{{- range where site.RegularPages "Section" "people" }}{{ $people = merge $people (dict .File.ContentBaseName .Title) }}{{ end -}}
-{{- $items := slice -}}
+{{- range where site.RegularPages "Section" "in" (slice "people" "students") -}}
+  {{- $people = merge $people (dict .File.ContentBaseName (dict "name" .Title "link" .RelPermalink "group" (cond (eq .Section "students") "Students" "Faculty and staff"))) -}}
+{{- end -}}
+{{- $items := slice }}{{ $has := dict -}}
 {{- range where site.RegularPages "Section" "publications" -}}
   {{- $p := partial "pub-data.html" . -}}
-  {{- $show := not $p.faculty -}}
-  {{- range $p.faculty }}{{ if isset $people . }}{{ $show = true }}{{ end }}{{ end -}}
+  {{- $show := not $p.people -}}
+  {{- range $p.people }}{{ if isset $people . }}{{ $show = true }}{{ $has = merge $has (dict . true) }}{{ end }}{{ end -}}
   {{- if $show }}{{ $items = $items | append $p }}{{ end -}}
 {{- end -}}
-{{- return (dict "people" $people "items" (sort $items "sort" "desc") "updated" hugo.Data.citations.updated) -}}
+{{- $groups := slice -}}
+{{- range $g := slice "Faculty and staff" "Students" -}}
+  {{- $list := slice -}}
+  {{- range $k, $v := $people }}{{ if and (eq $v.group $g) (isset $has $k) }}{{ $list = $list | append (dict "key" $k "name" $v.name) }}{{ end }}{{ end -}}
+  {{- with $list }}{{ $groups = $groups | append (dict "label" $g "people" (sort . "name")) }}{{ end -}}
+{{- end -}}
+{{- return (dict "people" $people "groups" $groups "items" (sort $items "sort" "desc") "updated" hugo.Data.citations.updated) -}}

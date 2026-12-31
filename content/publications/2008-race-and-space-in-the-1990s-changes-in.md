@@ -17,7 +17,5 @@ doi: 10.1016/j.ssresearch.2008.10.002
 oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4057018/pdf/nihms581197.pdf
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2144574166
 ---

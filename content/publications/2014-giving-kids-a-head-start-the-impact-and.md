@@ -22,7 +22,5 @@ doi: 10.1016/j.jdeveco.2014.11.002
 oa_url: https://doi.org/10.2139/ssrn.2937681
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2162936821
 ---

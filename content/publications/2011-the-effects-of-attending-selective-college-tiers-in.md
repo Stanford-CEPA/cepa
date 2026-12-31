@@ -14,7 +14,5 @@ doi: 10.1016/j.ssresearch.2011.11.015
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2016526428
 ---

@@ -14,7 +14,5 @@ doi: 10.1016/j.econlet.2018.08.029
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2894005913
 ---

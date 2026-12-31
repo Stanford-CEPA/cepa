@@ -12,7 +12,5 @@ doi: 10.1162/edfp_a_00051
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W1968175941
 ---

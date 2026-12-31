@@ -16,7 +16,5 @@ doi: 10.1016/j.econedurev.2006.04.005
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2048756641
 ---

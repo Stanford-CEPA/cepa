@@ -14,7 +14,5 @@ doi: 10.26300/p17n-bx22
 oa_url: https://doi.org/10.26300/p17n-bx22
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W7223010287
 ---

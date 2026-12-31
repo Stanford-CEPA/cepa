@@ -13,7 +13,5 @@ doi: 10.1007/s10833-022-09464-4
 oa_url: https://link.springer.com/content/pdf/10.1007/s10833-022-09464-4.pdf
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W4293198909
 ---

@@ -14,7 +14,5 @@ doi: 10.1353/foc.2007.0008
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W4254600941
 ---

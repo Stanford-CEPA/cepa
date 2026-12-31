@@ -17,7 +17,5 @@ doi: ''
 oa_url: ''
 ewp: ''
 abstract: We propose the creation through federal legislation of America’s Teacher Corps (ATC). Highly effective K-12 public school teachers, as documented through district or state evaluation systems that comply with federal standards, would qualify for membership in the ATC.
-question: ''
-setting: ''
 openalex: W1565790941
 ---

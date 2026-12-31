@@ -15,7 +15,5 @@ doi: 10.1016/j.chieco.2016.08.007
 oa_url: https://econpapers.repec.org/RePEc:iza:izadps:dp9319
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2516458902
 ---

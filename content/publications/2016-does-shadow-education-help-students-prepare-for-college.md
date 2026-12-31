@@ -13,7 +13,5 @@ doi: 10.1016/j.ijedudev.2016.01.008
 oa_url: https://www.hse.ru/data/2014/01/27/1326233323/15EDU2014.pdf
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2283936735
 ---

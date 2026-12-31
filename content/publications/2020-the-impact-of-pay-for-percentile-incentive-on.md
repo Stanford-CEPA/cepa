@@ -20,7 +20,5 @@ doi: 10.1016/j.econedurev.2020.101954
 oa_url: https://cdr.lib.unc.edu/downloads/4x51hq708
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W3011572693
 ---

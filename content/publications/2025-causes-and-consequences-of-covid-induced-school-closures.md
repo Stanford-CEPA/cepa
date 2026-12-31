@@ -13,7 +13,5 @@ doi: 10.5040/9781350520554.0012
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W4417387228
 ---

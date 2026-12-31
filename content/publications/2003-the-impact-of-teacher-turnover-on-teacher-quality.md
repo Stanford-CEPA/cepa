@@ -15,7 +15,5 @@ doi: 10.4324/9781315855479-5
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W4238564664
 ---

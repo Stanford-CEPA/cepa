@@ -13,7 +13,5 @@ doi: ''
 oa_url: ''
 ewp: ''
 abstract: Report. Prepared as part of Title I, Part E, Section 1503 of the No Child Left Behind Act of 2001.
-question: ''
-setting: ''
 openalex: W780352550
 ---

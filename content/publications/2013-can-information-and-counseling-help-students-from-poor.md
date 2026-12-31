@@ -21,7 +21,5 @@ doi: 10.1016/j.jce.2013.06.004
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2164961172
 ---

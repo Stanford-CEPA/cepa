@@ -13,7 +13,5 @@ doi: 10.1177/003172171009200319
 oa_url: ''
 ewp: ''
 abstract: Schools that improve student achievement are more likely to have principals who are strong organizational
-question: ''
-setting: ''
 openalex: W1978991583
 ---

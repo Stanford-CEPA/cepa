@@ -16,7 +16,5 @@ doi: 10.26300/80wn-ca81
 oa_url: https://doi.org/10.26300/80wn-ca81
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W7225622496
 ---

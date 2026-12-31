@@ -14,7 +14,5 @@ doi: 10.1016/j.econedurev.2016.01.005
 oa_url: https://www.sciencedirect.com/science/article/am/pii/S027277571630036X
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2461735321
 ---

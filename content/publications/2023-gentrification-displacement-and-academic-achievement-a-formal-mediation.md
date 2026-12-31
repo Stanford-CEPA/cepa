@@ -13,7 +13,5 @@ doi: 10.1016/j.ssresearch.2023.102905
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W4386766994
 ---

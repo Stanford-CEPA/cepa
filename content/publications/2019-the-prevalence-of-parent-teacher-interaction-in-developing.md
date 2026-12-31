@@ -17,7 +17,5 @@ doi: 10.1016/j.tate.2019.102878
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2966331950
 ---

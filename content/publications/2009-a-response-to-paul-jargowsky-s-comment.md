@@ -15,7 +15,5 @@ doi: ''
 oa_url: ''
 ewp: ''
 abstract: I want to thank Paul Jargowsky for his comment. I take it as a serious comment by a thoughtful scholar. I admit, however, that I cannot make sense of much of it.
-question: ''
-setting: ''
 openalex: W7136933668
 ---

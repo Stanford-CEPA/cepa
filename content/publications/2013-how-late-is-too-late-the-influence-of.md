@@ -15,7 +15,5 @@ doi: ''
 oa_url: https://files.eric.ed.gov/fulltext/ED563210.pdf
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2296052390
 ---

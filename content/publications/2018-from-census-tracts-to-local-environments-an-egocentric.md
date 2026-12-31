@@ -15,7 +15,5 @@ doi: 10.1007/s40980-018-0044-5
 oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6585458/pdf/nihms-1034515.pdf
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2809149585
 ---

@@ -14,7 +14,5 @@ doi: 10.26300/39zc-j672
 oa_url: https://doi.org/10.26300/39zc-j672
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W3094789802
 ---

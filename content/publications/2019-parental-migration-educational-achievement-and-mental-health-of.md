@@ -18,7 +18,5 @@ doi: 10.1016/j.chieco.2019.01.007
 oa_url: ''
 ewp: ''
 abstract: ''
-question: ''
-setting: ''
 openalex: W2910821210
 ---
