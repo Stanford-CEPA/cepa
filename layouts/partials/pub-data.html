@@ -1,0 +1,30 @@
+{{- /* One paper's fields, from its page in content/publications. Blank fields come back as "". */ -}}
+{{- $a := slice }}{{ range .Params.authors }}{{ with . }}{{ $a = $a | append . }}{{ end }}{{ end -}}
+{{- $f := slice }}{{ range .Params.faculty }}{{ with . }}{{ $f = $f | append . }}{{ end }}{{ end -}}
+{{- $year := .Params.year | default "" -}}
+{{- $date := "" -}}
+{{- with .Params.published }}{{ $date = (time.AsTime .).Format "2006-01-02" }}{{ end -}}
+{{- /* If the year was corrected but not the date, trust the year. */ -}}
+{{- if and $date $year (ne (substr $date 0 4) (string $year)) }}{{ $date = "" }}{{ end -}}
+{{- if and $date (not $year) }}{{ $year = int (substr $date 0 4) }}{{ end -}}
+{{- $doi := .Params.doi | default "" | replaceRE `^https?://(dx\.)?doi\.org/` "" -}}
+{{- $cited := 0 }}{{ with .Params.openalex }}{{ $cited = index hugo.Data.citations.cited_by . | default 0 }}{{ end -}}
+{{- return (dict
+  "title" .Title
+  "link" .RelPermalink
+  "authors" (first 12 $a)
+  "more_authors" (math.Max 0 (sub (len $a) 12) | int)
+  "faculty" $f
+  "year" $year
+  "date" $date
+  "sort" (printf "%s %s" ($date | default (printf "%v" ($year | default "0000"))) .Title)
+  "type" (.Params.pub_type | default "Journal article")
+  "venue" (.Params.venue | default "")
+  "doi" $doi
+  "oa_url" (.Params.oa_url | default "")
+  "ewp" (.Params.ewp | default "")
+  "abstract" (.Params.abstract | default "")
+  "question" (.Params.question | default "")
+  "setting" (.Params.setting | default "")
+  "cited_by" $cited
+) -}}

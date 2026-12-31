@@ -17,7 +17,7 @@
 <div class="wrap">
   <div class="prose">{{ .Content }}</div>
   {{ $key := .File.ContentBaseName }}
-  {{ $pubs := hugo.Data.publications }}
+  {{ $pubs := partialCached "pubs.html" . }}
   {{ $mine := where $pubs.items "faculty" "intersect" (slice $key) }}
   {{ with $mine }}
   <h2>Publications</h2>

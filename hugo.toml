@@ -6,6 +6,9 @@ title = "Center for Education Policy Analysis"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
+[frontmatter]
+  date = ["date", "published", "publishDate", "lastmod"]
+
 [params]
   short = "CEPA"
   logo = "/files/stanford_cepa_logo.png"

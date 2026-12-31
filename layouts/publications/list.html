@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{ $pubs := hugo.Data.publications }}
+{{ $pubs := partialCached "pubs.html" . }}
 <div class="page-head"><div class="wrap"><h1>{{ .Title }}</h1>{{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}</div></div>
 <div class="wrap">
   {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
@@ -29,6 +29,6 @@
   </ul>
   <nav class="pager" aria-label="Publication pages" hidden></nav>
   <p class="pub-none" hidden>No publications match. Try fewer filters.</p>
-  <p class="source-note">Updated {{ $pubs.updated }} from <a href="https://openalex.org">OpenAlex</a> and <a href="https://edworkingpapers.com">EdWorkingPapers</a>. Missing or wrong entries? Email <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>.</p>
+  <p class="source-note">New papers last checked {{ $pubs.updated }} on <a href="https://openalex.org">OpenAlex</a> and <a href="https://edworkingpapers.com">EdWorkingPapers</a>. Missing or wrong entries? Email <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>.</p>
 </div>
 {{ end }}

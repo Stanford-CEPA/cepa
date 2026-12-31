@@ -1,6 +1,6 @@
 {{ define "main" }}
-{{ $p := .Params.pub }}
-{{ $people := hugo.Data.publications.people }}
+{{ $p := partial "pub-data.html" . }}
+{{ $people := (partialCached "pubs.html" .).people }}
 {{ $doi := cond (ne $p.doi "") (printf "https://doi.org/%s" $p.doi) "" }}
 <div class="page-head"><div class="wrap">
   <p class="kicker"><a href="{{ partial "url" "/publications" }}">Publications</a> · {{ $p.type }}</p>
@@ -9,7 +9,7 @@
     {{- range $i, $a := $p.authors }}{{ if $i }}, {{ end }}{{ $hit := "" }}{{ range $k, $v := $people }}{{ if and (in $p.faculty $k) (eq (lower (replaceRE `[^A-Za-z]` "" (index (split $v " ") 0))) (lower (replaceRE `[^A-Za-z]` "" (index (split $a " ") 0)))) (eq (lower (index (split $v " ") (sub (len (split $v " ")) 1))) (lower (index (split $a " ") (sub (len (split $a " ")) 1)))) }}{{ $hit = $k }}{{ end }}{{ end }}{{ if $hit }}<a href="{{ partial "url" (printf "/people/%s" $hit) }}">{{ $a }}</a>{{ else }}{{ $a }}{{ end }}{{ end }}
     {{- if gt $p.more_authors 0 }}, and {{ $p.more_authors }} more{{ end }}
   </p>
-  <p class="meta">{{ with $p.venue }}<em>{{ . }}</em> · {{ end }}{{ if $p.date }}{{ partial "date.html" .Date }}{{ else }}{{ $p.year }}{{ end }}</p>
+  <p class="meta">{{ with $p.venue }}<em>{{ . }}</em> · {{ end }}{{ with $p.date }}{{ partial "date.html" (time.AsTime .) }}{{ else }}{{ $p.year }}{{ end }}</p>
   <p class="pub-actions">
     {{ with $doi }}<a class="btn" href="{{ . }}">Read at the publisher</a>{{ end }}
     {{ with $p.ewp }}<a class="btn{{ if $doi }} btn-outline{{ end }}" href="{{ . }}">Read the EdWorkingPaper</a>{{ end }}
@@ -34,8 +34,8 @@
     {{ $auth := slice }}{{ range $p.authors }}{{ $auth = $auth | append . }}{{ end }}
     <p class="cite" id="cite">{{ delimit $auth ", " ", & " }}{{ if gt $p.more_authors 0 }}, et al.{{ end }} ({{ $p.year }}). {{ .Title }}.{{ with $p.venue }} <em>{{ . }}</em>.{{ end }}{{ with $doi }} {{ . }}{{ end }}</p>
     <button class="btn btn-outline copy" data-copy="#cite" type="button">Copy citation</button>
-    <h2>CEPA faculty</h2>
-    <ul class="plain-list">{{ range $p.faculty }}<li><a href="{{ partial "url" (printf "/people/%s" .) }}">{{ index $people . }}</a></li>{{ end }}</ul>
+    {{ with $p.faculty }}<h2>CEPA faculty</h2>
+    <ul class="plain-list">{{ range . }}{{ $k := . }}{{ with index $people $k }}<li><a href="{{ partial "url" (printf "/people/%s" $k) }}">{{ . }}</a></li>{{ end }}{{ end }}</ul>{{ end }}
     {{ with $p.cited_by }}<p class="meta">Cited by {{ . }} (OpenAlex)</p>{{ end }}
   </aside>
 </div>

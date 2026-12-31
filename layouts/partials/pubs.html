@@ -1,0 +1,12 @@
+{{- /* All papers, newest first, and the people they belong to. Used through partialCached.
+       A paper whose faculty have all left the People list is not listed. */ -}}
+{{- $people := dict -}}
+{{- range where site.RegularPages "Section" "people" }}{{ $people = merge $people (dict .File.ContentBaseName .Title) }}{{ end -}}
+{{- $items := slice -}}
+{{- range where site.RegularPages "Section" "publications" -}}
+  {{- $p := partial "pub-data.html" . -}}
+  {{- $show := not $p.faculty -}}
+  {{- range $p.faculty }}{{ if isset $people . }}{{ $show = true }}{{ end }}{{ end -}}
+  {{- if $show }}{{ $items = $items | append $p }}{{ end -}}
+{{- end -}}
+{{- return (dict "people" $people "items" (sort $items "sort" "desc") "updated" hugo.Data.citations.updated) -}}

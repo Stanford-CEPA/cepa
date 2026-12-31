@@ -1,16 +1,16 @@
 # Builds the site with Hugo and publishes it to GitHub Pages.
-# Runs on every save (push to main), nightly (to refresh publications), or by hand.
+# Runs on every save (push to main), nightly (to add new publications), or by hand.
 name: Build and deploy
 
 on:
   push:
     branches: [main]
   schedule:
-    - cron: "0 11 * * *"   # 3 am Pacific: refresh publications
+    - cron: "0 11 * * *"   # 3 am Pacific: add new publications
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # the nightly run saves new publications to the repository
   pages: write
   id-token: write
 
@@ -25,13 +25,40 @@ jobs:
       HUGO_VERSION: 0.170.1
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Install Hugo
         run: |
           wget -q -O hugo.deb https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb
           sudo dpkg -i hugo.deb
-      - name: Refresh publications (keeps the saved list if a source is down)
-        run: python3 scripts/fetch-publications.py
+      - name: Is a publications update needed?
+        id: need
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # Nightly and by-hand runs always update. A save updates only when it
+          # changes People (someone's papers may need adding) or the script.
+          if [ "$GITHUB_EVENT_NAME" != push ] || ! git diff --quiet "$BEFORE" HEAD -- content/people scripts; then
+            echo "sync=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Add new publications (changes nothing if a source is down)
+        if: steps.need.outputs.sync == 'yes'
         continue-on-error: true
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install -q pyyaml==6.0.2
+          "$RUNNER_TEMP/venv/bin/python" scripts/fetch-publications.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A content/publications data/publications-sync.json data/citations.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Publications: nightly update"
+          # Someone may have saved in Pages CMS meanwhile. Their save wins; the
+          # update is tried again the next night.
+          if ! { git pull -q --rebase && git push -q; }; then
+            git rebase --abort 2>/dev/null || true
+            git fetch -q && git reset -q --hard origin/main
+          fi
       - id: pages
         uses: actions/configure-pages@v5
       - name: Build

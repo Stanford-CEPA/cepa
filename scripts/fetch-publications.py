@@ -1,5 +1,15 @@
 #!/usr/bin/env python3
-"""Build data/publications.json for the CEPA faculty.
+"""Bring new papers by CEPA faculty into content/publications/.
+
+Each paper is one Markdown file, edited in Pages CMS under Publications.
+This script runs nightly. It adds papers it has not seen before and keeps
+the rest up to date without touching anything a person changed:
+
+  - A field someone edited on the site is never overwritten.
+  - A paper someone deleted does not come back.
+  - Papers people add by hand are left alone. If the same paper (same title
+    or DOI) turns up later, only its blank fields are filled in.
+  - Nothing is ever deleted by this script.
 
 Sources:
   1. OpenAlex (free, no key): every work by each faculty member's OpenAlex author ID.
@@ -11,10 +21,14 @@ Who is included comes from content/people/*.md: any person with
 `openalex:` IDs or `ewp_names:` in their front matter. Add a faculty member
 in Pages CMS and the next build picks up their papers.
 
-Run:  python3 scripts/fetch-publications.py
-Uses only the Python standard library.
+data/publications-sync.json remembers what the sources last said, which is
+how the script tells an edit from old data. Don't edit it by hand.
+data/citations.json holds citation counts and the date of the last update.
+
+Run:  pip install pyyaml && python3 scripts/fetch-publications.py
 """
 
+import hashlib
 import html
 import json
 import re
@@ -25,8 +39,12 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+import yaml
+
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "data" / "publications.json"
+PUBS = ROOT / "content" / "publications"
+SYNC = ROOT / "data" / "publications-sync.json"
+CITES = ROOT / "data" / "citations.json"
 EWP_FEED = "https://edworkingpapers.com/study-planner/data.json"
 EWP_FEED_FALLBACK = "https://dev-edworkingpapers3.pantheonsite.io/study-planner/data.json"
 EWP_BASE = "https://edworkingpapers.com"
@@ -68,24 +86,18 @@ def get_json(url):
             time.sleep(2 * (attempt + 1))
 
 
-def front_matter(path):
-    """Tiny YAML front-matter reader: scalars and simple lists only."""
-    text = path.read_text(encoding="utf-8")
-    m = re.match(r"^---\n(.*?)\n---", text, re.S)
+def read_page(path):
+    """(front matter, body) of a Markdown file."""
+    text = path.read_text(encoding="utf-8").replace("\r\n", "\n")
+    m = re.match(r"^---\n(.*?)\n---[ \t]*(?:\n|$)(.*)", text, re.S)
     if not m:
-        return {}
-    data, key = {}, None
-    for line in m.group(1).splitlines():
-        if re.match(r"^\s+-\s+", line) and key:
-            v = re.sub(r"^\s+-\s+", "", line).strip().strip("'\"")
-            if not isinstance(data.get(key), list):
-                data[key] = []
-            data[key].append(v)
-        elif re.match(r"^[A-Za-z_]+:", line):
-            key, _, v = line.partition(":")
-            key, v = key.strip(), v.strip()
-            data[key] = v.strip("'\"") if v else []
-    return data
+        return {}, text
+    return yaml.safe_load(m.group(1)) or {}, m.group(2)
+
+
+def write_page(path, fm, body=""):
+    text = yaml.safe_dump(fm, sort_keys=False, allow_unicode=True, width=10**6)
+    path.write_text(f"---\n{text}---\n{body}", encoding="utf-8")
 
 
 def people():
@@ -93,7 +105,7 @@ def people():
     for p in sorted((ROOT / "content" / "people").glob("*.md")):
         if p.name.startswith("_"):
             continue
-        fm = front_matter(p)
+        fm, _ = read_page(p)
         if str(fm.get("draft", "")).lower() == "true":
             continue  # hidden in Pages CMS: leave their papers out too
         oa = fm.get("openalex") or []
@@ -200,6 +212,11 @@ def main():
 
     def add(key, rec, who):
         cur = pubs.get(key)
+        ids = [rec["openalex"]] if rec.get("openalex") else [rec["ewp"]]
+        if cur is not None:
+            cur["ids"] += [i for i in ids if i not in cur["ids"]]
+        else:
+            rec["ids"] = ids
         if cur is None:
             rec["faculty"] = [who]
             pubs[key] = rec
@@ -244,8 +261,7 @@ def main():
                 "title": title,
                 "year": w.get("publication_year"),
                 "date": w.get("publication_date") or "",
-                "authors": names[:12],
-                "more_authors": max(0, len(names) - 12),
+                "authors": names,
                 "venue": venue,
                 "type": typ,
                 "doi": (w.get("doi") or "").replace("https://doi.org/", ""),
@@ -285,7 +301,6 @@ def main():
                     "year": p.get("y"),
                     "date": p.get("dt", ""),
                     "authors": p.get("a", []),
-                    "more_authors": 0,
                     "venue": "EdWorkingPapers" + (f" No. {p['n']}" if p.get("n") else ""),
                     "type": "Working paper",
                     "doi": "",
@@ -299,21 +314,123 @@ def main():
                 add(norm_title(p["t"]), rec, person["key"])
 
     rows = sorted(pubs.values(), key=lambda r: (r.get("date") or str(r.get("year") or ""), r["title"]), reverse=True)
-    # A stable page address for each paper: /publications/<year>-<first words of title>/
-    used = set()
-    for r in rows:
-        words = re.sub(r"[^a-z0-9]+", " ", r["title"].lower()).split()[:8]
-        base = f"{r.get('year') or 'n-d'}-" + "-".join(words)
-        slug, n = base, 2
-        while slug in used:
-            slug, n = f"{base}-{n}", n + 1
-        used.add(slug)
-        r["slug"] = slug
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps({"updated": time.strftime("%Y-%m-%d"), "people": {p["key"]: p["name"] for p in ppl}, "items": rows},
-                              ensure_ascii=False, indent=0), encoding="utf-8")
+    sync(rows, ppl)
+
+
+# Front matter key in the paper's file <- key in the fetched record.
+FIELDS = {
+    "title": "title", "authors": "authors", "year": "year", "published": "date", "pub_type": "type",
+    "venue": "venue", "doi": "doi", "oa_url": "oa_url", "ewp": "ewp",
+    "abstract": "abstract", "question": "question", "setting": "setting",
+}
+
+
+def flat(v):
+    """A value as plain text, so formatting differences don't count as edits."""
+    if v is None:
+        return ""
+    if isinstance(v, (list, tuple)):
+        return "|".join(flat(x) for x in v)
+    return re.sub(r"\s+", " ", str(v)).strip()
+
+
+def mark(v):
+    v = flat(v)
+    return hashlib.sha1(v.encode()).hexdigest()[:10] if v else ""
+
+
+def as_list(v):
+    return [] if not v else [v] if isinstance(v, str) else list(v)
+
+
+def bare_doi(v):
+    return re.sub(r"^https?://(dx\.)?doi\.org/", "", flat(v), flags=re.I).lower()
+
+
+def sync(rows, ppl):
+    state = json.loads(SYNC.read_text(encoding="utf-8")) if SYNC.exists() else {}
+    files = {}
+    for p in sorted(PUBS.glob("*.md")):
+        if not p.name.startswith("_"):
+            files[p.stem] = read_page(p)
+    by_id, by_title, by_doi = {}, {}, {}
+    for slug, (fm, _) in files.items():
+        for i in (fm.get("openalex"), fm.get("ewp")):
+            if i:
+                by_id.setdefault(i, slug)
+        by_title.setdefault(norm_title(flat(fm.get("title"))), slug)
+        if bare_doi(fm.get("doi")):
+            by_doi.setdefault(bare_doi(fm.get("doi")), slug)
+    seen = {i: slug for slug, st in state.items() for i in st["ids"]}
+    claimed, used = set(), set(files) | set(state)
+    count = {"added": 0, "updated": 0, "deleted by editors": 0}
+
+    # Papers whose own ID names a file go first, so a near-duplicate can't take it.
+    for r in sorted(rows, key=lambda r: r["ids"][0] not in by_id):
+        old = next((seen[i] for i in r["ids"] if i in seen), None)
+        slug = old if old in files else None
+        if slug is None:  # renamed, or added by hand
+            slug = next((by_id[i] for i in r["ids"] if i in by_id), None)
+        if slug is None and old is None:
+            slug = by_title.get(norm_title(r["title"])) or by_doi.get(bare_doi(r["doi"]))
+            if slug in claimed:
+                slug = None
+        if slug in claimed:
+            continue  # same paper listed twice by the source
+        if slug is None and old is not None:
+            count["deleted by editors"] += 1
+            continue
+
+        st = state.pop(old, None) if old else None
+        if st is None:
+            st = {"ids": [], "vals": {}, "faculty": []}
+        if slug is None:
+            # The page address: /publications/<year>-<first words of title>/
+            words = re.sub(r"[^a-z0-9]+", " ", r["title"].lower()).split()[:8]
+            base = f"{r.get('year') or 'n-d'}-" + "-".join(words)
+            slug, n = base, 2
+            while slug in used:
+                slug, n = f"{base}-{n}", n + 1
+            used.add(slug)
+            fm, body, new = {}, "", True
+        else:
+            fm, body = files[slug]
+            new = False
+        claimed.add(slug)
+
+        changed = new
+        for key, src in FIELDS.items():
+            v = r.get(src) or ""
+            if new:
+                fm[key] = v
+            elif flat(v) and mark(v) != mark(fm.get(key)) and mark(fm.get(key)) == st["vals"].get(key, ""):
+                fm[key] = v
+                changed = True
+            if flat(v):
+                st["vals"][key] = mark(v)
+            # Keep the faculty list next to the authors.
+            if key == "authors":
+                have = as_list(fm.get("faculty"))
+                add = [f for f in r["faculty"] if f not in have and f not in st["faculty"]]
+                if add or new:
+                    fm["faculty"] = have + add
+                    changed = True
+        if r.get("openalex") and not fm.get("openalex"):
+            fm["openalex"] = r["openalex"]
+            changed = True
+        st["faculty"] = sorted(set(st["faculty"]) | set(r["faculty"]))
+        st["ids"] = sorted(set(st["ids"]) | set(r["ids"]))
+        state[slug] = st
+        if changed:
+            write_page(PUBS / f"{slug}.md", fm, body)
+            count["added" if new else "updated"] += 1
+
+    SYNC.write_text(json.dumps(dict(sorted(state.items())), ensure_ascii=False, indent=0), encoding="utf-8")
+    cites = {r["openalex"]: r["cited_by"] for r in rows if r.get("openalex") and r.get("cited_by")}
+    CITES.write_text(json.dumps({"updated": time.strftime("%Y-%m-%d"), "cited_by": dict(sorted(cites.items()))},
+                                indent=0), encoding="utf-8")
     by = {p["key"]: sum(1 for r in rows if p["key"] in r["faculty"]) for p in ppl}
-    print(f"Wrote {len(rows)} publications to {OUT.relative_to(ROOT)}: {by}")
+    print(f"Found {len(rows)} papers {by}. " + ", ".join(f"{k}: {v}" for k, v in count.items()))
 
 
 if __name__ == "__main__":
