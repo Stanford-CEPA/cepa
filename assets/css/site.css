@@ -144,6 +144,8 @@ h3 { font-size: 1.25rem; }
 .event-date { flex: none; width: 64px; text-align: center; background: var(--digital-blue); color: #fff; padding: 8px 0; line-height: 1; }
 .event-date .m { display: block; text-transform: uppercase; font-weight: 700; font-size: .85rem; color: #fff; }
 .event-date .d { display: block; font: 700 1.7rem/1.1 var(--sans); }
+.event-quarter { margin: 1.4em 0 0; padding-bottom: 8px; font-size: 1.35rem; border-bottom: 2px solid var(--text); }
+h2 + .event-quarter, .past > .event-quarter:first-child { margin-top: .6em; }
 .past .event-date { background: var(--muted); }
 
 /* Publications */

@@ -1,0 +1,16 @@
+{{- /* Events under a heading for each quarter. Takes a list already in order.
+       The quarter is the event's Quarter field. If that is blank it comes from the
+       date: Winter to March 21, Spring to June 20, Summer to September 14, then Fall. */ -}}
+{{- $cur := "" -}}
+{{- range . -}}
+  {{- $d := int (.Date.Format "102") -}}
+  {{- $q := "Fall" -}}
+  {{- if le $d 321 }}{{ $q = "Winter" }}{{ else if le $d 620 }}{{ $q = "Spring" }}{{ else if le $d 914 }}{{ $q = "Summer" }}{{ end -}}
+  {{- with .Params.quarter }}{{ $q = . }}{{ end -}}
+  {{- $name := printf "%s %d" $q .Date.Year -}}
+  {{- if ne $name $cur }}{{ if $cur }}</ul>{{ end }}
+  <h3 class="event-quarter">{{ $name }}</h3>
+  <ul class="event-list">{{ $cur = $name }}{{ end -}}
+  {{ partial "event-item.html" . }}
+{{- end -}}
+{{- if $cur }}</ul>{{ end -}}
