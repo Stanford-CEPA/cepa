@@ -10,7 +10,6 @@ authors:
 - Maria Fitzpatrick
 faculty:
 - katharine-sadowski
-year: 2026
 published: '2026-10-13'
 pub_type: Journal article
 venue: International Journal for Population Data Science

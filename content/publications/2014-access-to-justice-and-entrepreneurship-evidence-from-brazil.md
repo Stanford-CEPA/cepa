@@ -5,7 +5,6 @@ authors:
 - Rodrigo R. Soares
 faculty:
 - guilherme-lichand
-year: 2014
 published: '2014-05-01'
 pub_type: Journal article
 venue: The Journal of Law and Economics

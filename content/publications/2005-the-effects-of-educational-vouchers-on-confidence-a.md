@@ -5,7 +5,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2005
 published: '2005-03-26'
 pub_type: Book chapter
 venue: Research in experimental economics

@@ -5,7 +5,6 @@ authors:
 - Mark Murphy
 faculty:
 - thomas-dee
-year: 2019
 published: '2019-07-01'
 pub_type: Journal article
 venue: American Educational Research Journal

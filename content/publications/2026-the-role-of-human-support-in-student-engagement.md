@@ -7,7 +7,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2026
 published: '2026-04-10'
 pub_type: Journal article
 venue: Brown Digital Repository

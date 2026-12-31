@@ -7,7 +7,6 @@ authors:
 - Prashant Loyalka
 faculty:
 - prashant-loyalka
-year: 2016
 published: '2016-05-17'
 pub_type: Journal article
 venue: China & World Economy

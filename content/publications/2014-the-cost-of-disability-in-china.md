@@ -7,7 +7,6 @@ authors:
 - Xiaoying Zheng
 faculty:
 - prashant-loyalka
-year: 2014
 published: '2014-01-03'
 pub_type: Journal article
 venue: Demography

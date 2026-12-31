@@ -5,7 +5,6 @@ authors:
 - Helen Fu
 faculty:
 - thomas-dee
-year: 2004
 published: '2004-01-15'
 pub_type: Journal article
 venue: Economics of Education Review

@@ -7,7 +7,6 @@ authors:
 - Bridget Terry Long
 faculty:
 - eric-bettinger
-year: 2022
 published: '2022-12-31'
 pub_type: Journal article
 venue: Research in Higher Education

@@ -5,7 +5,6 @@ authors:
 - Ebony Omotola McGee
 faculty:
 - francis-pearman
-year: 2022
 published: '2022-01-27'
 pub_type: Journal article
 venue: Exceptional Children

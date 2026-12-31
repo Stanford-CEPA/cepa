@@ -7,7 +7,6 @@ authors:
 - Li Yu
 faculty:
 - thomas-dee
-year: 2016
 published: '2016-08-24'
 pub_type: Journal article
 venue: China Economic Review

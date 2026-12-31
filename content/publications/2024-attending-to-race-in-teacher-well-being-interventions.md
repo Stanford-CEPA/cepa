@@ -10,7 +10,6 @@ authors:
 - Shannon Therese Brady
 faculty:
 - francis-pearman
-year: 2024
 published: '2024-12-14'
 pub_type: Journal article
 venue: Review of Educational Research

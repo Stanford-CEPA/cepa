@@ -6,7 +6,6 @@ authors:
 - Andrew Dean Ho
 faculty:
 - sean-reardon
-year: 2017
 published: '2017-01-01'
 pub_type: Working paper
 venue: ERIC (Education Resources Information Center)

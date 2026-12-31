@@ -11,7 +11,6 @@ authors:
 - Guilherme Lichand
 faculty:
 - guilherme-lichand
-year: 2021
 published: '2021-03-05'
 pub_type: Journal article
 venue: JMIR Public Health and Surveillance

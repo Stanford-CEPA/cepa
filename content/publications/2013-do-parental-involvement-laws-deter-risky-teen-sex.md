@@ -6,7 +6,6 @@ authors:
 - Ted Joyce
 faculty:
 - thomas-dee
-year: 2013
 published: '2013-06-19'
 pub_type: Journal article
 venue: Journal of Health Economics

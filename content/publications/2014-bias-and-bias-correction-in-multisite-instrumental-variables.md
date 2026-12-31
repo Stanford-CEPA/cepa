@@ -7,7 +7,6 @@ authors:
 - Howard S. Bloom
 faculty:
 - sean-reardon
-year: 2014
 published: '2014-02-01'
 pub_type: Journal article
 venue: Journal of Educational and Behavioral Statistics

@@ -5,7 +5,6 @@ authors:
 - Lily Steyer
 faculty:
 - francis-pearman
-year: 2023
 published: '2023-09-01'
 pub_type: Journal article
 venue: Social Science Research

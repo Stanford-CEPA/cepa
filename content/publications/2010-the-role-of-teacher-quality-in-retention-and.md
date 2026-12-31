@@ -8,7 +8,6 @@ authors:
 - Jim Wyckoff
 faculty:
 - susanna-loeb
-year: 2010
 published: '2010-12-15'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

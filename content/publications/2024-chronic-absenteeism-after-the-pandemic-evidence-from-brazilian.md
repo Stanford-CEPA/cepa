@@ -7,7 +7,6 @@ authors:
 - Luís Filipe de Miranda Grochocki
 faculty:
 - guilherme-lichand
-year: 2024
 published: '2024-10-24'
 pub_type: Working paper
 venue: Research Square

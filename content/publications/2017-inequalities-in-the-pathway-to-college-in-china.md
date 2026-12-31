@@ -8,7 +8,6 @@ authors:
 - Joel Reniker
 faculty:
 - prashant-loyalka
-year: 2017
 published: '2017-02-06'
 pub_type: Journal article
 venue: The China Quarterly

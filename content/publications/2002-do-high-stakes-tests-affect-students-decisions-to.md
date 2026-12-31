@@ -5,7 +5,6 @@ authors:
 - Claudia L. Galindo
 faculty:
 - sean-reardon
-year: 2002
 published: '2002-01-01'
 pub_type: Working paper
 venue: ERIC (Education Resources Information Center)

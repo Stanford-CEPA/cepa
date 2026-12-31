@@ -6,7 +6,6 @@ authors:
 - Sachin Allums
 faculty:
 - guilherme-lichand
-year: 2026
 published: '2026-02-26'
 pub_type: Journal article
 venue: npj Science of Learning

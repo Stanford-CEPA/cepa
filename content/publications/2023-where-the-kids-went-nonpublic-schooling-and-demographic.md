@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2023
 published: '2023-06-01'
 pub_type: Journal article
 venue: 'Teachers College Record: The Voice of Scholarship in Education'

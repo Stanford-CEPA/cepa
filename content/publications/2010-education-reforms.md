@@ -5,7 +5,6 @@ authors:
 - Patrick J. McEwan
 faculty:
 - susanna-loeb
-year: 2010
 published: '2010-01-01'
 pub_type: Book chapter
 venue: University of Chicago Press eBooks

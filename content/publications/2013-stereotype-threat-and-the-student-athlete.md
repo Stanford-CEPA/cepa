@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2013
 published: '2013-03-24'
 pub_type: Journal article
 venue: Economic Inquiry

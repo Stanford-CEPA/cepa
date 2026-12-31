@@ -4,7 +4,6 @@ authors:
 - Beth E. Schueler
 faculty:
 - beth-schueler
-year: 2018
 published: '2018-07-20'
 pub_type: Journal article
 venue: Education Finance and Policy

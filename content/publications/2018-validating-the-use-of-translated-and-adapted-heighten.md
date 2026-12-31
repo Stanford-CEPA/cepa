@@ -17,7 +17,6 @@ authors:
 - Prashant Loyalka
 faculty:
 - prashant-loyalka
-year: 2018
 published: '2018-03-23'
 pub_type: Book chapter
 venue: Methodology of Educational Measurement and Assessment

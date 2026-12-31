@@ -4,7 +4,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2010
 published: '2010-01-01'
 pub_type: Working paper
 venue: NBER Chapters

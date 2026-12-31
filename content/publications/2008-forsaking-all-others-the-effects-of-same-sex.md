@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2008
 published: '2008-06-28'
 pub_type: Journal article
 venue: The Economic Journal

@@ -12,7 +12,6 @@ authors:
 - James Chu
 faculty:
 - prashant-loyalka
-year: 2018
 published: '2018-03-16'
 pub_type: Journal article
 venue: Comparative Education Review

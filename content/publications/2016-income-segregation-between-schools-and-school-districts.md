@@ -6,7 +6,6 @@ authors:
 - Christopher Jencks
 faculty:
 - sean-reardon
-year: 2016
 published: '2016-07-11'
 pub_type: Journal article
 venue: American Educational Research Journal

@@ -4,7 +4,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2010
 published: '2010-01-01'
 pub_type: Report
 venue: Society for Research on Educational Effectiveness

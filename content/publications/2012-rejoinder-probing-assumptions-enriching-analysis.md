@@ -6,7 +6,6 @@ authors:
 - Takako Nomi
 faculty:
 - sean-reardon
-year: 2012
 published: '2012-07-01'
 pub_type: Journal article
 venue: Journal of Research on Educational Effectiveness

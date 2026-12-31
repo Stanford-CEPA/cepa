@@ -8,7 +8,6 @@ authors:
 - James Chu
 faculty:
 - prashant-loyalka
-year: 2014
 published: '2014-10-20'
 pub_type: Journal article
 venue: Economic Development and Cultural Change

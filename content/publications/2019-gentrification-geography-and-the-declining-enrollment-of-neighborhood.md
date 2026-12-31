@@ -4,7 +4,6 @@ authors:
 - Francis A. Pearman
 faculty:
 - francis-pearman
-year: 2019
 published: '2019-11-04'
 pub_type: Journal article
 venue: Urban Education

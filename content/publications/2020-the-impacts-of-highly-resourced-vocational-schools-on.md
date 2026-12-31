@@ -13,7 +13,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2020
 published: '2020-11-01'
 pub_type: Journal article
 venue: China & World Economy

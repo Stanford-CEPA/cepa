@@ -8,7 +8,6 @@ authors:
 - Benjamin N. York
 faculty:
 - susanna-loeb
-year: 2019
 published: '2019-06-01'
 pub_type: Report
 venue: National Bureau of Economic Research

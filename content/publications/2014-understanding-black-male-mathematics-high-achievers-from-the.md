@@ -5,7 +5,6 @@ authors:
 - Francis A. Pearman
 faculty:
 - francis-pearman
-year: 2014
 published: '2014-10-18'
 pub_type: Journal article
 venue: The Urban Review

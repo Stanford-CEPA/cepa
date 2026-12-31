@@ -18,7 +18,6 @@ authors:
 - Adam Murray
 faculty:
 - prashant-loyalka
-year: 2022
 published: '2022-03-29'
 pub_type: Journal article
 venue: Educational Researcher

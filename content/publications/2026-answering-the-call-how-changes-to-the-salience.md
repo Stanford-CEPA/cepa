@@ -8,7 +8,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2026
 published: '2026-05-05'
 pub_type: Journal article
 venue: Social Science Research

@@ -14,7 +14,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2015
 published: '2015-11-01'
 pub_type: Journal article
 venue: Health Affairs

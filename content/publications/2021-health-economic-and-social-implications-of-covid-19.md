@@ -18,7 +18,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2021
 published: '2021-05-11'
 pub_type: Journal article
 venue: Agricultural Economics

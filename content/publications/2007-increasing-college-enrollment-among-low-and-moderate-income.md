@@ -6,7 +6,6 @@ authors:
 - Philip Oreopoulos
 faculty:
 - eric-bettinger
-year: 2007
 published: '2007-01-01'
 pub_type: Report
 venue: ERIC (Education Resources Information Center)

@@ -7,7 +7,6 @@ authors:
 - Joseph B. Townsend
 faculty:
 - sean-reardon
-year: 2018
 published: '2018-10-16'
 pub_type: Journal article
 venue: Demography

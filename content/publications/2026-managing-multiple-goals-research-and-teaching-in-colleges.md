@@ -9,7 +9,6 @@ authors:
 - Robert W. Fairlie
 faculty:
 - prashant-loyalka
-year: 2026
 published: '2026-11-11'
 pub_type: Journal article
 venue: Education Finance and Policy

@@ -5,7 +5,6 @@ authors:
 - Rachel B. Baker
 faculty:
 - eric-bettinger
-year: 2011
 published: '2011-03-01'
 pub_type: Report
 venue: National Bureau of Economic Research

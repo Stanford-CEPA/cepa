@@ -8,7 +8,6 @@ authors:
 - Dorottya Demszky
 faculty:
 - susanna-loeb
-year: 2024
 published: '2024-11-25'
 pub_type: Working paper
 venue: Research Square

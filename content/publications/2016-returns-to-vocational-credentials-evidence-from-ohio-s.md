@@ -5,7 +5,6 @@ authors:
 - Adela Soliz
 faculty:
 - eric-bettinger
-year: 2016
 published: '2016-01-01'
 pub_type: Working paper
 venue: ERIC (Education Resources Information Center)

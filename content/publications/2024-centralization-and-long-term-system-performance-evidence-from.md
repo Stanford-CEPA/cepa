@@ -4,7 +4,6 @@ authors:
 - Beth E. Schueler
 faculty:
 - beth-schueler
-year: 2024
 published: '2024-12-08'
 pub_type: Journal article
 venue: Political Research Quarterly

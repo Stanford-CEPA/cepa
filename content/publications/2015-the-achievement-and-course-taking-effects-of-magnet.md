@@ -5,7 +5,6 @@ authors:
 - Xiaohuan Lan
 faculty:
 - thomas-dee
-year: 2015
 published: '2015-06-05'
 pub_type: Journal article
 venue: Economics of Education Review

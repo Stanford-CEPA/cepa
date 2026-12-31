@@ -6,7 +6,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2014
 published: '2014-07-14'
 pub_type: Journal article
 venue: Journal of Urban Economics

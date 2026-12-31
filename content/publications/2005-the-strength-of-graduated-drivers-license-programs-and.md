@@ -7,7 +7,6 @@ authors:
 - Christine Campbell
 faculty:
 - thomas-dee
-year: 2005
 published: '2005-09-20'
 pub_type: Journal article
 venue: Accident Analysis & Prevention

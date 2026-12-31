@@ -7,7 +7,6 @@ authors:
 - Justin McCrary
 faculty:
 - thomas-dee
-year: 2011
 published: '2011-01-01'
 pub_type: Working paper
 venue: SSRN Electronic Journal

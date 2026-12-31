@@ -4,7 +4,6 @@ authors:
 - Francis A. Pearman
 faculty:
 - francis-pearman
-year: 2021
 published: '2021-02-19'
 pub_type: Book chapter
 venue: Routledge eBooks

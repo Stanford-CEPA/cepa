@@ -7,7 +7,6 @@ authors:
 - Armando Amorim Simões
 faculty:
 - guilherme-lichand
-year: 2023
 published: '2023-07-06'
 pub_type: Journal article
 venue: Cadernos de Estudos e Pesquisas em Políticas Educacionais

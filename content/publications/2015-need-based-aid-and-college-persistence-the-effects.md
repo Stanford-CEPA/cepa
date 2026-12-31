@@ -4,7 +4,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2015
 published: '2015-05-01'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

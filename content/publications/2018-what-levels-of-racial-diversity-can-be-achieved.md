@@ -8,7 +8,6 @@ authors:
 - Joseph B. Townsend
 faculty:
 - sean-reardon
-year: 2018
 published: '2018-04-06'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

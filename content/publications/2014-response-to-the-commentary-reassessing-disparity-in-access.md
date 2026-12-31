@@ -9,7 +9,6 @@ authors:
 - Prashant Loyalka
 faculty:
 - prashant-loyalka
-year: 2014
 published: '2014-11-24'
 pub_type: Journal article
 venue: The China Quarterly

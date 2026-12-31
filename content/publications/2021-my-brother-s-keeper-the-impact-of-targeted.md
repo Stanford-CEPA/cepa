@@ -5,7 +5,6 @@ authors:
 - Emily K. Penner
 faculty:
 - thomas-dee
-year: 2021
 published: '2021-08-19'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

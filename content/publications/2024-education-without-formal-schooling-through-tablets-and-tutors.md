@@ -8,7 +8,6 @@ authors:
 - Uttam Sharma
 faculty:
 - prashant-loyalka
-year: 2024
 published: '2024-03-01'
 pub_type: Report
 venue: ''

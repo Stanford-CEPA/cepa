@@ -226,6 +226,10 @@ def main():
         for f in ("doi", "venue", "oa_url", "ewp", "date", "abstract", "openalex"):
             if not cur.get(f) and rec.get(f):
                 cur[f] = rec[f]
+        # January 1 means the source only knew the year; take a full date if the
+        # other source has one for the same year.
+        if cur["date"].endswith("-01-01") and rec.get("date", "")[:4] == cur["date"][:4]:
+            cur["date"] = max(cur["date"], rec["date"])
         # Prefer a published version's type over a preprint's.
         if cur.get("type") == "Working paper" and rec.get("type") not in (None, "Working paper"):
             cur["type"] = rec["type"]
@@ -312,12 +316,15 @@ def main():
                 add(norm_title(p["t"]), rec, person["key"])
 
     rows = sorted(pubs.values(), key=lambda r: (r.get("date") or str(r.get("year") or ""), r["title"]), reverse=True)
+    for r in rows:
+        if not r.get("date") and r.get("year"):
+            r["date"] = f"{r['year']}-01-01"
     sync(rows, ppl)
 
 
 # Front matter key in the paper's file <- key in the fetched record.
 FIELDS = {
-    "title": "title", "authors": "authors", "year": "year", "published": "date", "pub_type": "type",
+    "title": "title", "authors": "authors", "published": "date", "pub_type": "type",
     "venue": "venue", "doi": "doi", "oa_url": "oa_url", "ewp": "ewp",
     "abstract": "abstract",
 }

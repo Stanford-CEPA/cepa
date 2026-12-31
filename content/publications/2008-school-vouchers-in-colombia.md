@@ -4,7 +4,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2008
 published: '2008-12-05'
 pub_type: Book chapter
 venue: The MIT Press eBooks

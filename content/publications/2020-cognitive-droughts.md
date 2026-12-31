@@ -5,8 +5,7 @@ authors:
 - Anandi Mani
 faculty:
 - guilherme-lichand
-year: 2020
-published: '2020-01-01'
+published: '2020-02-01'
 pub_type: Working paper
 venue: SSRN Electronic Journal
 doi: 10.2139/ssrn.3540149

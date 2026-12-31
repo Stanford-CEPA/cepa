@@ -6,7 +6,6 @@ authors:
 - Kenneth A. Shores
 faculty:
 - sean-reardon
-year: 2019
 published: '2019-01-01'
 pub_type: Journal article
 venue: American Journal of Sociology

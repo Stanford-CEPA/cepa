@@ -4,7 +4,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2004
 published: '2004-09-01'
 pub_type: Book
 venue: 'RePEc: Research Papers in Economics'

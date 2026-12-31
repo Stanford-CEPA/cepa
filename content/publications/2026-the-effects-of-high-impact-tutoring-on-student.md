@@ -6,8 +6,7 @@ authors:
 - Carly D. Robinson
 faculty:
 - susanna-loeb
-year: 2026
-published: '2026-01-01'
+published: '2026-06-02'
 pub_type: Journal article
 venue: AERA Open
 doi: 10.1177/23328584261448132

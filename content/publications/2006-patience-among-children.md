@@ -5,7 +5,6 @@ authors:
 - Robert L. Slonim
 faculty:
 - eric-bettinger
-year: 2006
 published: '2006-07-11'
 pub_type: Journal article
 venue: Journal of Public Economics

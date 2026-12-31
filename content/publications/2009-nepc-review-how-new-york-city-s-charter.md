@@ -4,7 +4,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2009
 published: '2009-11-12'
 pub_type: Journal article
 venue: ''

@@ -5,7 +5,6 @@ authors:
 - Rebecca J. Sela
 faculty:
 - thomas-dee
-year: 2003
 published: '2003-04-30'
 pub_type: Journal article
 venue: Economics Letters

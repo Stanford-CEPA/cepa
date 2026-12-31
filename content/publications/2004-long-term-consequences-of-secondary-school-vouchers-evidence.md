@@ -6,7 +6,6 @@ authors:
 - Michael R. Kremer
 faculty:
 - eric-bettinger
-year: 2004
 published: '2004-08-01'
 pub_type: Report
 venue: National Bureau of Economic Research

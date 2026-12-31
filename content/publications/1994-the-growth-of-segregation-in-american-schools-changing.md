@@ -7,7 +7,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 1994
 published: '1994-04-01'
 pub_type: Journal article
 venue: Equity & Excellence in Education

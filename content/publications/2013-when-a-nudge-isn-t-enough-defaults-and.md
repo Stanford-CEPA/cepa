@@ -7,7 +7,6 @@ authors:
 - Ellen B. Magenheim
 faculty:
 - thomas-dee
-year: 2013
 published: '2013-09-01'
 pub_type: Journal article
 venue: National Tax Journal

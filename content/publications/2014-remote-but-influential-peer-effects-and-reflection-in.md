@@ -7,7 +7,6 @@ authors:
 faculty:
 - eric-bettinger
 - susanna-loeb
-year: 2014
 published: '2014-01-01'
 pub_type: Report
 venue: ''

@@ -23,7 +23,6 @@ authors:
 - Namrata Raman Tognatta
 faculty:
 - prashant-loyalka
-year: 2019
 published: '2019-03-18'
 pub_type: Journal article
 venue: Proceedings of the National Academy of Sciences

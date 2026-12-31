@@ -5,7 +5,6 @@ authors:
 - Patrick J. McEwan
 faculty:
 - susanna-loeb
-year: 2006
 published: '2006-07-13'
 pub_type: Book chapter
 venue: State University of New York Press eBooks

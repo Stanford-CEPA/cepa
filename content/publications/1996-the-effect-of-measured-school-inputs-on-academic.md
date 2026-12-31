@@ -5,7 +5,6 @@ authors:
 - John Bound
 faculty:
 - susanna-loeb
-year: 1996
 published: '1996-11-01'
 pub_type: Journal article
 venue: The Review of Economics and Statistics

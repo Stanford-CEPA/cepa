@@ -71,7 +71,6 @@ authors:
 - Bruna Egreja
 faculty:
 - guilherme-lichand
-year: 2026
 published: '2026-07-14'
 pub_type: Journal article
 venue: Ulster University Research Portal (Ulster University)

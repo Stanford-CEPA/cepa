@@ -7,8 +7,7 @@ authors:
 - Carly D. Robinson
 faculty:
 - susanna-loeb
-year: 2024
-published: '2024-01-01'
+published: '2024-11-06'
 pub_type: Report
 venue: National Bureau of Economic Research
 doi: 10.3386/w32039

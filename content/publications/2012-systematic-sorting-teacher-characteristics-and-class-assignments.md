@@ -6,7 +6,6 @@ authors:
 - Tara Béteille
 faculty:
 - susanna-loeb
-year: 2012
 published: '2012-08-01'
 pub_type: Journal article
 venue: Sociology of Education

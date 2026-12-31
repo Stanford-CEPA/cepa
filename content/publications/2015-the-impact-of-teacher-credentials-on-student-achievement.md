@@ -9,7 +9,6 @@ authors:
 - Guirong Li
 faculty:
 - prashant-loyalka
-year: 2015
 published: '2015-08-28'
 pub_type: Journal article
 venue: China Economic Review

@@ -9,7 +9,6 @@ authors:
 - Xiaoting Huang
 faculty:
 - prashant-loyalka
-year: 2015
 published: '2015-12-02'
 pub_type: Journal article
 venue: Comparative Education Review

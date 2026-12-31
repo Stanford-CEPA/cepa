@@ -14,7 +14,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2014
 published: '2014-11-12'
 pub_type: Journal article
 venue: Journal of Development Economics

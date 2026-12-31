@@ -10,7 +10,6 @@ authors:
 - Lydia Carlis
 faculty:
 - susanna-loeb
-year: 2022
 published: '2022-04-11'
 pub_type: Working paper
 venue: EdWorkingPapers No. 22-557

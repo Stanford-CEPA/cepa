@@ -7,7 +7,6 @@ authors:
 - Joseph H. Gardella
 faculty:
 - francis-pearman
-year: 2019
 published: '2019-10-15'
 pub_type: Journal article
 venue: AERA Open

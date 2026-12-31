@@ -6,7 +6,6 @@ authors:
 - Amy Reynolds
 faculty:
 - beth-schueler
-year: 2025
 published: '2025-07-21'
 pub_type: Journal article
 venue: American Educational Research Journal

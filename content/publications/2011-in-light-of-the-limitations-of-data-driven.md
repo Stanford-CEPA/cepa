@@ -4,7 +4,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2011
 published: '2011-11-17'
 pub_type: Journal article
 venue: Education Finance and Policy

@@ -5,7 +5,6 @@ authors:
 - Walker A. Swain
 faculty:
 - francis-pearman
-year: 2017
 published: '2017-05-24'
 pub_type: Journal article
 venue: Sociology of Education

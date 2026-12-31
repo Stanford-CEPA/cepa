@@ -9,7 +9,6 @@ authors:
 - James Humphrey Wyckoff
 faculty:
 - susanna-loeb
-year: 2012
 published: '2012-11-01'
 pub_type: Journal article
 venue: 'Teachers College Record: The Voice of Scholarship in Education'

@@ -12,7 +12,6 @@ authors:
 - Natalie Elaine Johnson
 faculty:
 - prashant-loyalka
-year: 2016
 published: '2016-03-30'
 pub_type: Journal article
 venue: Assessment & Evaluation in Higher Education

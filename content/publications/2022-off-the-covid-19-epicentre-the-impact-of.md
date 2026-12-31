@@ -13,7 +13,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2022
 published: '2022-03-09'
 pub_type: Journal article
 venue: The China Quarterly

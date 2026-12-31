@@ -7,7 +7,6 @@ authors:
 - Andrew Dean Ho
 faculty:
 - sean-reardon
-year: 2016
 published: '2016-10-22'
 pub_type: Journal article
 venue: Journal of Educational and Behavioral Statistics

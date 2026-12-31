@@ -9,7 +9,6 @@ authors:
 - Jason D. Yeatman
 faculty:
 - guilherme-lichand
-year: 2026
 published: '2026-06-25'
 pub_type: Journal article
 venue: Revista Ibero-Americana de Estudos em Educação

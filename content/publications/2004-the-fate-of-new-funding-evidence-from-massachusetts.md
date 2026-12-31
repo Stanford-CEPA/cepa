@@ -5,7 +5,6 @@ authors:
 - Jeffrey L. Levine
 faculty:
 - thomas-dee
-year: 2004
 published: '2004-09-01'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

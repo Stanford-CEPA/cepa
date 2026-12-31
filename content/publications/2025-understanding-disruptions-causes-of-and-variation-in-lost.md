@@ -8,7 +8,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2025
 published: '2025-10-21'
 pub_type: Working paper
 venue: EdWorkingPapers No. 25-1239

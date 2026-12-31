@@ -6,7 +6,6 @@ authors:
 - Jiajing Feng
 faculty:
 - guilherme-lichand
-year: 2025
 published: '2025-01-01'
 pub_type: Working paper
 venue: SSRN Electronic Journal

@@ -4,7 +4,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2018
 published: '2018-01-01'
 pub_type: Working paper
 venue: ERIC (Education Resources Information Center)

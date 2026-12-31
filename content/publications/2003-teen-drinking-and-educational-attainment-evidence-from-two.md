@@ -5,7 +5,6 @@ authors:
 - William N. Evans
 faculty:
 - thomas-dee
-year: 2003
 published: '2003-01-01'
 pub_type: Journal article
 venue: Journal of Labor Economics

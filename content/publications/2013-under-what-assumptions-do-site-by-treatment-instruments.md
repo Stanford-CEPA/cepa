@@ -5,7 +5,6 @@ authors:
 - Stephen W. Raudenbush
 faculty:
 - sean-reardon
-year: 2013
 published: '2013-05-01'
 pub_type: Journal article
 venue: Sociological Methods & Research

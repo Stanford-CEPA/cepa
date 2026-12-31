@@ -16,7 +16,6 @@ authors:
 - Michelle Lisboa Turu
 faculty:
 - guilherme-lichand
-year: 2006
 published: '2006-11-01'
 pub_type: Report
 venue: FGV Repositório Digital (Fundação Getulio Vargas)

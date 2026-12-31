@@ -5,7 +5,6 @@ authors:
 - Stephen W. Raudenbush
 faculty:
 - sean-reardon
-year: 2009
 published: '2009-10-01'
 pub_type: Journal article
 venue: Education Finance and Policy

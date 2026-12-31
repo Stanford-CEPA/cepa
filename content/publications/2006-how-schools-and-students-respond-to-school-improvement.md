@@ -8,7 +8,6 @@ authors:
 - Miguel Socías
 faculty:
 - susanna-loeb
-year: 2006
 published: '2006-12-26'
 pub_type: Journal article
 venue: Economics of Education Review

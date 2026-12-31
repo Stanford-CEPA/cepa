@@ -6,7 +6,6 @@ authors:
 - Jianguo Wei
 faculty:
 - prashant-loyalka
-year: 2011
 published: '2011-12-09'
 pub_type: Journal article
 venue: Social Science Research

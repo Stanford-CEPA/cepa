@@ -5,7 +5,6 @@ authors:
 - Ann Marie Deer Owens
 faculty:
 - sean-reardon
-year: 2014
 published: '2014-06-27'
 pub_type: Journal article
 venue: Annual Review of Sociology

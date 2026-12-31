@@ -6,7 +6,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2006
 published: '2006-08-11'
 pub_type: Journal article
 venue: ''

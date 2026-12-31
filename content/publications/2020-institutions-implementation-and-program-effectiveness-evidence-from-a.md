@@ -10,7 +10,6 @@ authors:
 - Prashant Loyalka
 faculty:
 - prashant-loyalka
-year: 2020
 published: '2020-04-09'
 pub_type: Journal article
 venue: Journal of Development Economics

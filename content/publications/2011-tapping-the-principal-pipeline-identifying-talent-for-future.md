@@ -6,7 +6,6 @@ authors:
 - Eileen Lai Horng
 faculty:
 - susanna-loeb
-year: 2011
 published: '2011-04-21'
 pub_type: Journal article
 venue: Educational Administration Quarterly

@@ -5,7 +5,6 @@ authors:
 - Ximena A. Portilla
 faculty:
 - sean-reardon
-year: 2016
 published: '2016-07-01'
 pub_type: Journal article
 venue: AERA Open

@@ -8,7 +8,6 @@ authors:
 - Hans Fricke
 faculty:
 - susanna-loeb
-year: 2024
 published: '2024-01-01'
 pub_type: Journal article
 venue: AERA Open

@@ -8,7 +8,6 @@ authors:
 - Andrey Zakharov
 faculty:
 - prashant-loyalka
-year: 2016
 published: '2016-07-09'
 pub_type: Journal article
 venue: American Educational Research Journal

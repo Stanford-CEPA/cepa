@@ -5,7 +5,6 @@ authors:
 - David N. Plank
 faculty:
 - susanna-loeb
-year: 2007
 published: '2007-10-19'
 pub_type: Report
 venue: ERIC (Education Resources Information Center)

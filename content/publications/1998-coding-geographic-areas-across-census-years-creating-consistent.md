@@ -7,7 +7,6 @@ authors:
 - John Bound
 faculty:
 - susanna-loeb
-year: 1998
 published: '1998-10-01'
 pub_type: Report
 venue: National Bureau of Economic Research

@@ -6,7 +6,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2010
 published: '2010-06-09'
 pub_type: Journal article
 venue: American Journal of Education

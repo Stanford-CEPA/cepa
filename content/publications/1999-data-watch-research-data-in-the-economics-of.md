@@ -6,7 +6,6 @@ authors:
 - Sheila E. Murray
 faculty:
 - thomas-dee
-year: 1999
 published: '1999-08-01'
 pub_type: Journal article
 venue: The Journal of Economic Perspectives

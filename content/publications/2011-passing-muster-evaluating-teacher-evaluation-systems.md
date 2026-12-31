@@ -10,7 +10,6 @@ authors:
 - Michelle Croft
 faculty:
 - susanna-loeb
-year: 2011
 published: '2011-04-26'
 pub_type: Working paper
 venue: 'RePEc: Research Papers in Economics'

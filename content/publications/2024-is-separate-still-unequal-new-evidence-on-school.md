@@ -8,7 +8,6 @@ authors:
 - Demetra Kalogrides
 faculty:
 - sean-reardon
-year: 2024
 published: '2024-11-30'
 pub_type: Journal article
 venue: American Sociological Review

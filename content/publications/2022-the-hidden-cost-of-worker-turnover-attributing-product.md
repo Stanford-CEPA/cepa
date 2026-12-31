@@ -7,7 +7,6 @@ authors:
 - Joshua Cohen
 faculty:
 - prashant-loyalka
-year: 2022
 published: '2022-03-14'
 pub_type: Journal article
 venue: Management Science

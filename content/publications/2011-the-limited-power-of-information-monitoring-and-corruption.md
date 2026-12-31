@@ -6,7 +6,6 @@ authors:
 - Marcelo C. Medeiros
 faculty:
 - guilherme-lichand
-year: 2011
 published: '2011-05-01'
 pub_type: Journal article
 venue: FGV Repositório Digital (Fundação Getulio Vargas)

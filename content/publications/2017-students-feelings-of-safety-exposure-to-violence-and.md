@@ -8,7 +8,6 @@ authors:
 - Joseph H. Gardella
 faculty:
 - francis-pearman
-year: 2017
 published: '2017-08-09'
 pub_type: Journal article
 venue: American Journal of Criminal Justice

@@ -7,7 +7,6 @@ authors:
 - Lisa Sanbonmatsu
 faculty:
 - eric-bettinger
-year: 2012
 published: '2012-07-20'
 pub_type: Journal article
 venue: The Quarterly Journal of Economics

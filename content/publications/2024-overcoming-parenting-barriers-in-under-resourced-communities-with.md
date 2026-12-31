@@ -5,7 +5,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2024
 published: '2024-01-01'
 pub_type: Working paper
 venue: SSRN Electronic Journal

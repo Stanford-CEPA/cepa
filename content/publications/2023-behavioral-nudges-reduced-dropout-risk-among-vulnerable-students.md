@@ -6,7 +6,6 @@ authors:
 - Eppie Jean Van Egeraat
 faculty:
 - guilherme-lichand
-year: 2023
 published: '2023-05-01'
 pub_type: Journal article
 venue: AEA Papers and Proceedings

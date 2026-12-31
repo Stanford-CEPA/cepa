@@ -6,7 +6,6 @@ authors:
 - Bridget Terry Long
 faculty:
 - eric-bettinger
-year: 2013
 published: '2013-03-01'
 pub_type: Journal article
 venue: The Future of Children

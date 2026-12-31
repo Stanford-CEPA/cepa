@@ -11,7 +11,6 @@ authors:
 - Ciro Cattuto
 faculty:
 - guilherme-lichand
-year: 2021
 published: '2021-09-08'
 pub_type: Journal article
 venue: EPJ Data Science

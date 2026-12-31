@@ -6,7 +6,6 @@ authors:
 - Christopher Wildeman
 faculty:
 - katharine-sadowski
-year: 2025
 published: '2025-08-08'
 pub_type: Journal article
 venue: The Journal of Human Resources

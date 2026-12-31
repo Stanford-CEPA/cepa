@@ -6,7 +6,6 @@ authors:
 - Prashant Loyalka
 faculty:
 - prashant-loyalka
-year: 2019
 published: '2019-05-16'
 pub_type: Journal article
 venue: Studies in Higher Education

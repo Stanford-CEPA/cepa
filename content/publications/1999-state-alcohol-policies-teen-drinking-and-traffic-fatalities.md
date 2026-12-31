@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 1999
 published: '1999-05-01'
 pub_type: Journal article
 venue: Journal of Public Economics

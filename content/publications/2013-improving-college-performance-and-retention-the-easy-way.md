@@ -6,7 +6,6 @@ authors:
 - Devin G. Pope
 faculty:
 - eric-bettinger
-year: 2013
 published: '2013-05-01'
 pub_type: Journal article
 venue: 'American Economic Journal: Economic Policy'

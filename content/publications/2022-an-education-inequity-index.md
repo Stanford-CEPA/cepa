@@ -6,7 +6,6 @@ authors:
 - Priscila Soares dos Santos
 faculty:
 - guilherme-lichand
-year: 2022
 published: '2022-01-01'
 pub_type: Working paper
 venue: SSRN Electronic Journal

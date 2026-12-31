@@ -4,7 +4,6 @@ authors:
 - Francis A. Pearman
 faculty:
 - francis-pearman
-year: 2014
 published: '2014-04-14'
 pub_type: Journal article
 venue: Democracy & Education

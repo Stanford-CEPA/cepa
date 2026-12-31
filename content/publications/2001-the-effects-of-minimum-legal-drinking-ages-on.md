@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2001
 published: '2001-01-01'
 pub_type: Journal article
 venue: The Journal of Human Resources

@@ -5,7 +5,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2013
 published: '2013-08-01'
 pub_type: Journal article
 venue: Educational Researcher

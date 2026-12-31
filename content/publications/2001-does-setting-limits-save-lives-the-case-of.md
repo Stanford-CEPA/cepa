@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2001
 published: '2001-02-09'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

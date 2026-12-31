@@ -7,7 +7,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2017
 published: '2017-05-03'
 pub_type: Journal article
 venue: Educational Administration Quarterly

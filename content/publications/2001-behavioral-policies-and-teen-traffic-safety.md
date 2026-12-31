@@ -5,7 +5,6 @@ authors:
 - William N. Evans
 faculty:
 - thomas-dee
-year: 2001
 published: '2001-05-01'
 pub_type: Journal article
 venue: American Economic Review

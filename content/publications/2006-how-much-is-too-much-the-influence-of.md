@@ -8,7 +8,6 @@ authors:
 - Russell W. Rumberger
 faculty:
 - susanna-loeb
-year: 2006
 published: '2006-06-07'
 pub_type: Journal article
 venue: Economics of Education Review

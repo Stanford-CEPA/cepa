@@ -7,7 +7,6 @@ authors:
 - João Cossi
 faculty:
 - guilherme-lichand
-year: 2021
 published: '2021-06-22'
 pub_type: Report
 venue: ''

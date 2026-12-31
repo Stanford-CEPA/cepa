@@ -6,7 +6,6 @@ authors:
 - Daniel Klasik
 faculty:
 - sean-reardon
-year: 2012
 published: '2012-08-03'
 pub_type: Report
 venue: VTechWorks (Virginia Tech)

@@ -5,7 +5,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2005
 published: '2005-01-01'
 pub_type: Journal article
 venue: Education next

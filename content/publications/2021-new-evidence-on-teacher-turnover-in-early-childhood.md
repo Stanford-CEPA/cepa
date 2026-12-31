@@ -7,7 +7,6 @@ authors:
 - Katharine Sadowski
 faculty:
 - katharine-sadowski
-year: 2021
 published: '2021-01-18'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

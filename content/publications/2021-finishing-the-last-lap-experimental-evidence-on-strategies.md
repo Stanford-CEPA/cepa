@@ -7,7 +7,6 @@ authors:
 - Zachary Mabel
 faculty:
 - eric-bettinger
-year: 2021
 published: '2021-11-10'
 pub_type: Journal article
 venue: Brown Digital Repository

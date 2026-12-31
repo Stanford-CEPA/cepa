@@ -10,7 +10,6 @@ authors:
 - Lydia Carlis
 faculty:
 - susanna-loeb
-year: 2022
 published: '2022-04-08'
 pub_type: Journal article
 venue: Journal of Early Intervention

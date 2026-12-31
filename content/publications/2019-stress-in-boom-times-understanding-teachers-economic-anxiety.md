@@ -7,7 +7,6 @@ authors:
 - Jane Rochmes
 faculty:
 - susanna-loeb
-year: 2019
 published: '2019-10-08'
 pub_type: Journal article
 venue: AERA Open

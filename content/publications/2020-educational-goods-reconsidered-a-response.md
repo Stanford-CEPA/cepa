@@ -7,7 +7,6 @@ authors:
 - Adam Swift
 faculty:
 - susanna-loeb
-year: 2020
 published: '2020-09-30'
 pub_type: Journal article
 venue: Journal of Philosophy of Education

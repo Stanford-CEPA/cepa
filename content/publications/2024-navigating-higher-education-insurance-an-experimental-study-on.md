@@ -10,7 +10,6 @@ authors:
 - Jonathan S. Hartley
 faculty:
 - eric-bettinger
-year: 2024
 published: '2024-04-01'
 pub_type: Journal article
 venue: Finance and Economics Discussion Series

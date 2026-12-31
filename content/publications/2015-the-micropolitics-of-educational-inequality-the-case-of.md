@@ -6,7 +6,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2015
 published: '2015-10-20'
 pub_type: Journal article
 venue: Peabody Journal of Education

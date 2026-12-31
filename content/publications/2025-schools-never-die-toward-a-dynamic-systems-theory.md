@@ -5,7 +5,6 @@ authors:
 - Amanda Lu
 faculty:
 - francis-pearman
-year: 2025
 published: '2025-11-05'
 pub_type: Working paper
 venue: EdWorkingPapers No. 25-1327

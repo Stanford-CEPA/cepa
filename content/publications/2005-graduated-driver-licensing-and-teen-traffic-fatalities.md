@@ -6,7 +6,6 @@ authors:
 - Michael A. Morrisey
 faculty:
 - thomas-dee
-year: 2005
 published: '2005-02-17'
 pub_type: Journal article
 venue: Journal of Health Economics

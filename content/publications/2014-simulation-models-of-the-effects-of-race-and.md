@@ -8,7 +8,6 @@ authors:
 - Daniel Klasik
 faculty:
 - sean-reardon
-year: 2014
 published: '2014-01-01'
 pub_type: Report
 venue: Society for Research on Educational Effectiveness

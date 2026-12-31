@@ -5,7 +5,6 @@ authors:
 - Heather J. Hough
 faculty:
 - susanna-loeb
-year: 2016
 published: '2016-08-04'
 pub_type: Report
 venue: ERIC (Education Resources Information Center)

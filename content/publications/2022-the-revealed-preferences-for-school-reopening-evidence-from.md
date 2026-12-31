@@ -7,7 +7,6 @@ authors:
 - Eric Sagara
 faculty:
 - thomas-dee
-year: 2022
 published: '2022-12-22'
 pub_type: Journal article
 venue: American Educational Research Journal

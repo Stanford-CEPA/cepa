@@ -6,7 +6,6 @@ authors:
 - Juan Esteban Saavedra
 faculty:
 - eric-bettinger
-year: 2010
 published: '2010-07-21'
 pub_type: Journal article
 venue: The Economic Journal

@@ -5,7 +5,6 @@ authors:
 - Mark Murphy
 faculty:
 - thomas-dee
-year: 2018
 published: '2018-09-01'
 pub_type: Report
 venue: National Bureau of Economic Research

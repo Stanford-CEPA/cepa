@@ -10,7 +10,6 @@ authors:
 - Andrew B. Rice
 faculty:
 - susanna-loeb
-year: 2020
 published: '2020-03-23'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

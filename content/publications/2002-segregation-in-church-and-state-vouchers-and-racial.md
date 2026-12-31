@@ -5,7 +5,6 @@ authors:
 - John T. Yun
 faculty:
 - sean-reardon
-year: 2002
 published: '2002-01-01'
 pub_type: Journal article
 venue: 'Teachers College Record: The Voice of Scholarship in Education'

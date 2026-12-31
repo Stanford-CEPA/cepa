@@ -5,7 +5,6 @@ authors:
 - Daniel Rodriguez-Segura
 faculty:
 - beth-schueler
-year: 2022
 published: '2022-11-01'
 pub_type: Journal article
 venue: Journal of Research on Educational Effectiveness

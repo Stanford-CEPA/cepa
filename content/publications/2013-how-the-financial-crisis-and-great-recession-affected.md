@@ -5,7 +5,6 @@ authors:
 - Betsy Anne Williams
 faculty:
 - eric-bettinger
-year: 2013
 published: '2013-12-01'
 pub_type: Book
 venue: 'RePEc: Research Papers in Economics'

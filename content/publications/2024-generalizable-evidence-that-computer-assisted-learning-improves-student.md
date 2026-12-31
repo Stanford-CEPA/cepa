@@ -14,7 +14,6 @@ authors:
 - Xinwu Zhang
 faculty:
 - prashant-loyalka
-year: 2024
 published: '2024-01-20'
 pub_type: Journal article
 venue: Computers and Education Open

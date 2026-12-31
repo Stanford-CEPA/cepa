@@ -8,7 +8,6 @@ authors:
 - Yaojiang Shi
 faculty:
 - prashant-loyalka
-year: 2019
 published: '2019-01-11'
 pub_type: Journal article
 venue: Journal of Labor Economics

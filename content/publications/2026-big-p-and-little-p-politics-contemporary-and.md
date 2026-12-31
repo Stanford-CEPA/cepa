@@ -6,7 +6,6 @@ authors:
 - Beth E. Schueler
 faculty:
 - beth-schueler
-year: 2026
 published: '2026-11-05'
 pub_type: Journal article
 venue: Brown Digital Repository

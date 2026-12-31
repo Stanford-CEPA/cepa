@@ -5,7 +5,6 @@ authors:
 - Betsy Anne Williams
 faculty:
 - eric-bettinger
-year: 2014
 published: '2014-01-01'
 pub_type: Book chapter
 venue: University of Chicago Press eBooks

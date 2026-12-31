@@ -10,7 +10,6 @@ authors:
 - Prashant Loyalka
 faculty:
 - prashant-loyalka
-year: 2020
 published: '2020-10-28'
 pub_type: Journal article
 venue: Assessment & Evaluation in Higher Education

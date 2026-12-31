@@ -5,7 +5,6 @@ authors:
 - William N. Evans
 faculty:
 - thomas-dee
-year: 2001
 published: '2001-01-01'
 pub_type: Book
 venue: 'RePEc: Research Papers in Economics'

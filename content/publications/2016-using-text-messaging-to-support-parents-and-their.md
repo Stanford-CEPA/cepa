@@ -5,7 +5,6 @@ authors:
 - Stuart Buck
 faculty:
 - susanna-loeb
-year: 2016
 published: '2016-02-15'
 pub_type: Working paper
 venue: ''

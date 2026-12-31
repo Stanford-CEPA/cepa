@@ -8,7 +8,6 @@ authors:
 - Yao Song
 faculty:
 - prashant-loyalka
-year: 2018
 published: '2018-01-01'
 pub_type: Journal article
 venue: 'Socius: Sociological Research for a Dynamic World'

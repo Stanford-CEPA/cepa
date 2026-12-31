@@ -6,7 +6,6 @@ authors:
 - Gregory Androuschak
 faculty:
 - prashant-loyalka
-year: 2012
 published: '2012-12-10'
 pub_type: Journal article
 venue: ''

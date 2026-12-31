@@ -5,8 +5,7 @@ authors:
 - Juliette Thibaud
 faculty:
 - guilherme-lichand
-year: 2020
-published: '2020-01-01'
+published: '2020-11-01'
 pub_type: Working paper
 venue: SSRN Electronic Journal
 doi: 10.2139/ssrn.3737685

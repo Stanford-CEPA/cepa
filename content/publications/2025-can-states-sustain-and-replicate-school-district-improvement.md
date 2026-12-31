@@ -6,7 +6,6 @@ authors:
 - John Wang
 faculty:
 - beth-schueler
-year: 2025
 published: '2025-09-11'
 pub_type: Journal article
 venue: American Educational Research Journal

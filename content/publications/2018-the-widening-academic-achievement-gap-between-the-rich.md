@@ -4,7 +4,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2018
 published: '2018-05-15'
 pub_type: Book chapter
 venue: Routledge eBooks

@@ -8,7 +8,6 @@ authors:
 - Beth E. Schueler
 faculty:
 - beth-schueler
-year: 2015
 published: '2015-01-02'
 pub_type: Journal article
 venue: Sociology of Education

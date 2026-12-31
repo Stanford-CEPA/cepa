@@ -9,7 +9,6 @@ authors:
 - Juan Esteban Saavedra
 faculty:
 - eric-bettinger
-year: 2016
 published: '2016-03-03'
 pub_type: Journal article
 venue: ''

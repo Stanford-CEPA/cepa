@@ -6,7 +6,6 @@ authors:
 - Bruno Rizardi
 faculty:
 - guilherme-lichand
-year: 2022
 published: '2022-01-01'
 pub_type: Book
 venue: LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)

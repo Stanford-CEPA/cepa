@@ -5,7 +5,6 @@ authors:
 - Michelle Reininger
 faculty:
 - susanna-loeb
-year: 2004
 published: '2004-01-01'
 pub_type: Report
 venue: ERIC (Education Resources Information Center)

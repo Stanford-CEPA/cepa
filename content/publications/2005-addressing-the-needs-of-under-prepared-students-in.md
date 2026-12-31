@@ -5,7 +5,6 @@ authors:
 - Bridget Terry Long
 faculty:
 - eric-bettinger
-year: 2005
 published: '2005-05-01'
 pub_type: Report
 venue: National Bureau of Economic Research

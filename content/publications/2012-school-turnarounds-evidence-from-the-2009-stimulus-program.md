@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2012
 published: '2012-04-01'
 pub_type: Journal article
 venue: ''

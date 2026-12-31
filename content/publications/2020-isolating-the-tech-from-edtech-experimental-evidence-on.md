@@ -7,7 +7,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2020
 published: '2020-04-01'
 pub_type: Report
 venue: National Bureau of Economic Research

@@ -6,7 +6,6 @@ authors:
 - Kenneth A. Shores
 faculty:
 - sean-reardon
-year: 2012
 published: '2012-09-01'
 pub_type: Journal article
 venue: The Future of Children

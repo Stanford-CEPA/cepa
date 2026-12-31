@@ -5,7 +5,6 @@ authors:
 - Jaymes Pyne
 faculty:
 - thomas-dee
-year: 2025
 published: '2025-11-17'
 pub_type: Journal article
 venue: Nature Human Behaviour

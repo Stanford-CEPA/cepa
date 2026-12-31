@@ -6,7 +6,6 @@ authors:
 - Yulia V. Kuzmina
 faculty:
 - prashant-loyalka
-year: 2018
 published: '2018-09-28'
 pub_type: Journal article
 venue: Comparative Education Review

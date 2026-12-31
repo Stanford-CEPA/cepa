@@ -6,7 +6,6 @@ authors:
 - David J Deming
 faculty:
 - beth-schueler
-year: 2017
 published: '2017-01-27'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

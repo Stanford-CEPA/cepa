@@ -7,7 +7,6 @@ authors:
 - Zachary Mabel
 faculty:
 - eric-bettinger
-year: 2022
 published: '2022-09-15'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

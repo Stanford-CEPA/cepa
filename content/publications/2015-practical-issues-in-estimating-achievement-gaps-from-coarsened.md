@@ -5,7 +5,6 @@ authors:
 - Andrew Dean Ho
 faculty:
 - sean-reardon
-year: 2015
 published: '2015-04-01'
 pub_type: Journal article
 venue: Journal of Educational and Behavioral Statistics

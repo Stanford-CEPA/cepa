@@ -4,7 +4,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2005
 published: '2005-01-01'
 pub_type: Commentary
 venue: PsycEXTRA Dataset

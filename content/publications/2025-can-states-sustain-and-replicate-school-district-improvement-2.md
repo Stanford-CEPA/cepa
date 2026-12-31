@@ -6,7 +6,6 @@ authors:
 - John Wang
 faculty:
 - beth-schueler
-year: 2025
 published: '2025-06-12'
 pub_type: Working paper
 venue: EdWorkingPapers No. 23-882

@@ -4,7 +4,6 @@ authors:
 - Francis A. Pearman
 faculty:
 - francis-pearman
-year: 2017
 published: '2017-07-05'
 pub_type: Journal article
 venue: Education and Urban Society

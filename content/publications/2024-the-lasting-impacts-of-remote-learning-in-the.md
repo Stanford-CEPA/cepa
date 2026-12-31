@@ -5,7 +5,6 @@ authors:
 - Carlos Alberto Dória
 faculty:
 - guilherme-lichand
-year: 2024
 published: '2024-05-21'
 pub_type: Journal article
 venue: Proceedings of the National Academy of Sciences

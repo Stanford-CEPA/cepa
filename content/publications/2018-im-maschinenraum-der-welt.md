@@ -6,7 +6,6 @@ authors:
 - Thomas Gull
 faculty:
 - guilherme-lichand
-year: 2018
 published: '2018-06-01'
 pub_type: Journal article
 venue: Zurich Open Repository and Archive (University of Zurich)

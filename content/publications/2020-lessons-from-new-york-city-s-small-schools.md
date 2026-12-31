@@ -7,7 +7,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2020
 published: '2020-01-05'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

@@ -9,7 +9,6 @@ authors:
 faculty:
 - eric-bettinger
 - susanna-loeb
-year: 2017
 published: '2017-03-31'
 pub_type: Journal article
 venue: Economics of Education Review

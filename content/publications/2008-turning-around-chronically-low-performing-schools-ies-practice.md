@@ -10,7 +10,6 @@ authors:
 - Marlene J. Darwin
 faculty:
 - thomas-dee
-year: 2008
 published: '2008-01-01'
 pub_type: Report
 venue: National Center for Education Evaluation and Regional Assistance

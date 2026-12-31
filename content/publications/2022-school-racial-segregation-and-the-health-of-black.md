@@ -13,7 +13,6 @@ authors:
 - Rita Hamad
 faculty:
 - sean-reardon
-year: 2022
 published: '2022-04-18'
 pub_type: Journal article
 venue: PEDIATRICS

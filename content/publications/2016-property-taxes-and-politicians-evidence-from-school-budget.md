@@ -5,7 +5,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2016
 published: '2016-09-01'
 pub_type: Journal article
 venue: National Tax Journal

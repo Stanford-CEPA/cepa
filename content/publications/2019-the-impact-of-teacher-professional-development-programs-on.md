@@ -9,7 +9,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2019
 published: '2019-04-03'
 pub_type: Journal article
 venue: Journal of Development Effectiveness

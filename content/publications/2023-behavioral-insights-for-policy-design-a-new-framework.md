@@ -6,7 +6,6 @@ authors:
 - Bruno Rizardi
 faculty:
 - guilherme-lichand
-year: 2023
 published: '2023-01-01'
 pub_type: Book
 venue: Springer eBooks

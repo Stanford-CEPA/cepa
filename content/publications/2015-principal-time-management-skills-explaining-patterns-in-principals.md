@@ -6,7 +6,6 @@ authors:
 - Hajime Mitani
 faculty:
 - susanna-loeb
-year: 2015
 published: '2015-08-07'
 pub_type: Journal article
 venue: Journal of Educational Administration

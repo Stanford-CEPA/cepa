@@ -6,7 +6,6 @@ authors:
 - Yingquan Song
 faculty:
 - prashant-loyalka
-year: 2011
 published: '2011-12-01'
 pub_type: Journal article
 venue: European Journal of Higher Education

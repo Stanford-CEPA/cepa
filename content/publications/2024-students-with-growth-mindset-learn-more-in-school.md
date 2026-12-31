@@ -5,7 +5,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2024
 published: '2024-05-24'
 pub_type: Journal article
 venue: Educational Researcher

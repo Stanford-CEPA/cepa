@@ -5,7 +5,6 @@ authors:
 - Bridget Terry Long
 faculty:
 - eric-bettinger
-year: 2009
 published: '2009-06-25'
 pub_type: Journal article
 venue: The Journal of Human Resources

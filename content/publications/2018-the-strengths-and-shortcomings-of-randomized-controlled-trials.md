@@ -4,7 +4,6 @@ authors:
 - Prashant Loyalka
 faculty:
 - prashant-loyalka
-year: 2018
 published: '2018-10-03'
 pub_type: Book chapter
 venue: Routledge eBooks

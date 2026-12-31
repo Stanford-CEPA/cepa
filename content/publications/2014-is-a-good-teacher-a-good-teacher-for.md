@@ -6,7 +6,6 @@ authors:
 - Lindsay Fox
 faculty:
 - susanna-loeb
-year: 2014
 published: '2014-12-01'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

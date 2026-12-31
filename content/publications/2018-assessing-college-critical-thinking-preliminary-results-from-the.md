@@ -19,7 +19,6 @@ authors:
 - Prashant Loyalka
 faculty:
 - prashant-loyalka
-year: 2018
 published: '2018-07-03'
 pub_type: Journal article
 venue: Higher Education Research & Development

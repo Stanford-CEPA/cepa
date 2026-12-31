@@ -13,7 +13,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2013
 published: '2013-06-21'
 pub_type: Journal article
 venue: Journal of Comparative Economics

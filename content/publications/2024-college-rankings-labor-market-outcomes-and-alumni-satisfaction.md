@@ -5,7 +5,6 @@ authors:
 - Andreas Fidjeland
 faculty:
 - eric-bettinger
-year: 2024
 published: '2024-05-23'
 pub_type: Journal article
 venue: Education Economics

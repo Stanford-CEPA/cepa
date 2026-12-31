@@ -7,7 +7,6 @@ authors:
 - João Cossi
 faculty:
 - guilherme-lichand
-year: 2022
 published: '2022-05-26'
 pub_type: Journal article
 venue: Nature Human Behaviour

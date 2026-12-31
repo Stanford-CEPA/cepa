@@ -5,7 +5,6 @@ authors:
 - J. Myung
 faculty:
 - susanna-loeb
-year: 2020
 published: '2020-01-01'
 pub_type: Book chapter
 venue: Elsevier eBooks

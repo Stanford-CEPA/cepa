@@ -5,7 +5,6 @@ authors:
 - Katharine Omenn Strunk
 faculty:
 - susanna-loeb
-year: 2006
 published: '2006-12-21'
 pub_type: Journal article
 venue: Education Finance and Policy

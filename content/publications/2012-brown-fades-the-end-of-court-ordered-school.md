@@ -7,7 +7,6 @@ authors:
 - Erica H. Greenberg
 faculty:
 - sean-reardon
-year: 2012
 published: '2012-07-03'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

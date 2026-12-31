@@ -7,7 +7,6 @@ authors:
 faculty:
 - eric-bettinger
 - susanna-loeb
-year: 2016
 published: '2016-06-27'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

@@ -6,7 +6,6 @@ authors:
 - Joseph B. Townsend
 faculty:
 - sean-reardon
-year: 2015
 published: '2015-06-09'
 pub_type: Journal article
 venue: The Annals of the American Academy of Political and Social Science

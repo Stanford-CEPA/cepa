@@ -5,7 +5,6 @@ authors:
 - Martin R. West
 faculty:
 - beth-schueler
-year: 2021
 published: '2021-11-01'
 pub_type: Journal article
 venue: Educational Researcher

@@ -6,7 +6,6 @@ authors:
 - Paulo Sérgio de Oliveira Simões Gala
 faculty:
 - guilherme-lichand
-year: 2009
 published: '2009-12-01'
 pub_type: Journal article
 venue: Estudos Econômicos (São Paulo)

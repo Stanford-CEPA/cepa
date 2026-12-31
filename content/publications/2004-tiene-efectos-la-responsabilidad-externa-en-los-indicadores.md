@@ -5,7 +5,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2004
 published: '2004-01-15'
 pub_type: Journal article
 venue: Sociedad y Economía

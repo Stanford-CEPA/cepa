@@ -5,7 +5,6 @@ authors:
 - Anna Katyn Chmielewski
 faculty:
 - sean-reardon
-year: 2012
 published: '2012-04-22'
 pub_type: Journal article
 venue: ''

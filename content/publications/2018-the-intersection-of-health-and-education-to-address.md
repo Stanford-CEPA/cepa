@@ -6,7 +6,6 @@ authors:
 - Lisa Jo Chamberlain
 faculty:
 - susanna-loeb
-year: 2018
 published: '2018-11-01'
 pub_type: Journal article
 venue: PEDIATRICS

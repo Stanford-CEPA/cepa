@@ -4,7 +4,6 @@ authors:
 - Guilherme Lichand
 faculty:
 - guilherme-lichand
-year: 2010
 published: '2010-03-29'
 pub_type: Dissertation
 venue: ''

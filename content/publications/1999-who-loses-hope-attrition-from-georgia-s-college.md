@@ -5,7 +5,6 @@ authors:
 - Linda A. Jackson
 faculty:
 - thomas-dee
-year: 1999
 published: '1999-10-01'
 pub_type: Journal article
 venue: Southern Economic Journal

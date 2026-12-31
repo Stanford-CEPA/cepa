@@ -6,7 +6,6 @@ authors:
 - Tara Béteille
 faculty:
 - susanna-loeb
-year: 2012
 published: '2012-05-18'
 pub_type: Journal article
 venue: Education Finance and Policy

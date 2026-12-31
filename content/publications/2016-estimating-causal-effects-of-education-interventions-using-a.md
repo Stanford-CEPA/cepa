@@ -8,7 +8,6 @@ authors:
 - Joseph R. Cimpian
 faculty:
 - sean-reardon
-year: 2016
 published: '2016-08-25'
 pub_type: Journal article
 venue: Journal of Research on Educational Effectiveness

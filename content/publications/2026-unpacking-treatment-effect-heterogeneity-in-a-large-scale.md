@@ -8,8 +8,7 @@ authors:
 - James X. Sullivan
 faculty:
 - thomas-dee
-year: 2026
-published: '2026-01-01'
+published: '2026-08-03'
 pub_type: Journal article
 venue: Brown Digital Repository
 doi: 10.2139/ssrn.7223298

@@ -4,7 +4,6 @@ authors:
 - Francis A. Pearman
 faculty:
 - francis-pearman
-year: 2018
 published: '2018-10-13'
 pub_type: Journal article
 venue: Review of Educational Research

@@ -5,7 +5,6 @@ authors:
 - Francis A. Pearman
 faculty:
 - francis-pearman
-year: 2026
 published: '2026-03-27'
 pub_type: Journal article
 venue: Brown Digital Repository

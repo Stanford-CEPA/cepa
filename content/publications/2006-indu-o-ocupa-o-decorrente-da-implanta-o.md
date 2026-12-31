@@ -10,7 +10,6 @@ authors:
 - Vladimir Fernandes Maciel
 faculty:
 - guilherme-lichand
-year: 2006
 published: '2006-06-01'
 pub_type: Report
 venue: FGV Repositório Digital (Fundação Getulio Vargas)

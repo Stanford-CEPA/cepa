@@ -6,7 +6,6 @@ authors:
 - Jim Wyckoff
 faculty:
 - thomas-dee
-year: 2021
 published: '2021-04-19'
 pub_type: Journal article
 venue: Education Finance and Policy

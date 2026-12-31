@@ -8,7 +8,6 @@ authors:
 - Benjamin N. York
 faculty:
 - susanna-loeb
-year: 2023
 published: '2023-01-09'
 pub_type: Journal article
 venue: Economics of Education Review

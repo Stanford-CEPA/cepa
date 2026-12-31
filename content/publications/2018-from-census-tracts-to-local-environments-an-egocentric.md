@@ -7,7 +7,6 @@ authors:
 - Stephen A. Matthews
 faculty:
 - sean-reardon
-year: 2018
 published: '2018-06-18'
 pub_type: Journal article
 venue: Spatial Demography

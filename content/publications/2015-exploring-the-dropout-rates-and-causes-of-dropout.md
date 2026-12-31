@@ -12,7 +12,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2015
 published: '2015-05-01'
 pub_type: Journal article
 venue: International Journal of Educational Development

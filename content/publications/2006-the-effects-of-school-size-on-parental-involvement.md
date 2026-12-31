@@ -6,7 +6,6 @@ authors:
 - Brian Aaron Jacob
 faculty:
 - thomas-dee
-year: 2006
 published: '2006-01-01'
 pub_type: Journal article
 venue: Brookings papers on education policy

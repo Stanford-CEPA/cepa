@@ -7,7 +7,6 @@ authors:
 - Emma Kristine Adam
 faculty:
 - guilherme-lichand
-year: 2026
 published: '2026-01-01'
 pub_type: Journal article
 venue: AERA Open

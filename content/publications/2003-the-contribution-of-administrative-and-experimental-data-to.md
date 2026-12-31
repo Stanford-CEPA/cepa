@@ -5,7 +5,6 @@ authors:
 - Katharine Omenn Strunk
 faculty:
 - susanna-loeb
-year: 2003
 published: '2003-06-01'
 pub_type: Journal article
 venue: National Tax Journal

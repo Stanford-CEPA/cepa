@@ -6,7 +6,6 @@ authors:
 - Anthony Lising Antonio
 faculty:
 - eric-bettinger
-year: 2025
 published: '2025-03-14'
 pub_type: Journal article
 venue: Education Sciences

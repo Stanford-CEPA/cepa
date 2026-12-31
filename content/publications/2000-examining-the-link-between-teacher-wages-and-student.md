@@ -5,7 +5,6 @@ authors:
 - Marianne E. Page
 faculty:
 - susanna-loeb
-year: 2000
 published: '2000-08-01'
 pub_type: Journal article
 venue: The Review of Economics and Statistics

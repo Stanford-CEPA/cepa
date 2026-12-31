@@ -14,7 +14,6 @@ authors:
 - Игорь Сергеевич Чириков
 faculty:
 - prashant-loyalka
-year: 2020
 published: '2020-05-25'
 pub_type: Journal article
 venue: Journal of Higher Education Policy and Management

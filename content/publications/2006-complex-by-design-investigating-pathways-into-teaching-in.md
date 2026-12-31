@@ -9,7 +9,6 @@ authors:
 - Jim Wyckoff
 faculty:
 - susanna-loeb
-year: 2006
 published: '2006-03-01'
 pub_type: Journal article
 venue: Journal of Teacher Education

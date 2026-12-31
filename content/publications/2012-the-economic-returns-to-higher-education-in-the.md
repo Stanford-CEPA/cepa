@@ -7,7 +7,6 @@ authors:
 - Anna Proudnikova
 faculty:
 - prashant-loyalka
-year: 2012
 published: '2012-01-01'
 pub_type: Working paper
 venue: SSRN Electronic Journal

@@ -9,7 +9,6 @@ authors:
 - Martin R. West
 faculty:
 - susanna-loeb
-year: 2019
 published: '2019-04-23'
 pub_type: Journal article
 venue: Journal of Educational and Behavioral Statistics

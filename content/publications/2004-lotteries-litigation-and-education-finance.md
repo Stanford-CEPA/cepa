@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2004
 published: '2004-01-01'
 pub_type: Journal article
 venue: Southern Economic Journal

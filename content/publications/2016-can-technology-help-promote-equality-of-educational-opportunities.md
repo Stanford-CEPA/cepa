@@ -7,7 +7,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2016
 published: '2016-09-01'
 pub_type: Journal article
 venue: 'RSF: The Russell Sage Foundation Journal of the Social Sciences'

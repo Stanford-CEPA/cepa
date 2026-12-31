@@ -8,7 +8,6 @@ authors:
 - René F. Kizilcec
 faculty:
 - eric-bettinger
-year: 2020
 published: '2020-04-08'
 pub_type: Journal article
 venue: Science Advances

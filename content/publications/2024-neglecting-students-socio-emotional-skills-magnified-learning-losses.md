@@ -6,7 +6,6 @@ authors:
 - Eppie Jean Van Egeraat
 faculty:
 - guilherme-lichand
-year: 2024
 published: '2024-04-09'
 pub_type: Journal article
 venue: npj Science of Learning

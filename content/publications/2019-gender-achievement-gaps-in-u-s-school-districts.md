@@ -8,7 +8,6 @@ authors:
 - Rosalía C. Zárate
 faculty:
 - sean-reardon
-year: 2019
 published: '2019-04-25'
 pub_type: Journal article
 venue: American Educational Research Journal

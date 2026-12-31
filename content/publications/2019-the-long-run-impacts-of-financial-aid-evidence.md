@@ -8,7 +8,6 @@ authors:
 - Michael Stevens
 faculty:
 - eric-bettinger
-year: 2019
 published: '2019-01-30'
 pub_type: Journal article
 venue: 'American Economic Journal: Economic Policy'

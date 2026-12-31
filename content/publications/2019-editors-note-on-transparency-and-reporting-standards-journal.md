@@ -5,7 +5,6 @@ authors:
 - Elizabeth A. Stuart
 faculty:
 - sean-reardon
-year: 2019
 published: '2019-01-02'
 pub_type: Journal article
 venue: Journal of Research on Educational Effectiveness

@@ -9,7 +9,6 @@ authors:
 - Juan Esteban Saavedra
 faculty:
 - eric-bettinger
-year: 2019
 published: '2019-08-02'
 pub_type: Report
 venue: Repositorio Institucional - BanRep

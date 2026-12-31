@@ -12,7 +12,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2015
 published: '2015-12-03'
 pub_type: Journal article
 venue: The China Quarterly

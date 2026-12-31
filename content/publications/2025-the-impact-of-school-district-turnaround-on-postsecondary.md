@@ -6,7 +6,6 @@ authors:
 - Liz Nigro
 faculty:
 - beth-schueler
-year: 2025
 published: '2025-12-31'
 pub_type: Journal article
 venue: Educational Researcher

@@ -10,7 +10,6 @@ authors:
 - Prashant Loyalka
 faculty:
 - prashant-loyalka
-year: 2015
 published: '2015-01-01'
 pub_type: Working paper
 venue: SSRN Electronic Journal

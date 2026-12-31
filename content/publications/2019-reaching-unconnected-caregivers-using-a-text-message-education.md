@@ -7,7 +7,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2019
 published: '2019-12-11'
 pub_type: Journal article
 venue: Journal of Early Childhood Research

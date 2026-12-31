@@ -8,7 +8,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2020
 published: '2020-03-17'
 pub_type: Journal article
 venue: Economics of Education Review

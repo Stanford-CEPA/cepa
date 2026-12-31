@@ -9,7 +9,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2014
 published: '2014-10-13'
 pub_type: Journal article
 venue: ''

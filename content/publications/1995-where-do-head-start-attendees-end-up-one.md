@@ -5,7 +5,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 1995
 published: '1995-03-01'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

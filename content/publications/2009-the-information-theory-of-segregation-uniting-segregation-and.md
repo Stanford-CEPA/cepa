@@ -8,7 +8,6 @@ authors:
 - Jacques Silber
 faculty:
 - sean-reardon
-year: 2009
 published: '2009-01-01'
 pub_type: Journal article
 venue: 'RePEc: Research Papers in Economics'

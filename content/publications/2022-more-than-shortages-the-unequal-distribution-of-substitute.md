@@ -6,7 +6,6 @@ authors:
 - Ying Shi
 faculty:
 - susanna-loeb
-year: 2022
 published: '2022-04-01'
 pub_type: Journal article
 venue: Education Finance and Policy

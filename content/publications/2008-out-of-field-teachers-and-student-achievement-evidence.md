@@ -5,7 +5,6 @@ authors:
 - Sarah R. Cohodes
 faculty:
 - thomas-dee
-year: 2008
 published: '2008-01-01'
 pub_type: Journal article
 venue: Public Finance Review

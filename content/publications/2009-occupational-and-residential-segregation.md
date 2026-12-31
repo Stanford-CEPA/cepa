@@ -6,7 +6,6 @@ authors:
 - Jacques Silber
 faculty:
 - sean-reardon
-year: 2009
 published: '2009-01-01'
 pub_type: Book
 venue: Research on economic inequality

@@ -5,7 +5,6 @@ authors:
 - Katherine E. Larned
 faculty:
 - beth-schueler
-year: 2023
 published: '2023-10-23'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

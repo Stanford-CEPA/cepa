@@ -5,7 +5,6 @@ authors:
 - Luke C. Miller
 faculty:
 - beth-schueler
-year: 2023
 published: '2023-07-03'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

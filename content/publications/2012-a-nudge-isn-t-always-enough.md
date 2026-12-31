@@ -7,7 +7,6 @@ authors:
 - Ellen B. Magenheim
 faculty:
 - thomas-dee
-year: 2012
 published: '2012-12-01'
 pub_type: Working paper
 venue: 'RePEc: Research Papers in Economics'

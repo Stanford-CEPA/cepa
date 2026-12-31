@@ -6,7 +6,6 @@ authors:
 - Beth E. Schueler
 faculty:
 - beth-schueler
-year: 2022
 published: '2022-10-21'
 pub_type: Journal article
 venue: Journal of Education Human Resources

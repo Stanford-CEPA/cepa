@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2025
 published: '2025-11-04'
 pub_type: Journal article
 venue: Proceedings of the National Academy of Sciences

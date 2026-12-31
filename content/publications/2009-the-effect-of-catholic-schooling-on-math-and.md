@@ -6,7 +6,6 @@ authors:
 - Joseph Paul Robinson
 faculty:
 - sean-reardon
-year: 2009
 published: '2009-01-14'
 pub_type: Journal article
 venue: Journal of Research on Educational Effectiveness

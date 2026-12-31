@@ -5,7 +5,6 @@ authors:
 - Brent Joseph Evans
 faculty:
 - eric-bettinger
-year: 2019
 published: '2019-03-26'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

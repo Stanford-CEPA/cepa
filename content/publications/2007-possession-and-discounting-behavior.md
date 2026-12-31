@@ -6,7 +6,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2007
 published: '2007-06-30'
 pub_type: Journal article
 venue: Economics Letters

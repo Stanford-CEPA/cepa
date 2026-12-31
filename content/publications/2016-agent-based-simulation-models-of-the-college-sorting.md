@@ -7,7 +7,6 @@ authors:
 - Rachel B. Baker
 faculty:
 - sean-reardon
-year: 2016
 published: '2016-01-01'
 pub_type: Journal article
 venue: Journal of Artificial Societies and Social Simulation

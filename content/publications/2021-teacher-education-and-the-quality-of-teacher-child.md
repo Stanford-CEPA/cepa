@@ -6,7 +6,6 @@ authors:
 - Bridget K. Hamre
 faculty:
 - katharine-sadowski
-year: 2021
 published: '2021-02-21'
 pub_type: Journal article
 venue: Early Education and Development

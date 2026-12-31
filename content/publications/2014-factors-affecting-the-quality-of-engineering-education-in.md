@@ -9,7 +9,6 @@ authors:
 - Po Yang
 faculty:
 - prashant-loyalka
-year: 2014
 published: '2014-04-18'
 pub_type: Journal article
 venue: Higher Education

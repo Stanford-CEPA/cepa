@@ -5,7 +5,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2008
 published: '2008-10-01'
 pub_type: Book
 venue: Cambridge University Press eBooks

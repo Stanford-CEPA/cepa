@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2003
 published: '2003-01-01'
 pub_type: Report
 venue: ERIC (Education Resources Information Center)

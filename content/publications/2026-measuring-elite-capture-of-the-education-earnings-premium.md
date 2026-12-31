@@ -7,7 +7,6 @@ authors:
 - Priscila Soares
 faculty:
 - guilherme-lichand
-year: 2026
 published: '2026-03-27'
 pub_type: Working paper
 venue: Research Square

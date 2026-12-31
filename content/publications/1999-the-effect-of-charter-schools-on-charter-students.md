@@ -4,7 +4,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 1999
 published: '1999-01-01'
 pub_type: Report
 venue: ERIC (Education Resources Information Center)

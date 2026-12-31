@@ -4,7 +4,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 1998
 published: '1998-01-01'
 pub_type: Dissertation
 venue: Deep Blue (University of Michigan)

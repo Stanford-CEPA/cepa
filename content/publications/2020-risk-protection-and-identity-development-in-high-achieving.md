@@ -6,7 +6,6 @@ authors:
 - Ebony Omotola McGee
 faculty:
 - francis-pearman
-year: 2020
 published: '2020-08-08'
 pub_type: Journal article
 venue: Journal of Research on Adolescence

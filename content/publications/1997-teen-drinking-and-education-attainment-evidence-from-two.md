@@ -5,7 +5,6 @@ authors:
 - William N. Evans
 faculty:
 - thomas-dee
-year: 1997
 published: '1997-07-01'
 pub_type: Report
 venue: National Bureau of Economic Research

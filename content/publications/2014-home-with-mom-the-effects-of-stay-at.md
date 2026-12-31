@@ -6,7 +6,6 @@ authors:
 - Mari Rege
 faculty:
 - eric-bettinger
-year: 2014
 published: '2014-07-01'
 pub_type: Journal article
 venue: Journal of Labor Economics

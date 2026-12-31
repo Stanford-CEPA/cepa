@@ -11,7 +11,6 @@ authors:
 - Yaojiang Shi
 faculty:
 - prashant-loyalka
-year: 2015
 published: '2015-05-01'
 pub_type: Report
 venue: ''

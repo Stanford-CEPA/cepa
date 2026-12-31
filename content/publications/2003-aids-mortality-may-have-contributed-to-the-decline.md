@@ -6,7 +6,6 @@ authors:
 - Sevgi O. Aral
 faculty:
 - thomas-dee
-year: 2003
 published: '2003-05-01'
 pub_type: Journal article
 venue: Sexually Transmitted Diseases

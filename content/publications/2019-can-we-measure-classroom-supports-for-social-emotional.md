@@ -11,7 +11,6 @@ authors:
 - Heather J. Hough
 faculty:
 - susanna-loeb
-year: 2019
 published: '2019-01-01'
 pub_type: Working paper
 venue: Policy Analysis for California Education, PACE

@@ -5,7 +5,6 @@ authors:
 - Sharon Wolf
 faculty:
 - guilherme-lichand
-year: 2022
 published: '2022-03-21'
 pub_type: Working paper
 venue: Research Square

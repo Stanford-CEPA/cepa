@@ -6,7 +6,6 @@ authors:
 - James Humphrey Wyckoff
 faculty:
 - susanna-loeb
-year: 2013
 published: '2013-02-01'
 pub_type: Journal article
 venue: American Educational Research Journal

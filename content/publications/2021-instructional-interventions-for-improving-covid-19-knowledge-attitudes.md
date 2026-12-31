@@ -13,7 +13,6 @@ authors:
 - Vafa Bayat
 faculty:
 - prashant-loyalka
-year: 2021
 published: '2021-03-18'
 pub_type: Journal article
 venue: Social Science & Medicine

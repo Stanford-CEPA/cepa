@@ -5,7 +5,6 @@ authors:
 - David M. Houston
 faculty:
 - beth-schueler
-year: 2026
 published: '2026-05-04'
 pub_type: Journal article
 venue: Brown Digital Repository

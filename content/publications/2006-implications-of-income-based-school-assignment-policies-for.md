@@ -6,7 +6,6 @@ authors:
 - Michal Kurlaender
 faculty:
 - sean-reardon
-year: 2006
 published: '2006-03-01'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

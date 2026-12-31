@@ -5,7 +5,6 @@ authors:
 - Bridget Terry Long
 faculty:
 - eric-bettinger
-year: 2005
 published: '2005-03-25'
 pub_type: Journal article
 venue: New Directions for Community Colleges

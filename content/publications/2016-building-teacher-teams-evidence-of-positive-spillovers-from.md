@@ -6,7 +6,6 @@ authors:
 - Jason A. Grissom
 faculty:
 - susanna-loeb
-year: 2016
 published: '2016-09-20'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

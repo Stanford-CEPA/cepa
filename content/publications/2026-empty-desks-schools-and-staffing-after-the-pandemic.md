@@ -5,7 +5,6 @@ authors:
 - Jaymes Pyne
 faculty:
 - thomas-dee
-year: 2026
 published: '2026-10-23'
 pub_type: Journal article
 venue: Brown Digital Repository

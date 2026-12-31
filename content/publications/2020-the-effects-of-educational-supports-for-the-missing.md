@@ -5,8 +5,7 @@ authors:
 - Graciela Pérez-Núñez
 faculty:
 - thomas-dee
-year: 2020
-published: '2020-01-01'
+published: '2020-07-28'
 pub_type: Journal article
 venue: VTechWorks (Virginia Tech)
 doi: 10.26300/3qse-gk04

@@ -7,7 +7,6 @@ authors:
 - Lisa Sanbonmatsu
 faculty:
 - eric-bettinger
-year: 2009
 published: '2009-09-01'
 pub_type: Report
 venue: National Bureau of Economic Research

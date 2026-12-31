@@ -9,7 +9,6 @@ authors:
 - Victoria E. Sosina
 faculty:
 - sean-reardon
-year: 2018
 published: '2018-01-01'
 pub_type: Report
 venue: Policy Analysis for California Education, PACE

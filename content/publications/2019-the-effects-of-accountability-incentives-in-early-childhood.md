@@ -6,7 +6,6 @@ authors:
 - Scott Latham
 faculty:
 - thomas-dee
-year: 2019
 published: '2019-06-04'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

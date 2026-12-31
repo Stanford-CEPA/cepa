@@ -9,7 +9,6 @@ authors:
 - Onicio Batista Leal-Neto
 faculty:
 - guilherme-lichand
-year: 2024
 published: '2024-07-16'
 pub_type: Journal article
 venue: JMIR Public Health and Surveillance

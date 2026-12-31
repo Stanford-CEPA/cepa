@@ -12,7 +12,6 @@ authors:
 - Guilherme Lichand
 faculty:
 - guilherme-lichand
-year: 2025
 published: '2025-01-06'
 pub_type: Working paper
 venue: Research Square

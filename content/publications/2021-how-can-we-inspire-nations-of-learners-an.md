@@ -14,7 +14,6 @@ authors:
 - David Scott Yeager
 faculty:
 - eric-bettinger
-year: 2021
 published: '2021-07-01'
 pub_type: Journal article
 venue: American Psychologist

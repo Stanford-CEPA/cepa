@@ -8,7 +8,6 @@ authors:
 faculty:
 - eric-bettinger
 - susanna-loeb
-year: 2017
 published: '2017-09-01'
 pub_type: Journal article
 venue: American Economic Review

@@ -5,7 +5,6 @@ authors:
 - Rachel B. Baker
 faculty:
 - eric-bettinger
-year: 2014
 published: '2014-03-01'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

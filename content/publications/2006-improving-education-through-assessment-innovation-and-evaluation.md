@@ -7,7 +7,6 @@ authors:
 - Michael R. Kremer
 faculty:
 - eric-bettinger
-year: 2006
 published: '2006-01-01'
 pub_type: Journal article
 venue: ''

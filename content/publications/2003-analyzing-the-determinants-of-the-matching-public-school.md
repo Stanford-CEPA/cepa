@@ -7,7 +7,6 @@ authors:
 - James Humphrey Wyckoff
 faculty:
 - susanna-loeb
-year: 2003
 published: '2003-08-01'
 pub_type: Report
 venue: National Bureau of Economic Research

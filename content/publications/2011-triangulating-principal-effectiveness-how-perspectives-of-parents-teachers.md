@@ -5,7 +5,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2011
 published: '2011-10-01'
 pub_type: Journal article
 venue: American Educational Research Journal

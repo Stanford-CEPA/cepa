@@ -7,7 +7,6 @@ authors:
 - Gagandeep Sachdeva
 faculty:
 - prashant-loyalka
-year: 2026
 published: '2026-10-01'
 pub_type: Report
 venue: National Bureau of Economic Research

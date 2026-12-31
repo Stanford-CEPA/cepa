@@ -6,7 +6,6 @@ authors:
 - Benjamin K. Master
 faculty:
 - susanna-loeb
-year: 2013
 published: '2013-11-01'
 pub_type: Journal article
 venue: Educational Researcher

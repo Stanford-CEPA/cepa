@@ -6,7 +6,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2023
 published: '2023-08-01'
 pub_type: Working paper
 venue: EdWorkingPapers No. 22-652

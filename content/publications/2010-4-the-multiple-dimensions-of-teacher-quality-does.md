@@ -6,7 +6,6 @@ authors:
 - Christopher Doss
 faculty:
 - susanna-loeb
-year: 2010
 published: '2010-01-25'
 pub_type: Book chapter
 venue: Teachers College Press eBooks

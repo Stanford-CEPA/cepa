@@ -8,7 +8,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2013
 published: '2013-05-10'
 pub_type: Journal article
 venue: Economics of Education Review

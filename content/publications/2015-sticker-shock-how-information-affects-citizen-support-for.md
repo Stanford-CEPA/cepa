@@ -5,7 +5,6 @@ authors:
 - Martin R. West
 faculty:
 - beth-schueler
-year: 2015
 published: '2015-12-31'
 pub_type: Journal article
 venue: Public Opinion Quarterly

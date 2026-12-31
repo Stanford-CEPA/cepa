@@ -9,7 +9,6 @@ authors:
 - Glenn Firebaugh
 faculty:
 - sean-reardon
-year: 2008
 published: '2008-10-28'
 pub_type: Journal article
 venue: Social Science Research

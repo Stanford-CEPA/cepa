@@ -7,7 +7,6 @@ authors:
 - Saurabh Khanna
 faculty:
 - prashant-loyalka
-year: 2024
 published: '2024-12-17'
 pub_type: Journal article
 venue: Economic Development and Cultural Change

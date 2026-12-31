@@ -7,7 +7,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2021
 published: '2021-10-12'
 pub_type: Working paper
 venue: EdWorkingPapers No. 19-123

@@ -9,7 +9,6 @@ authors:
 - Sarah White
 faculty:
 - susanna-loeb
-year: 2023
 published: '2023-08-16'
 pub_type: Report
 venue: ''

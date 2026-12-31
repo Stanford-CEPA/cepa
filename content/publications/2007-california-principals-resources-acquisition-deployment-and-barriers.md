@@ -8,7 +8,6 @@ authors:
 - Susanna Yi
 faculty:
 - susanna-loeb
-year: 2007
 published: '2007-01-01'
 pub_type: Journal article
 venue: ''

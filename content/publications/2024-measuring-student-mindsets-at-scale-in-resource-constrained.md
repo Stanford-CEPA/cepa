@@ -12,7 +12,6 @@ authors:
 faculty:
 - eric-bettinger
 - guilherme-lichand
-year: 2024
 published: '2024-08-21'
 pub_type: Journal article
 venue: Journal of Research on Adolescence

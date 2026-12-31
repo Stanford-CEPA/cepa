@@ -6,7 +6,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2024
 published: '2024-05-26'
 pub_type: Journal article
 venue: Peabody Journal of Education

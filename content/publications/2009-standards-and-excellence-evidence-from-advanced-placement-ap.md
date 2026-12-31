@@ -5,7 +5,6 @@ authors:
 - Brian Aaron Jacob
 faculty:
 - thomas-dee
-year: 2009
 published: '2009-01-01'
 pub_type: Report
 venue: Society for Research on Educational Effectiveness

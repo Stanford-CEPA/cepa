@@ -8,7 +8,6 @@ authors:
 - Cynthia Pollard
 faculty:
 - beth-schueler
-year: 2021
 published: '2021-12-04'
 pub_type: Journal article
 venue: American Educational Research Journal

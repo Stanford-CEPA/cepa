@@ -7,7 +7,6 @@ authors:
 - Agustina S. Paglayan
 faculty:
 - susanna-loeb
-year: 2013
 published: '2013-08-20'
 pub_type: Journal article
 venue: Education Finance and Policy

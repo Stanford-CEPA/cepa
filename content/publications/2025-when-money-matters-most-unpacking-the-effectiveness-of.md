@@ -7,7 +7,6 @@ authors:
 - Carolyn Abott
 faculty:
 - susanna-loeb
-year: 2025
 published: '2025-07-10'
 pub_type: Journal article
 venue: Sociology of Education

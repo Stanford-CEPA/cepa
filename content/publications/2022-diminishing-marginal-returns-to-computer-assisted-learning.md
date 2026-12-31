@@ -10,7 +10,6 @@ authors:
 faculty:
 - eric-bettinger
 - prashant-loyalka
-year: 2022
 published: '2022-11-21'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

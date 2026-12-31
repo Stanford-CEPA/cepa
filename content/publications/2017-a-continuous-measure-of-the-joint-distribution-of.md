@@ -6,7 +6,6 @@ authors:
 - Lindsay Fox
 faculty:
 - sean-reardon
-year: 2017
 published: '2017-01-01'
 pub_type: Journal article
 venue: 'RSF: The Russell Sage Foundation Journal of the Social Sciences'

@@ -7,7 +7,6 @@ authors:
 - Jandhyalá B. G. Tilak
 faculty:
 - prashant-loyalka
-year: 2014
 published: '2014-02-25'
 pub_type: Journal article
 venue: Higher Education

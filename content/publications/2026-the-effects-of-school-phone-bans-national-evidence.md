@@ -9,7 +9,6 @@ authors:
 - Brian Aaron Jacob
 faculty:
 - thomas-dee
-year: 2026
 published: '2026-04-01'
 pub_type: Report
 venue: National Bureau of Economic Research

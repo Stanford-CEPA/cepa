@@ -6,7 +6,6 @@ authors:
 - Christopher Doss
 faculty:
 - susanna-loeb
-year: 2018
 published: '2018-01-04'
 pub_type: Journal article
 venue: The Journal of Human Resources

@@ -5,7 +5,6 @@ authors:
 - Joshua F. Bleiberg
 faculty:
 - beth-schueler
-year: 2021
 published: '2021-10-04'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

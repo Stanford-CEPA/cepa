@@ -5,7 +5,6 @@ authors:
 - Michal Kurlaender
 faculty:
 - sean-reardon
-year: 2009
 published: '2009-01-01'
 pub_type: Report
 venue: ERIC (Education Resources Information Center)

@@ -4,7 +4,6 @@ authors:
 - Beth E. Schueler
 faculty:
 - beth-schueler
-year: 2016
 published: '2016-05-13'
 pub_type: Dissertation
 venue: Digital Access to Scholarship at Harvard (DASH) (Harvard University)

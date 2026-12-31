@@ -8,7 +8,6 @@ authors:
 faculty:
 - eric-bettinger
 - susanna-loeb
-year: 2015
 published: '2015-01-01'
 pub_type: Working paper
 venue: ERIC (Education Resources Information Center)

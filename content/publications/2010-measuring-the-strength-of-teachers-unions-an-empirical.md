@@ -5,7 +5,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2010
 published: '2010-12-01'
 pub_type: Journal article
 venue: Journal of Educational and Behavioral Statistics

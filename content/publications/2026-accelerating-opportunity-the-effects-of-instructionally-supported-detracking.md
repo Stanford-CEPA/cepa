@@ -5,7 +5,6 @@ authors:
 - Elizabeth Huffaker
 faculty:
 - thomas-dee
-year: 2026
 published: '2026-01-28'
 pub_type: Journal article
 venue: American Educational Research Journal

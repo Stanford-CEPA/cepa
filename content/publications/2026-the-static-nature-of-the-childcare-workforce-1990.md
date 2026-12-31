@@ -4,7 +4,6 @@ authors:
 - Katharine Sadowski
 faculty:
 - katharine-sadowski
-year: 2026
 published: '2026-04-20'
 pub_type: Working paper
 venue: EdWorkingPapers No. 26-1458

@@ -5,7 +5,6 @@ authors:
 - Daniel Rodriguez-Segura
 faculty:
 - beth-schueler
-year: 2020
 published: '2020-07-07'
 pub_type: Journal article
 venue: Education Finance and Policy

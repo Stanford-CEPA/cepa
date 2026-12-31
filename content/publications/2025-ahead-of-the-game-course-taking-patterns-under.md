@@ -6,7 +6,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2025
 published: '2025-01-02'
 pub_type: Journal article
 venue: Educational Researcher

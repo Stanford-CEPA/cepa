@@ -4,7 +4,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2004
 published: '2004-12-15'
 pub_type: Journal article
 venue: Economics of Education Review

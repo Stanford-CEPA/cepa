@@ -5,7 +5,6 @@ authors:
 - Joseph Paul Robinson
 faculty:
 - sean-reardon
-year: 2007
 published: '2007-01-01'
 pub_type: Book chapter
 venue: Routledge eBooks

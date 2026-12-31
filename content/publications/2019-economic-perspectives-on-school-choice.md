@@ -5,7 +5,6 @@ authors:
 - Jon Valant
 faculty:
 - susanna-loeb
-year: 2019
 published: '2019-06-20'
 pub_type: Book chapter
 venue: Routledge eBooks

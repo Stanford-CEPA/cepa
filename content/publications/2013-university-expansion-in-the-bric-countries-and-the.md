@@ -6,7 +6,6 @@ authors:
 - Isak D. Froumin
 faculty:
 - prashant-loyalka
-year: 2013
 published: '2013-07-01'
 pub_type: Journal article
 venue: 'Change: The Magazine of Higher Learning'

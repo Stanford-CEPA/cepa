@@ -5,7 +5,6 @@ authors:
 - Andrey Zakharov
 faculty:
 - prashant-loyalka
-year: 2016
 published: '2016-02-27'
 pub_type: Journal article
 venue: International Journal of Educational Development

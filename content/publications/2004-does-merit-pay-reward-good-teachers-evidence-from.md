@@ -5,7 +5,6 @@ authors:
 - Benjamin J. Keys
 faculty:
 - thomas-dee
-year: 2004
 published: '2004-06-09'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

@@ -7,7 +7,6 @@ authors:
 - Gregory S. Kienzl
 faculty:
 - eric-bettinger
-year: 2022
 published: '2022-05-30'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

@@ -7,7 +7,6 @@ authors:
 - Maurice Kügler
 faculty:
 - eric-bettinger
-year: 2011
 published: '2011-01-01'
 pub_type: Journal article
 venue: instname:Universidad de los Andes

@@ -7,7 +7,6 @@ authors:
 - Pedro Dantas
 faculty:
 - eric-bettinger
-year: 2022
 published: '2022-01-14'
 pub_type: Journal article
 venue: Economics of Education Review

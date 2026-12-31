@@ -5,7 +5,6 @@ authors:
 - Claudia L. Galindo
 faculty:
 - sean-reardon
-year: 2007
 published: '2007-06-18'
 pub_type: Journal article
 venue: Journal of Latinos and Education

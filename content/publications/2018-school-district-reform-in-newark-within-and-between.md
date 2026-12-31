@@ -8,7 +8,6 @@ authors:
 - Douglas O. Staiger
 faculty:
 - beth-schueler
-year: 2018
 published: '2018-05-14'
 pub_type: Journal article
 venue: Industrial and Labor Relations Review

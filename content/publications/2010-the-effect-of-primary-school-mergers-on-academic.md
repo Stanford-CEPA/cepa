@@ -8,7 +8,6 @@ authors:
 - Prashant Loyalka
 faculty:
 - prashant-loyalka
-year: 2010
 published: '2010-06-14'
 pub_type: Journal article
 venue: International Journal of Educational Development

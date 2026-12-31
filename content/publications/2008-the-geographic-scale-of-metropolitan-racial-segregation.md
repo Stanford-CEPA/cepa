@@ -10,7 +10,6 @@ authors:
 - Kendra Bischoff
 faculty:
 - sean-reardon
-year: 2008
 published: '2008-08-01'
 pub_type: Journal article
 venue: Demography

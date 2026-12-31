@@ -10,7 +10,6 @@ authors:
 - Kate T. Donohue
 faculty:
 - sean-reardon
-year: 2019
 published: '2019-01-01'
 pub_type: Working paper
 venue: ERIC (Education Resources Information Center)

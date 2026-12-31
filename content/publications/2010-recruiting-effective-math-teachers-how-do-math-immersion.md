@@ -10,7 +10,6 @@ authors:
 - James Humphrey Wyckoff
 faculty:
 - susanna-loeb
-year: 2010
 published: '2010-05-01'
 pub_type: Report
 venue: National Bureau of Economic Research

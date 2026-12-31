@@ -7,7 +7,6 @@ authors:
 - Brent Joseph Evans
 faculty:
 - thomas-dee
-year: 2019
 published: '2019-10-02'
 pub_type: Journal article
 venue: Journal of Research on Educational Effectiveness

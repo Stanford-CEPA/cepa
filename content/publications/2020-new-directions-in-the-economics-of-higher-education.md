@@ -5,7 +5,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2020
 published: '2020-08-27'
 pub_type: Book
 venue: Edward Elgar Publishing eBooks

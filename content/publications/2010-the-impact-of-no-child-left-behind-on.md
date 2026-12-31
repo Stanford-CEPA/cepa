@@ -5,7 +5,6 @@ authors:
 - Brian Aaron Jacob
 faculty:
 - thomas-dee
-year: 2010
 published: '2010-09-01'
 pub_type: Journal article
 venue: Brookings Papers on Economic Activity

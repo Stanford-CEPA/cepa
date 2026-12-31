@@ -5,7 +5,6 @@ authors:
 - Bridget Terry Long
 faculty:
 - eric-bettinger
-year: 2010
 published: '2010-05-17'
 pub_type: Journal article
 venue: The Review of Economics and Statistics

@@ -6,7 +6,6 @@ authors:
 - Tania Pereira Christopoulos
 faculty:
 - guilherme-lichand
-year: 2008
 published: '2008-01-01'
 pub_type: Journal article
 venue: Revista de Gestão

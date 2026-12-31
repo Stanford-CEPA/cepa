@@ -7,7 +7,6 @@ authors:
 faculty:
 - susanna-loeb
 - thomas-dee
-year: 2022
 published: '2022-08-22'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

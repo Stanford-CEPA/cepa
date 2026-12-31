@@ -6,7 +6,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2023
 published: '2023-01-01'
 pub_type: Journal article
 venue: Education Finance and Policy

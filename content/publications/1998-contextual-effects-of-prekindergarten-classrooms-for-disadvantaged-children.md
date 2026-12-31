@@ -6,7 +6,6 @@ authors:
 - Sally Lubeck
 faculty:
 - susanna-loeb
-year: 1998
 published: '1998-04-01'
 pub_type: Journal article
 venue: Child Development

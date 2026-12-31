@@ -8,7 +8,6 @@ authors:
 - Jieyu Xie
 faculty:
 - prashant-loyalka
-year: 2015
 published: '2015-03-09'
 pub_type: Journal article
 venue: The China Quarterly

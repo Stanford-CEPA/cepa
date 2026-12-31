@@ -4,7 +4,6 @@ authors:
 - Francis A. Pearman
 faculty:
 - francis-pearman
-year: 2014
 published: '2014-01-01'
 pub_type: Journal article
 venue: Proceedings of the International Conference of the Learning Sciences

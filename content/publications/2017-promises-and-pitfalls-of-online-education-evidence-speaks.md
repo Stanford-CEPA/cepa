@@ -6,7 +6,6 @@ authors:
 faculty:
 - eric-bettinger
 - susanna-loeb
-year: 2017
 published: '2017-06-09'
 pub_type: Report
 venue: ERIC (Education Resources Information Center)

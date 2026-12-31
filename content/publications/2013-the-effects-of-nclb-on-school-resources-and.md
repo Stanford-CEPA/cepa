@@ -6,7 +6,6 @@ authors:
 - Nathaniel L. Schwartz
 faculty:
 - thomas-dee
-year: 2013
 published: '2013-06-01'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

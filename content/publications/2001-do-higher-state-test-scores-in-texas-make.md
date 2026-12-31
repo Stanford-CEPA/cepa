@@ -6,7 +6,6 @@ authors:
 - Tiffany Smith
 faculty:
 - susanna-loeb
-year: 2001
 published: '2001-01-01'
 pub_type: Journal article
 venue: ScholarlyCommons (University of Pennsylvania)

@@ -5,7 +5,6 @@ authors:
 - James Humphrey Wyckoff
 faculty:
 - thomas-dee
-year: 2015
 published: '2015-01-28'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

@@ -6,7 +6,6 @@ authors:
 - Luke C. Miller
 faculty:
 - beth-schueler
-year: 2026
 published: '2026-01-08'
 pub_type: Journal article
 venue: Brown Digital Repository

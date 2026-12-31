@@ -5,7 +5,6 @@ authors:
 - Daniel Rodriguez-Segura
 faculty:
 - beth-schueler
-year: 2020
 published: '2020-01-20'
 pub_type: Working paper
 venue: EdWorkingPapers No. 20-197

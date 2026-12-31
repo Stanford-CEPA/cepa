@@ -5,7 +5,6 @@ authors:
 - Wilson, Sofia
 faculty:
 - thomas-dee
-year: 2025
 published: '2025-12-09'
 pub_type: Journal article
 venue: Brown Digital Repository

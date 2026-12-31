@@ -5,7 +5,6 @@ authors:
 - Brian Aaron Jacob
 faculty:
 - thomas-dee
-year: 2010
 published: '2010-06-22'
 pub_type: Journal article
 venue: Education next

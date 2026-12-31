@@ -7,7 +7,6 @@ authors:
 - James Humphrey Wyckoff
 faculty:
 - susanna-loeb
-year: 2013
 published: '2013-12-01'
 pub_type: Journal article
 venue: Journal of Educational and Behavioral Statistics

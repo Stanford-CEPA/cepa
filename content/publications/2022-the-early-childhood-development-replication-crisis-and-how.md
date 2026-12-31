@@ -23,7 +23,6 @@ authors:
 - Pedro Carneiro
 faculty:
 - guilherme-lichand
-year: 2022
 published: '2022-07-13'
 pub_type: Working paper
 venue: SSRN Electronic Journal

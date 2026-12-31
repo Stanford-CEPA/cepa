@@ -5,7 +5,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2020
 published: '2020-08-28'
 pub_type: Journal article
 venue: ''

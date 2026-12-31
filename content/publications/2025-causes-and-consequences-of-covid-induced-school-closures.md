@@ -5,7 +5,6 @@ authors:
 - Karen Hoshino
 faculty:
 - guilherme-lichand
-year: 2025
 published: '2025-12-16'
 pub_type: Book chapter
 venue: Bloomsbury Publishing Plc eBooks

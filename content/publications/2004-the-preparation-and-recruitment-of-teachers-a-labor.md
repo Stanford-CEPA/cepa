@@ -7,7 +7,6 @@ authors:
 - James Humphrey Wyckoff
 faculty:
 - susanna-loeb
-year: 2004
 published: '2004-01-01'
 pub_type: Journal article
 venue: ''

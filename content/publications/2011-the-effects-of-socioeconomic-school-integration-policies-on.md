@@ -5,7 +5,6 @@ authors:
 - Lori Rhodes
 faculty:
 - sean-reardon
-year: 2011
 published: '2011-11-15'
 pub_type: Book chapter
 venue: University of North Carolina Press eBooks

@@ -8,7 +8,6 @@ authors:
 - Joseph R. Cimpian
 faculty:
 - sean-reardon
-year: 2014
 published: '2014-01-01'
 pub_type: Report
 venue: MDRC

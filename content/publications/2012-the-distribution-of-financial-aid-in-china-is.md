@@ -6,7 +6,6 @@ authors:
 - Jianguo Wei
 faculty:
 - prashant-loyalka
-year: 2012
 published: '2012-04-21'
 pub_type: Journal article
 venue: China Economic Review

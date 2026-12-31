@@ -89,15 +89,15 @@ content:
     label: Publications
     type: collection
     path: content/publications
-    filename: "{fields.year}-{primary}.md"
+    filename: "{fields.published}-{primary}.md"
     exclude: [_index.md]
     large: true
     view:
-      fields: [title, year, pub_type, venue, draft]
+      fields: [title, published, pub_type, venue, draft]
       primary: title
-      sort: [year, title, pub_type]
-      search: [title, authors, venue, year]
-      default: { sort: year, order: desc }
+      sort: [published, title, pub_type]
+      search: [title, authors, venue, published]
+      default: { sort: published, order: desc }
     fields:
       - { name: title, label: Title, type: string, required: true }
       - { name: draft, label: "Hide from site (draft)", type: boolean, description: "Tick and save to take this paper off the site. Untick to bring it back. Nothing is deleted." }
@@ -112,8 +112,7 @@ content:
         type: reference
         description: "The paper is listed on these students' pages."
         options: { collection: students, multiple: true, value: "{basename}", label: "{primary}", search: "fields.title" }
-      - { name: year, label: Year, type: number, required: true }
-      - { name: published, label: Publication date (optional), type: date, default: "", description: "Sets the order within a year. Ignored if it doesn't match the year above." }
+      - { name: published, label: Publication date, type: date, required: true, description: "Sets the order on the site. If you only know the year, use January 1 and the site shows just the year." }
       - name: pub_type
         label: Type
         type: select

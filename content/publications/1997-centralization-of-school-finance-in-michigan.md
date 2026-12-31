@@ -5,7 +5,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 1997
 published: '1997-01-01'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

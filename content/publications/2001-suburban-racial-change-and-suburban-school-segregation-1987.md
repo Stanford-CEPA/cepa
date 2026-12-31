@@ -5,7 +5,6 @@ authors:
 - John T. Yun
 faculty:
 - sean-reardon
-year: 2001
 published: '2001-04-01'
 pub_type: Journal article
 venue: Sociology of Education

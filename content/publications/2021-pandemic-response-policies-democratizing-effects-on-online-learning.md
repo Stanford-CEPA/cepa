@@ -6,7 +6,6 @@ authors:
 - Katharine Sadowski
 faculty:
 - katharine-sadowski
-year: 2021
 published: '2021-03-11'
 pub_type: Journal article
 venue: Proceedings of the National Academy of Sciences

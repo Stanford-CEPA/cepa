@@ -5,7 +5,6 @@ authors:
 - Jaymes Pyne
 faculty:
 - thomas-dee
-year: 2026
 published: '2026-12-26'
 pub_type: Journal article
 venue: Health Affairs Scholar

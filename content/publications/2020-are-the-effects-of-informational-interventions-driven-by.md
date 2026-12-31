@@ -8,8 +8,7 @@ authors:
 faculty:
 - eric-bettinger
 - guilherme-lichand
-year: 2020
-published: '2020-01-01'
+published: '2020-09-02'
 pub_type: Report
 venue: Zurich Open Repository and Archive (University of Zurich)
 doi: 10.2139/ssrn.3633821

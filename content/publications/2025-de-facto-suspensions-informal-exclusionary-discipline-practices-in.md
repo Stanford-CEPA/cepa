@@ -7,7 +7,6 @@ authors:
 - Jelena Obradović
 faculty:
 - francis-pearman
-year: 2025
 published: '2025-12-03'
 pub_type: Journal article
 venue: AERA Open

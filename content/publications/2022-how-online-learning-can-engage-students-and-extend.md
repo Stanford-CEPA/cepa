@@ -5,7 +5,6 @@ authors:
 - Martin R. West
 faculty:
 - beth-schueler
-year: 2022
 published: '2022-08-24'
 pub_type: Journal article
 venue: Journal of Educational Change

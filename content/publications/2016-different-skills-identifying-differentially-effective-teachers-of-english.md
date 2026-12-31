@@ -7,7 +7,6 @@ authors:
 - James Humphrey Wyckoff
 faculty:
 - susanna-loeb
-year: 2016
 published: '2016-11-16'
 pub_type: Journal article
 venue: The Elementary School Journal

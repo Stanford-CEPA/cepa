@@ -8,7 +8,6 @@ authors:
 - Hans Fricke
 faculty:
 - susanna-loeb
-year: 2020
 published: '2020-01-01'
 pub_type: Report
 venue: Policy Analysis for California Education, PACE

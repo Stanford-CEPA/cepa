@@ -7,7 +7,6 @@ authors:
 - Gabrielle Torrance
 faculty:
 - sean-reardon
-year: 2022
 published: '2022-05-12'
 pub_type: Journal article
 venue: 'RSF: The Russell Sage Foundation Journal of the Social Sciences'

@@ -7,7 +7,6 @@ authors:
 - Gaia Scerif
 faculty:
 - susanna-loeb
-year: 2026
 published: '2026-01-01'
 pub_type: Journal article
 venue: Journal of Educational Psychology

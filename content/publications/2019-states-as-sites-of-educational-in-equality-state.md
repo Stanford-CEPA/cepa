@@ -5,7 +5,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2019
 published: '2019-07-01'
 pub_type: Journal article
 venue: AERA Open

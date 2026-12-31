@@ -11,7 +11,6 @@ authors:
 - James Chu
 faculty:
 - prashant-loyalka
-year: 2015
 published: '2015-08-27'
 pub_type: Journal article
 venue: The World Bank Economic Review

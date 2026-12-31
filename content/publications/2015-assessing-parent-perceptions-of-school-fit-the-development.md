@@ -7,7 +7,6 @@ authors:
 - Hunter Gehlbach
 faculty:
 - beth-schueler
-year: 2015
 published: '2015-11-10'
 pub_type: Journal article
 venue: Applied Developmental Science

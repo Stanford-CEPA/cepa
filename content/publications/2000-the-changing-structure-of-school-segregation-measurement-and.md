@@ -6,7 +6,6 @@ authors:
 - Tamela McNulty Eitle
 faculty:
 - sean-reardon
-year: 2000
 published: '2000-08-01'
 pub_type: Journal article
 venue: Demography

@@ -6,7 +6,6 @@ authors:
 - Joe Townsend
 faculty:
 - susanna-loeb
-year: 2015
 published: '2015-01-01'
 pub_type: Journal article
 venue: ''

@@ -7,7 +7,6 @@ authors:
 - James Humphrey Wyckoff
 faculty:
 - susanna-loeb
-year: 2011
 published: '2011-05-26'
 pub_type: Journal article
 venue: Education Finance and Policy

@@ -7,7 +7,6 @@ authors:
 - James Humphrey Wyckoff
 faculty:
 - susanna-loeb
-year: 2012
 published: '2012-12-13'
 pub_type: Journal article
 venue: Journal of Labor Economics

@@ -5,7 +5,6 @@ authors:
 - Guilherme Lichand
 faculty:
 - guilherme-lichand
-year: 2020
 published: '2020-01-01'
 pub_type: Working paper
 venue: SSRN Electronic Journal

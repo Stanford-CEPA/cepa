@@ -5,7 +5,6 @@ authors:
 - Hans Henrik Sievertsen
 faculty:
 - thomas-dee
-year: 2018
 published: '2018-02-09'
 pub_type: Journal article
 venue: Health Economics

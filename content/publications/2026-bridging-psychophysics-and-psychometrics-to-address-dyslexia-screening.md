@@ -11,7 +11,6 @@ authors:
 - Jason D. Yeatman
 faculty:
 - guilherme-lichand
-year: 2026
 published: '2026-05-13'
 pub_type: Working paper
 venue: PsyArXiv (OSF Preprints)

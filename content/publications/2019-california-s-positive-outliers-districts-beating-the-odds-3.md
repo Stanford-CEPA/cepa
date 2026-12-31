@@ -7,8 +7,7 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2019
-published: '2019-01-01'
+published: '2019-12-03'
 pub_type: Working paper
 venue: EdWorkingPapers.com
 doi: ''

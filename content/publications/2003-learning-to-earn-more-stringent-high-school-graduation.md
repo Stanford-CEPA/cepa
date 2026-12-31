@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2003
 published: '2003-06-22'
 pub_type: Journal article
 venue: Education next

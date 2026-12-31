@@ -8,7 +8,6 @@ authors:
 - Heewon Jang
 faculty:
 - sean-reardon
-year: 2020
 published: '2020-01-19'
 pub_type: Journal article
 venue: Race and Social Problems

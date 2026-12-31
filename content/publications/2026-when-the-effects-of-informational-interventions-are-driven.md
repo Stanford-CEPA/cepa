@@ -8,7 +8,6 @@ authors:
 faculty:
 - eric-bettinger
 - guilherme-lichand
-year: 2026
 published: '2026-07-30'
 pub_type: Journal article
 venue: 'American Economic Journal: Economic Policy'

@@ -6,7 +6,6 @@ authors:
 - Eric S. Taylor
 faculty:
 - eric-bettinger
-year: 2016
 published: '2016-01-29'
 pub_type: Journal article
 venue: Economics of Education Review

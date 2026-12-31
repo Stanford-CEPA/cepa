@@ -6,7 +6,6 @@ authors:
 - John Verre
 faculty:
 - sean-reardon
-year: 1994
 published: '1994-04-01'
 pub_type: Journal article
 venue: Harvard Educational Review

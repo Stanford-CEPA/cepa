@@ -5,7 +5,6 @@ authors:
 - James Humphrey Wyckoff
 faculty:
 - thomas-dee
-year: 2017
 published: '2017-01-01'
 pub_type: Journal article
 venue: Education next

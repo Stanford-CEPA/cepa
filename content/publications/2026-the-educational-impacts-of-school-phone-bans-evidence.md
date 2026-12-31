@@ -7,7 +7,6 @@ authors:
 - Matthew Aaron Gentzkow
 faculty:
 - guilherme-lichand
-year: 2026
 published: '2026-05-01'
 pub_type: Report
 venue: National Bureau of Economic Research

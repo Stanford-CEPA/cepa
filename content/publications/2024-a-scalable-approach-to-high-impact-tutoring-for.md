@@ -7,7 +7,6 @@ authors:
 - Carly D. Robinson
 faculty:
 - susanna-loeb
-year: 2024
 published: '2024-09-24'
 pub_type: Journal article
 venue: Learning and Instruction

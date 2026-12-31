@@ -6,7 +6,6 @@ authors:
 - Robert C. Sheehan
 faculty:
 - eric-bettinger
-year: 2005
 published: '2005-11-25'
 pub_type: Book chapter
 venue: Edward Elgar Publishing eBooks

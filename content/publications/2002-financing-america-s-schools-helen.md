@@ -10,7 +10,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2002
 published: '2002-01-01'
 pub_type: Book
 venue: ''

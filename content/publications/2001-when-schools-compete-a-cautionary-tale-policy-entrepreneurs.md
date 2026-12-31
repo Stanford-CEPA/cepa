@@ -4,7 +4,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2001
 published: '2001-03-01'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

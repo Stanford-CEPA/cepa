@@ -8,7 +8,6 @@ authors:
 - Larry Vernon Hedges
 faculty:
 - susanna-loeb
-year: 2014
 published: '2014-01-01'
 pub_type: Journal article
 venue: ''

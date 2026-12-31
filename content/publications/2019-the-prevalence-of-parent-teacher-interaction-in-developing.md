@@ -9,7 +9,6 @@ authors:
 - Prashant Loyalka
 faculty:
 - prashant-loyalka
-year: 2019
 published: '2019-07-26'
 pub_type: Journal article
 venue: Teaching and Teacher Education

@@ -10,7 +10,6 @@ authors:
 - Xinwu Zhang
 faculty:
 - prashant-loyalka
-year: 2026
 published: '2026-09-26'
 pub_type: Report
 venue: CESifo

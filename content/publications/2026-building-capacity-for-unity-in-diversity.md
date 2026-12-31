@@ -7,7 +7,6 @@ authors:
 - Dinsha Mistree
 faculty:
 - prashant-loyalka
-year: 2026
 published: '2026-07-01'
 pub_type: Journal article
 venue: Nature Human Behaviour

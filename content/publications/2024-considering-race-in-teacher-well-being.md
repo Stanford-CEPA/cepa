@@ -6,7 +6,6 @@ authors:
 - Francis A. Pearman
 faculty:
 - francis-pearman
-year: 2024
 published: '2024-08-28'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

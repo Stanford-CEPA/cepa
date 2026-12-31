@@ -5,7 +5,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2018
 published: '2018-10-10'
 pub_type: Journal article
 venue: Education Finance and Policy

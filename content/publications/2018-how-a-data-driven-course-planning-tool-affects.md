@@ -8,7 +8,6 @@ authors:
 - Mitchell L. Stevens
 faculty:
 - thomas-dee
-year: 2018
 published: '2018-04-13'
 pub_type: Working paper
 venue: SSRN Electronic Journal

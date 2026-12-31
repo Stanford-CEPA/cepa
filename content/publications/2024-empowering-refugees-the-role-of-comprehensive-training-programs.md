@@ -6,7 +6,6 @@ authors:
 - Uschi Backes‐Gellner
 faculty:
 - eric-bettinger
-year: 2024
 published: '2024-01-01'
 pub_type: Working paper
 venue: SSRN Electronic Journal

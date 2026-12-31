@@ -6,7 +6,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2012
 published: '2012-03-28'
 pub_type: Journal article
 venue: Social Science Research

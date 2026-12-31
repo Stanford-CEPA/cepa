@@ -4,7 +4,6 @@ authors:
 - Prashant Loyalka
 faculty:
 - prashant-loyalka
-year: 2009
 published: '2009-01-01'
 pub_type: Dissertation
 venue: ERIC (Education Resources Information Center)

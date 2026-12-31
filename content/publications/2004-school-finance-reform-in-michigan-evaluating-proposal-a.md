@@ -5,7 +5,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2004
 published: '2004-05-28'
 pub_type: Book chapter
 venue: The MIT Press eBooks

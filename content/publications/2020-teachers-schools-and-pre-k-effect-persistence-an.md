@@ -9,7 +9,6 @@ authors:
 - Dale Clark Farran
 faculty:
 - francis-pearman
-year: 2020
 published: '2020-05-28'
 pub_type: Journal article
 venue: Journal of Research on Educational Effectiveness

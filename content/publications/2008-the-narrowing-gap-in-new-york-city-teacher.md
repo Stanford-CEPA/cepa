@@ -8,7 +8,6 @@ authors:
 - James Humphrey Wyckoff
 faculty:
 - susanna-loeb
-year: 2008
 published: '2008-09-29'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

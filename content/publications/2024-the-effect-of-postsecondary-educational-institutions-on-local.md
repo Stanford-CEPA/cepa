@@ -7,7 +7,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2024
 published: '2024-07-01'
 pub_type: Report
 venue: National Bureau of Economic Research

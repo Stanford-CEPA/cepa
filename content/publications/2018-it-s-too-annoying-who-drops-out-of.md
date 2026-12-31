@@ -6,7 +6,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2018
 published: '2018-09-24'
 pub_type: Journal article
 venue: Economics Letters

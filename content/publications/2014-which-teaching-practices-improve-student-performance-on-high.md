@@ -6,7 +6,6 @@ authors:
 - Prashant Loyalka
 faculty:
 - prashant-loyalka
-year: 2014
 published: '2014-02-28'
 pub_type: Journal article
 venue: International Journal of Educational Development

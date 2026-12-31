@@ -7,7 +7,6 @@ authors:
 - Alejandro A. Montecinos-Pearce
 faculty:
 - eric-bettinger
-year: 2019
 published: '2019-01-02'
 pub_type: Journal article
 venue: Research in Higher Education

@@ -7,7 +7,6 @@ authors:
 - Binzhen Wu
 faculty:
 - prashant-loyalka
-year: 2017
 published: '2017-01-30'
 pub_type: Journal article
 venue: The Journal of Economic Perspectives

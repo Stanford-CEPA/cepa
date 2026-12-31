@@ -4,7 +4,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2016
 published: '2016-06-16'
 pub_type: Report
 venue: ERIC (Education Resources Information Center)

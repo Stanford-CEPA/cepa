@@ -6,7 +6,6 @@ authors:
 - Christopher Jencks
 faculty:
 - sean-reardon
-year: 2014
 published: '2014-01-01'
 pub_type: Journal article
 venue: ''

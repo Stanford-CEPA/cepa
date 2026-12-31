@@ -7,7 +7,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2023
 published: '2023-01-16'
 pub_type: Journal article
 venue: American Educational Research Journal

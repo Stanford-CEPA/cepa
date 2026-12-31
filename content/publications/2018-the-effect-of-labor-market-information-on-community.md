@@ -7,7 +7,6 @@ authors:
 - Ioana Marinescu
 faculty:
 - eric-bettinger
-year: 2018
 published: '2018-06-05'
 pub_type: Journal article
 venue: Economics of Education Review

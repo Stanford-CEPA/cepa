@@ -9,7 +9,6 @@ faculty:
 - guilherme-lichand
 - sean-reardon
 - susanna-loeb
-year: 2015
 published: '2015-05-12'
 pub_type: Commentary
 venue: Journal of Economic Behavior & Organization

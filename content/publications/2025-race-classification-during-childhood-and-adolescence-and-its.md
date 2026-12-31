@@ -9,7 +9,6 @@ authors:
 - Elizabeth B. Kozleski
 faculty:
 - guilherme-lichand
-year: 2025
 published: '2025-10-15'
 pub_type: Working paper
 venue: Research Square

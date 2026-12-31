@@ -7,7 +7,6 @@ authors:
 - Howard S. Bloom
 faculty:
 - sean-reardon
-year: 2011
 published: '2011-01-01'
 pub_type: Report
 venue: Society for Research on Educational Effectiveness

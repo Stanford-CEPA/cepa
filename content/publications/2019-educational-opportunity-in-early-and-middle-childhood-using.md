@@ -4,7 +4,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2019
 published: '2019-03-01'
 pub_type: Journal article
 venue: 'RSF: The Russell Sage Foundation Journal of the Social Sciences'

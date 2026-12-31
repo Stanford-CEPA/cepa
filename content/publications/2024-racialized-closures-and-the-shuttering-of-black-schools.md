@@ -5,7 +5,6 @@ authors:
 - Francis A. Pearman
 faculty:
 - francis-pearman
-year: 2024
 published: '2024-06-01'
 pub_type: Journal article
 venue: Harvard Educational Review

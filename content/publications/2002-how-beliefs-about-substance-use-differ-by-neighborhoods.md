@@ -6,7 +6,6 @@ authors:
 - Scott P. Novak
 faculty:
 - sean-reardon
-year: 2002
 published: '2002-03-31'
 pub_type: Journal article
 venue: ''

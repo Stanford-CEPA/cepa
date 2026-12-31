@@ -5,7 +5,6 @@ authors:
 - Brian Aaron Jacob
 faculty:
 - thomas-dee
-year: 2012
 published: '2012-03-24'
 pub_type: Journal article
 venue: The Journal of Human Resources

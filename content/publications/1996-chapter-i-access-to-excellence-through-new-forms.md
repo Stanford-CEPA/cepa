@@ -5,7 +5,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 1996
 published: '1996-02-01'
 pub_type: Journal article
 venue: 'Teachers College Record: The Voice of Scholarship in Education'

@@ -8,7 +8,6 @@ authors:
 - Michael R. Kremer
 faculty:
 - eric-bettinger
-year: 2002
 published: '2002-11-01'
 pub_type: Journal article
 venue: American Economic Review

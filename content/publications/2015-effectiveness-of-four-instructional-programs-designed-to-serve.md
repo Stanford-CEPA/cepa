@@ -5,7 +5,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2015
 published: '2015-12-01'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

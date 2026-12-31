@@ -22,7 +22,6 @@ authors:
 - Yanyan Li
 faculty:
 - prashant-loyalka
-year: 2021
 published: '2021-03-01'
 pub_type: Journal article
 venue: Nature Human Behaviour

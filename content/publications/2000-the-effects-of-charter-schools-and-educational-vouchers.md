@@ -4,7 +4,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2000
 published: '2000-01-01'
 pub_type: Dissertation
 venue: DSpace@MIT (Massachusetts Institute of Technology)

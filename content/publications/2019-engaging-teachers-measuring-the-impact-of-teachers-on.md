@@ -5,7 +5,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2019
 published: '2019-07-08'
 pub_type: Journal article
 venue: The Journal of Human Resources

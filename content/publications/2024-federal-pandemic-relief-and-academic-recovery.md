@@ -8,7 +8,6 @@ authors:
 - Douglas O. Staiger
 faculty:
 - sean-reardon
-year: 2024
 published: '2024-09-01'
 pub_type: Report
 venue: National Bureau of Economic Research

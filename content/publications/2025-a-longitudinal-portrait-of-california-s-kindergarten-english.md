@@ -6,7 +6,6 @@ authors:
 - Rucker C. Johnson
 faculty:
 - sean-reardon
-year: 2025
 published: '2025-02-26'
 pub_type: Journal article
 venue: AERA Open

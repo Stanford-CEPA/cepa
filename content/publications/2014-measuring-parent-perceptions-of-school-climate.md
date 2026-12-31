@@ -8,7 +8,6 @@ authors:
 - Hunter Gehlbach
 faculty:
 - beth-schueler
-year: 2014
 published: '2014-03-01'
 pub_type: Journal article
 venue: Psychological Assessment

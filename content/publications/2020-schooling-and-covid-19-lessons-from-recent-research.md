@@ -5,7 +5,6 @@ authors:
 - Prashant Loyalka
 faculty:
 - prashant-loyalka
-year: 2020
 published: '2020-08-11'
 pub_type: Journal article
 venue: npj Science of Learning

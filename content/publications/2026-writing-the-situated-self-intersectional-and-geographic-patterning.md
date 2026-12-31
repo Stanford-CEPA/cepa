@@ -7,7 +7,6 @@ authors:
 - Francis A. Pearman
 faculty:
 - francis-pearman
-year: 2026
 published: '2026-09-28'
 pub_type: Journal article
 venue: Journal of Language and Social Psychology

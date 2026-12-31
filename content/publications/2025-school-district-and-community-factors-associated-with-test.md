@@ -9,7 +9,6 @@ authors:
 - Elizabeth A. Stuart
 faculty:
 - sean-reardon
-year: 2025
 published: '2025-07-01'
 pub_type: Journal article
 venue: 'Teachers College Record: The Voice of Scholarship in Education'

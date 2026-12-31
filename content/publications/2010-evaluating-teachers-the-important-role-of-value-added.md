@@ -9,7 +9,6 @@ authors:
 - Grover J. “russ Whitehurst
 faculty:
 - susanna-loeb
-year: 2010
 published: '2010-11-17'
 pub_type: Journal article
 venue: Mathematica Policy Research Reports

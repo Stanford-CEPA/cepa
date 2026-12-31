@@ -10,7 +10,6 @@ authors:
 faculty:
 - eric-bettinger
 - prashant-loyalka
-year: 2020
 published: '2020-01-01'
 pub_type: Report
 venue: National Bureau of Economic Research

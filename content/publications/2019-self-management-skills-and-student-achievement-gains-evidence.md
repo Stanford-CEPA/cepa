@@ -5,8 +5,7 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2019
-published: '2019-01-01'
+published: '2019-10-02'
 pub_type: Working paper
 venue: Policy Analysis for California Education, PACE
 doi: ''

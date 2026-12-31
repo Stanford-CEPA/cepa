@@ -8,7 +8,6 @@ authors:
 - David Scott Yeager
 faculty:
 - eric-bettinger
-year: 2026
 published: '2026-05-11'
 pub_type: Journal article
 venue: European Economic Review

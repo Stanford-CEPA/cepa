@@ -6,7 +6,6 @@ authors:
 - Ebony Omotola McGee
 faculty:
 - francis-pearman
-year: 2013
 published: '2013-01-01'
 pub_type: Book chapter
 venue: Routledge eBooks

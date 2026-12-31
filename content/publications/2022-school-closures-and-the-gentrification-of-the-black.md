@@ -5,7 +5,6 @@ authors:
 - Danielle Marie Greene
 faculty:
 - francis-pearman
-year: 2022
 published: '2022-05-13'
 pub_type: Journal article
 venue: Sociology of Education

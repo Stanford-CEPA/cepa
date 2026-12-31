@@ -5,7 +5,6 @@ authors:
 - Brian Aaron Jacob
 faculty:
 - thomas-dee
-year: 2011
 published: '2011-05-31'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

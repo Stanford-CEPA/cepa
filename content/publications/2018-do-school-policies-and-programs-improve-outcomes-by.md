@@ -7,7 +7,6 @@ authors:
 - Joseph H. Gardella
 faculty:
 - francis-pearman
-year: 2018
 published: '2018-04-20'
 pub_type: Book chapter
 venue: Wiley eBooks

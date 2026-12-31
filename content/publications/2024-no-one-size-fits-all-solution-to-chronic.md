@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2024
 published: '2024-10-28'
 pub_type: Journal article
 venue: Phi Delta Kappan

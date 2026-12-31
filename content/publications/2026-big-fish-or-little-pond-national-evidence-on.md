@@ -6,7 +6,6 @@ authors:
 - Saurabh Khanna
 faculty:
 - francis-pearman
-year: 2026
 published: '2026-01-01'
 pub_type: Journal article
 venue: Journal of issues in intercollegiate athletics

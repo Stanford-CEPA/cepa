@@ -5,7 +5,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2025
 published: '2025-08-21'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

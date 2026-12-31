@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2014
 published: '2014-05-08'
 pub_type: Journal article
 venue: Journal of Research on Educational Effectiveness

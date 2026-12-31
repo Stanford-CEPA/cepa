@@ -7,7 +7,6 @@ authors:
 - Joshua F. Bleiberg
 faculty:
 - beth-schueler
-year: 2026
 published: '2026-02-11'
 pub_type: Journal article
 venue: Brown Digital Repository

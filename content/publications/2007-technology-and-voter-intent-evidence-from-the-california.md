@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2007
 published: '2007-10-11'
 pub_type: Journal article
 venue: The Review of Economics and Statistics

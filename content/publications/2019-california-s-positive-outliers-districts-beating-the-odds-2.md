@@ -7,7 +7,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2019
 published: '2019-08-19'
 pub_type: Report
 venue: Learning Policy Institute

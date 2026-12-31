@@ -5,7 +5,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2002
 published: '2002-08-30'
 pub_type: Journal article
 venue: eScholarship (California Digital Library)

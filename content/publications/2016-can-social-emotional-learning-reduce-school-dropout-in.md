@@ -10,7 +10,6 @@ authors:
 - Chu Yang
 faculty:
 - prashant-loyalka
-year: 2016
 published: '2016-05-16'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

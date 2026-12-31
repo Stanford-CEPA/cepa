@@ -6,7 +6,6 @@ authors:
 - John Luczak
 faculty:
 - susanna-loeb
-year: 2005
 published: '2005-07-01'
 pub_type: Journal article
 venue: Peabody Journal of Education

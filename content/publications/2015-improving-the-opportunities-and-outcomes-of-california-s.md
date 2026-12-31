@@ -12,7 +12,6 @@ authors:
 - Claude N. Goldenberg
 faculty:
 - sean-reardon
-year: 2015
 published: '2015-01-01'
 pub_type: Report
 venue: Policy Analysis for California Education, PACE

@@ -8,7 +8,6 @@ authors:
 - Joseph B. Townsend
 faculty:
 - sean-reardon
-year: 2016
 published: '2016-12-01'
 pub_type: Journal article
 venue: VTechWorks (Virginia Tech)

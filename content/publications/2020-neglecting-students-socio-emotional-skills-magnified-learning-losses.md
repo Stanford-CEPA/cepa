@@ -6,7 +6,6 @@ authors:
 - Eppie van Egeraat
 faculty:
 - guilherme-lichand
-year: 2020
 published: '2020-09-10'
 pub_type: Working paper
 venue: SSRN Electronic Journal

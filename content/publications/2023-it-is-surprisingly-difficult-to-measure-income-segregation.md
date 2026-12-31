@@ -5,7 +5,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2023
 published: '2023-08-22'
 pub_type: Journal article
 venue: Demography

@@ -6,7 +6,6 @@ authors:
 - Edward M. Grämlich
 faculty:
 - susanna-loeb
-year: 1995
 published: '1995-01-01'
 pub_type: Journal article
 venue: American Economic Review

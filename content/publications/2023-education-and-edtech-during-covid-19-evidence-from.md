@@ -15,7 +15,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2023
 published: '2023-01-10'
 pub_type: Journal article
 venue: Comparative Education Review

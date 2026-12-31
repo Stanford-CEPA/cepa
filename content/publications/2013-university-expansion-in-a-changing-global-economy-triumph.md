@@ -11,7 +11,6 @@ authors:
 - Rong Wang
 faculty:
 - prashant-loyalka
-year: 2013
 published: '2013-01-01'
 pub_type: Book
 venue: Stanford University Press eBooks

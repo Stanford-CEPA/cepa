@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2000
 published: '2000-04-01'
 pub_type: Journal article
 venue: The Journal of Law and Economics

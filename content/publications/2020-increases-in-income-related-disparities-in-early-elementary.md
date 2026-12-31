@@ -7,7 +7,6 @@ authors:
 - Jane Waldfogel
 faculty:
 - sean-reardon
-year: 2020
 published: '2020-12-03'
 pub_type: Journal article
 venue: Academic Pediatrics

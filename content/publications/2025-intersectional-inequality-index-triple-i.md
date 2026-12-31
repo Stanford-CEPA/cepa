@@ -7,7 +7,6 @@ authors:
 - Gustavo Henrique Moraes
 faculty:
 - guilherme-lichand
-year: 2025
 published: '2025-02-13'
 pub_type: Working paper
 venue: Research Square

@@ -9,7 +9,6 @@ authors:
 - David O’Sullivan
 faculty:
 - sean-reardon
-year: 2008
 published: '2008-10-01'
 pub_type: Journal article
 venue: American Sociological Review

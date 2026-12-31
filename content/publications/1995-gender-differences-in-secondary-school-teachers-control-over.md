@@ -6,7 +6,6 @@ authors:
 - Helen M. Marks
 faculty:
 - susanna-loeb
-year: 1995
 published: '1995-05-01'
 pub_type: Journal article
 venue: American Journal of Education

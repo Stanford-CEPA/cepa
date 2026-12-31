@@ -5,7 +5,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2015
 published: '2015-12-30'
 pub_type: Journal article
 venue: Theory and Research in Education

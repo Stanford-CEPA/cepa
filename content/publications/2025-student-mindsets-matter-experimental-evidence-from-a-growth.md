@@ -10,7 +10,6 @@ authors:
 faculty:
 - eric-bettinger
 - guilherme-lichand
-year: 2025
 published: '2025-06-02'
 pub_type: Working paper
 venue: Research Square

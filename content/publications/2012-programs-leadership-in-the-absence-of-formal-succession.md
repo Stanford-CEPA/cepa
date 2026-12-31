@@ -6,7 +6,6 @@ authors:
 - Eileen Lai Horng
 faculty:
 - susanna-loeb
-year: 2012
 published: '2012-01-01'
 pub_type: Journal article
 venue: ''

@@ -7,7 +7,6 @@ authors:
 - Adam Swift
 faculty:
 - susanna-loeb
-year: 2018
 published: '2018-01-01'
 pub_type: Book chapter
 venue: University of Chicago Press eBooks

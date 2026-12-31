@@ -5,7 +5,6 @@ authors:
 - Benjamin W. Domingue
 faculty:
 - thomas-dee
-year: 2020
 published: '2020-12-19'
 pub_type: Journal article
 venue: 'Educational Measurement: Issues and Practice'

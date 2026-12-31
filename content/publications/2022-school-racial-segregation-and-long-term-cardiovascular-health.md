@@ -14,7 +14,6 @@ authors:
 - Rita Hamad
 faculty:
 - sean-reardon
-year: 2022
 published: '2022-06-21'
 pub_type: Journal article
 venue: PLoS Medicine

@@ -6,7 +6,6 @@ authors:
 - Guilherme Lichand
 faculty:
 - guilherme-lichand
-year: 2022
 published: '2022-12-01'
 pub_type: Journal article
 venue: Developmental Psychology

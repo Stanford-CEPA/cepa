@@ -9,7 +9,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2018
 published: '2018-06-12'
 pub_type: Journal article
 venue: School Effectiveness and School Improvement

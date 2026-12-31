@@ -10,7 +10,6 @@ authors:
 - Maria S. Dobryakova
 faculty:
 - prashant-loyalka
-year: 2020
 published: '2020-01-01'
 pub_type: Book chapter
 venue: Stanford University Press eBooks

@@ -9,7 +9,6 @@ authors:
 - Yanyan Li
 faculty:
 - prashant-loyalka
-year: 2019
 published: '2019-07-10'
 pub_type: Journal article
 venue: Social Forces

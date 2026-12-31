@@ -7,7 +7,6 @@ authors:
 - James Humphrey Wyckoff
 faculty:
 - thomas-dee
-year: 2016
 published: '2016-09-21'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

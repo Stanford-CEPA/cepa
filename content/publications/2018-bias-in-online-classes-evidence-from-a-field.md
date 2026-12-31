@@ -7,7 +7,6 @@ authors:
 - June Park John
 faculty:
 - thomas-dee
-year: 2018
 published: '2018-01-01'
 pub_type: Journal article
 venue: Economics of Education Review

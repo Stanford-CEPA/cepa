@@ -10,7 +10,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2019
 published: '2019-01-18'
 pub_type: Journal article
 venue: China Economic Review

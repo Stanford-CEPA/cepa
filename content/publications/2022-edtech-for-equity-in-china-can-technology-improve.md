@@ -8,7 +8,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2022
 published: '2022-12-02'
 pub_type: Book chapter
 venue: Emerging-Economy State and International Policy Studies

@@ -8,7 +8,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2022
 published: '2022-05-01'
 pub_type: Journal article
 venue: Journal of Development Effectiveness

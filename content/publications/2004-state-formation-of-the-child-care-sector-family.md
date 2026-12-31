@@ -7,7 +7,6 @@ authors:
 - Bidemi Carrol
 faculty:
 - susanna-loeb
-year: 2004
 published: '2004-10-01'
 pub_type: Journal article
 venue: Sociology of Education

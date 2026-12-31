@@ -5,7 +5,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2002
 published: '2002-12-01'
 pub_type: Book chapter
 venue: Teachers College Press eBooks

@@ -6,7 +6,6 @@ authors:
 - Francis A. Pearman
 faculty:
 - francis-pearman
-year: 2024
 published: '2024-08-21'
 pub_type: Journal article
 venue: PNAS Nexus

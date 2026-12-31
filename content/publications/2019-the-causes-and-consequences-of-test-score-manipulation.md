@@ -7,7 +7,6 @@ authors:
 - Jonah E. Rockoff
 faculty:
 - thomas-dee
-year: 2019
 published: '2019-06-27'
 pub_type: Journal article
 venue: 'American Economic Journal: Applied Economics'

@@ -5,7 +5,6 @@ authors:
 - Guilherme Lichand
 faculty:
 - guilherme-lichand
-year: 2008
 published: '2008-01-01'
 pub_type: Working paper
 venue: 'RePEc: Research Papers in Economics'

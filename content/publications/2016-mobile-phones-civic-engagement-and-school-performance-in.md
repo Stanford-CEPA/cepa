@@ -5,7 +5,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 2016
 published: '2016-10-01'
 pub_type: Report
 venue: National Bureau of Economic Research

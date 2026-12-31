@@ -5,7 +5,6 @@ authors:
 - Sharon Wolf
 faculty:
 - guilherme-lichand
-year: 2025
 published: '2025-06-09'
 pub_type: Journal article
 venue: PLoS ONE

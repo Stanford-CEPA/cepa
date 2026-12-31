@@ -5,7 +5,6 @@ authors:
 - Elise Dizon-Ross
 faculty:
 - thomas-dee
-year: 2019
 published: '2019-06-03'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

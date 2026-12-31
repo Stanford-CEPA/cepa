@@ -7,7 +7,6 @@ authors:
 - Onicio Batista Leal-Neto
 faculty:
 - guilherme-lichand
-year: 2022
 published: '2022-02-11'
 pub_type: Journal article
 venue: JAMA Health Forum

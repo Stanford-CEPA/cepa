@@ -7,7 +7,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2021
 published: '2021-01-01'
 pub_type: Journal article
 venue: ''

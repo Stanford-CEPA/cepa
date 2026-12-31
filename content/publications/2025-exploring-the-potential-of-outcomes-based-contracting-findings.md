@@ -6,7 +6,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2025
 published: '2025-11-21'
 pub_type: Journal article
 venue: Education Finance and Policy

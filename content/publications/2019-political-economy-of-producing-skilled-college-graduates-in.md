@@ -6,7 +6,6 @@ authors:
 - Prashant Loyalka
 faculty:
 - prashant-loyalka
-year: 2019
 published: '2019-10-22'
 pub_type: Book chapter
 venue: Global Education Systems

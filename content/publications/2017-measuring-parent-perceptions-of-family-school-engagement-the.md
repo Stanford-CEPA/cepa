@@ -6,7 +6,6 @@ authors:
 - Hunter Gehlbach
 faculty:
 - beth-schueler
-year: 2017
 published: '2017-01-01'
 pub_type: Journal article
 venue: The School community journal/School community journal

@@ -6,7 +6,6 @@ authors:
 - Demetra Kalogrides
 faculty:
 - sean-reardon
-year: 2021
 published: '2021-03-15'
 pub_type: Journal article
 venue: Journal of Educational and Behavioral Statistics

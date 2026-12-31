@@ -6,7 +6,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2017
 published: '2017-01-01'
 pub_type: Working paper
 venue: SSRN Electronic Journal

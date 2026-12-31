@@ -7,7 +7,6 @@ authors:
 - Joseph B. Townsend
 faculty:
 - sean-reardon
-year: 2022
 published: '2022-03-01'
 pub_type: Commentary
 venue: American Journal of Sociology

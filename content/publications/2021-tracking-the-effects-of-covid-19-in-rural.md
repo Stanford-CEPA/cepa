@@ -14,7 +14,6 @@ authors:
 - Scott Douglas Rozelle
 faculty:
 - prashant-loyalka
-year: 2021
 published: '2021-01-14'
 pub_type: Journal article
 venue: International Journal for Equity in Health

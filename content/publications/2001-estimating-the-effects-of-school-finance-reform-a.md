@@ -4,7 +4,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2001
 published: '2001-05-01'
 pub_type: Journal article
 venue: Journal of Public Economics

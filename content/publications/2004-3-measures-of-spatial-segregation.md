@@ -5,7 +5,6 @@ authors:
 - David O’Sullivan
 faculty:
 - sean-reardon
-year: 2004
 published: '2004-12-01'
 pub_type: Journal article
 venue: Sociological Methodology

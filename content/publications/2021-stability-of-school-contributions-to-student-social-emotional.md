@@ -9,7 +9,6 @@ authors:
 - Heather J. Hough
 faculty:
 - susanna-loeb
-year: 2021
 published: '2021-11-01'
 pub_type: Journal article
 venue: American Journal of Education

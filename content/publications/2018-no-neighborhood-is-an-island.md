@@ -5,7 +5,6 @@ authors:
 - Kendra Bischoff
 faculty:
 - sean-reardon
-year: 2018
 published: '2018-12-22'
 pub_type: Book chapter
 venue: Columbia University Press eBooks

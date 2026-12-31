@@ -6,7 +6,6 @@ authors:
 - Jianguo Wei
 faculty:
 - prashant-loyalka
-year: 2013
 published: '2013-07-01'
 pub_type: Journal article
 venue: Chinese Education & Society

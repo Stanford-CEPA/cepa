@@ -5,7 +5,6 @@ authors:
 - Brian Aaron Jacob
 faculty:
 - thomas-dee
-year: 2009
 published: '2009-08-12'
 pub_type: Report
 venue: ERIC (Education Resources Information Center)

@@ -9,7 +9,6 @@ authors:
 - Kira L. Argenio
 faculty:
 - katharine-sadowski
-year: 2026
 published: '2026-07-09'
 pub_type: Journal article
 venue: Economics of Education Review

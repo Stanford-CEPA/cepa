@@ -7,7 +7,6 @@ authors:
 - Eric Bettinger
 faculty:
 - eric-bettinger
-year: 2023
 published: '2023-03-29'
 pub_type: Journal article
 venue: PNAS Nexus

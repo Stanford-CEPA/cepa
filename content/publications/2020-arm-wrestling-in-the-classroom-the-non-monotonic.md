@@ -5,7 +5,6 @@ authors:
 - Sharon Wolf
 faculty:
 - guilherme-lichand
-year: 2020
 published: '2020-07-28'
 pub_type: Working paper
 venue: SSRN Electronic Journal

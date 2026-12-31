@@ -7,7 +7,6 @@ authors:
 - Stephen L. Buka
 faculty:
 - sean-reardon
-year: 2006
 published: '2006-03-01'
 pub_type: Journal article
 venue: American Journal of Public Health

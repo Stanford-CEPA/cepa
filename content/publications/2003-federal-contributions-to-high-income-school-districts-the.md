@@ -5,7 +5,6 @@ authors:
 - Miguel Socías
 faculty:
 - susanna-loeb
-year: 2003
 published: '2003-09-03'
 pub_type: Journal article
 venue: Economics of Education Review

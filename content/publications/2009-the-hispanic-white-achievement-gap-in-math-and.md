@@ -5,7 +5,6 @@ authors:
 - Claudia L. Galindo
 faculty:
 - sean-reardon
-year: 2009
 published: '2009-09-01'
 pub_type: Journal article
 venue: American Educational Research Journal

@@ -6,7 +6,6 @@ authors:
 - James Humphrey Wyckoff
 faculty:
 - susanna-loeb
-year: 2017
 published: '2017-02-17'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

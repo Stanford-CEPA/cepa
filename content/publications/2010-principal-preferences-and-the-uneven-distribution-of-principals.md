@@ -6,7 +6,6 @@ authors:
 - Eileen Lai Horng
 faculty:
 - susanna-loeb
-year: 2010
 published: '2010-06-01'
 pub_type: Journal article
 venue: Educational Evaluation and Policy Analysis

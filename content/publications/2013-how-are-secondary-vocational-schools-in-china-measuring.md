@@ -10,7 +10,6 @@ authors:
 - Jianguo Wei
 faculty:
 - prashant-loyalka
-year: 2013
 published: '2013-05-19'
 pub_type: Journal article
 venue: China & World Economy

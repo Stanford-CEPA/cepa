@@ -5,7 +5,6 @@ authors:
 - Beth E. Schueler
 faculty:
 - beth-schueler
-year: 2022
 published: '2022-09-28'
 pub_type: Journal article
 venue: Economics of Education Review

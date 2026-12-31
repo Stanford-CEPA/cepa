@@ -4,7 +4,6 @@ authors:
 - Francis A. Pearman
 faculty:
 - francis-pearman
-year: 2021
 published: '2021-08-26'
 pub_type: Journal article
 venue: Race and Social Problems

@@ -8,7 +8,6 @@ authors:
 - David Scott Yeager
 faculty:
 - eric-bettinger
-year: 2017
 published: '2017-12-06'
 pub_type: Journal article
 venue: Journal of Economic Behavior & Organization

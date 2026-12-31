@@ -5,7 +5,6 @@ authors:
 - Bridget Terry Long
 faculty:
 - eric-bettinger
-year: 2016
 published: '2016-08-05'
 pub_type: Journal article
 venue: Education Finance and Policy

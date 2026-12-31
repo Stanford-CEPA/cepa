@@ -5,7 +5,6 @@ authors:
 - Erika Byun
 faculty:
 - susanna-loeb
-year: 2019
 published: '2019-05-16'
 pub_type: Journal article
 venue: The Annals of the American Academy of Political and Social Science

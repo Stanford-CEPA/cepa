@@ -7,7 +7,6 @@ authors:
 - Justin B. Doromal
 faculty:
 - susanna-loeb
-year: 2022
 published: '2022-04-20'
 pub_type: Journal article
 venue: Economics of Education Review

@@ -4,7 +4,6 @@ authors:
 - Susanna Loeb
 faculty:
 - susanna-loeb
-year: 2001
 published: '2001-01-01'
 pub_type: Book chapter
 venue: Emerald Group Publishing Limited eBooks

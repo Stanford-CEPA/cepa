@@ -7,7 +7,6 @@ authors:
 - Bidemi Carrol
 faculty:
 - susanna-loeb
-year: 2003
 published: '2003-09-02'
 pub_type: Journal article
 venue: Journal of Policy Analysis and Management

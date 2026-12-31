@@ -5,7 +5,6 @@ authors:
 - Rebecca Hinze-Pifer
 faculty:
 - sean-reardon
-year: 2017
 published: '2017-11-01'
 pub_type: Report
 venue: ERIC (Education Resources Information Center)

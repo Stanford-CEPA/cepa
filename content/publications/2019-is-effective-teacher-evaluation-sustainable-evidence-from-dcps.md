@@ -6,8 +6,7 @@ authors:
 - James Humphrey Wyckoff
 faculty:
 - thomas-dee
-year: 2019
-published: '2019-01-01'
+published: '2019-12-02'
 pub_type: Working paper
 venue: ERIC (Education Resources Information Center)
 doi: ''

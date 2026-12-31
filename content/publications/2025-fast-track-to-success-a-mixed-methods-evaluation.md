@@ -10,7 +10,6 @@ authors:
 - Mesa, Hidahis
 faculty:
 - eric-bettinger
-year: 2025
 published: '2025-11-21'
 pub_type: Journal article
 venue: Brown Digital Repository

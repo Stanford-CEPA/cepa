@@ -5,7 +5,6 @@ authors:
 - Sean F. Reardon
 faculty:
 - sean-reardon
-year: 2014
 published: '2014-10-01'
 pub_type: Journal article
 venue: American Educational Research Journal

@@ -6,7 +6,6 @@ authors:
 - Sofia Wilson
 faculty:
 - sean-reardon
-year: 2024
 published: '2024-11-01'
 pub_type: Journal article
 venue: The Annals of the American Academy of Political and Social Science

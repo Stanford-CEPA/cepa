@@ -7,8 +7,7 @@ authors:
 faculty:
 - susanna-loeb
 - thomas-dee
-year: 2020
-published: '2020-01-01'
+published: '2020-07-10'
 pub_type: Journal article
 venue: Brown Digital Repository
 doi: 10.26300/10rs-f954

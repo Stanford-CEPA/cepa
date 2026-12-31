@@ -11,7 +11,6 @@ authors:
 - Benjamin W. Domingue
 faculty:
 - prashant-loyalka
-year: 2024
 published: '2024-07-10'
 pub_type: Journal article
 venue: Journal of Research on Educational Effectiveness

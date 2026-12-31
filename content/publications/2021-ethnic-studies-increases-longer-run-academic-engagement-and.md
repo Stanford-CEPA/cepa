@@ -6,7 +6,6 @@ authors:
 - Emily K. Penner
 faculty:
 - thomas-dee
-year: 2021
 published: '2021-09-07'
 pub_type: Journal article
 venue: Proceedings of the National Academy of Sciences

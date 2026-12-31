@@ -4,7 +4,6 @@ authors:
 - Guilherme Lichand
 faculty:
 - guilherme-lichand
-year: 2016
 published: '2016-05-20'
 pub_type: Dissertation
 venue: Digital Access to Scholarship at Harvard (DASH) (Harvard University)

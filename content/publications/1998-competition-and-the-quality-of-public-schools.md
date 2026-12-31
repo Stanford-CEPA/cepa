@@ -4,7 +4,6 @@ authors:
 - Thomas S. Dee
 faculty:
 - thomas-dee
-year: 1998
 published: '1998-10-01'
 pub_type: Journal article
 venue: Economics of Education Review

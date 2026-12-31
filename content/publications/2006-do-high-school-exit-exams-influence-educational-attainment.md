@@ -5,7 +5,6 @@ authors:
 - Brian Aaron Jacob
 faculty:
 - thomas-dee
-year: 2006
 published: '2006-05-01'
 pub_type: Report
 venue: National Bureau of Economic Research

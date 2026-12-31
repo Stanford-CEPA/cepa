@@ -6,7 +6,6 @@ authors:
 - María Esther del Moral Pérez
 faculty:
 - susanna-loeb
-year: 2008
 published: '2008-01-01'
 pub_type: Journal article
 venue: ''

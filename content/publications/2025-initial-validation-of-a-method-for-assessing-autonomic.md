@@ -15,7 +15,6 @@ authors:
 - Guilherme Lichand
 faculty:
 - guilherme-lichand
-year: 2025
 published: '2025-02-17'
 pub_type: Working paper
 venue: Authorea

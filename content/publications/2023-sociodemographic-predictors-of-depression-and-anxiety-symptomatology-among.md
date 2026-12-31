@@ -7,7 +7,6 @@ authors:
 - Sharon Wolf
 faculty:
 - guilherme-lichand
-year: 2023
 published: '2023-05-26'
 pub_type: Journal article
 venue: Journal of Affective Disorders

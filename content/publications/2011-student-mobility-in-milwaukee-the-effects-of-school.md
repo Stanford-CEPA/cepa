@@ -5,7 +5,6 @@ authors:
 - Jon Valant
 faculty:
 - susanna-loeb
-year: 2011
 published: '2011-01-01'
 pub_type: Journal article
 venue: ''

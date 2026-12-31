@@ -5,7 +5,6 @@ authors:
 - Beth Schueler
 faculty:
 - beth-schueler
-year: 2022
 published: '2022-06-01'
 pub_type: Working paper
 venue: EdWorkingPapers No. 22-581
