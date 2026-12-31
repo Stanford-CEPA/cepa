@@ -6,6 +6,6 @@ interests: []
 email: ""
 website: ""
 linkedin: ""
-photo: ""
+photo: "/images/people/olivia-martin-biderman.jpg"
 alumni: false
 ---

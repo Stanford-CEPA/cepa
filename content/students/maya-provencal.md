@@ -6,6 +6,6 @@ interests: []
 email: ""
 website: ""
 linkedin: ""
-photo: ""
+photo: "/images/people/maya-provencal.jpg"
 alumni: false
 ---

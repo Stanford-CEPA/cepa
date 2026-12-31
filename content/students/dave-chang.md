@@ -6,6 +6,6 @@ interests: []
 email: ""
 website: ""
 linkedin: ""
-photo: ""
+photo: "/images/people/dave-chang.jpg"
 alumni: false
 ---
