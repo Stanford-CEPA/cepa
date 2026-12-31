@@ -64,7 +64,7 @@ content:
         label: Group
         type: select
         required: true
-        options: { values: [Faculty, Affiliated faculty, Researchers, Staff] }
+        options: { values: [Faculty, Affiliated faculty, Postdoctoral Scholars, Staff] }
       - { name: position, label: Title / position, type: string }
       - { name: titles, label: Other titles, type: string, list: true }
       - { name: photo, label: Photo (square), type: image, options: { media: images } }

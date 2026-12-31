@@ -1,6 +1,6 @@
 ---
 title: Amy Lim
-role: Researchers
+role: Postdoctoral Scholars
 position: "Postdoctoral Scholar"
 email: ""
 photo: "/images/people/amy-lim.jpg"
