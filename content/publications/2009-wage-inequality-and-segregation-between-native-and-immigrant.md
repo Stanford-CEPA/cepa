@@ -1,7 +1,7 @@
 ---
 title: 'Wage inequality and segregation between native and immigrant workers in Switzerland: evidence using matched employee–employer data'
 authors:
-- Tobias O. Müller
+- Tobias Müller
 - José Luis Ramírez
 - Yves Flückiger
 - Sean F. Reardon
